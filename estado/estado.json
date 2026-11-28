@@ -4237,7 +4237,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -6197,6 +6197,13 @@
   "cmsouza:AP6351": {
    "aluguel": 5700.0,
    "desde": "2026-11-15",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
+  "cmsouza:AP6356": {
+   "aluguel": 8700.0,
+   "desde": "2026-11-28",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-28"
@@ -10509,7 +10516,7 @@
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "imobiliaria-raul-fulgencio:14979": {
    "aluguel": 2700.0,
@@ -16809,7 +16816,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795865765
+  "Catuaí Imóveis": 1795868873
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
