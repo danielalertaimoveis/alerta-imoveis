@@ -6712,6 +6712,13 @@
    "ok": false,
    "visto": "2026-11-27"
   },
+  "cmsouza:AP7021": {
+   "aluguel": 7200.0,
+   "desde": "2026-11-28",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
   "crv-imobiliaria:AP0009_CRV": {
    "aluguel": 1850.0,
    "dados": {
@@ -16852,7 +16859,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795881830
+  "Catuaí Imóveis": 1795884839
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
