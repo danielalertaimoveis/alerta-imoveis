@@ -3448,7 +3448,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:40437618": {
    "aluguel": 800.0,
@@ -3507,7 +3507,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:41527990": {
    "aluguel": 2950.0,
@@ -3705,7 +3705,7 @@
    "desde": "2026-11-17",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:43179260": {
    "aluguel": 2800.0,
@@ -3719,7 +3719,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:43287874": {
    "aluguel": 2800.0,
@@ -3747,7 +3747,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:43622063": {
    "aluguel": 1650.0,
@@ -4522,7 +4522,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:46761626": {
    "aluguel": 2101.01,
@@ -5090,7 +5090,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:48378899": {
    "aluguel": 2200.0,
@@ -5620,7 +5620,7 @@
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:48876314": {
    "aluguel": 2500.0,
@@ -5713,7 +5713,7 @@
    "desde": "2026-11-27",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:49027683": {
    "aluguel": 2850.0,
@@ -5734,21 +5734,21 @@
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:49036796": {
    "aluguel": 2600.0,
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:49065137": {
    "aluguel": 1950.0,
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-28"
   },
   "chaves-na-mao:49088143": {
    "aluguel": 1400.0,
@@ -5834,6 +5834,13 @@
    "aluguel": 2100.0,
    "desde": "2026-11-27",
    "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
+  "chaves-na-mao:49309987": {
+   "aluguel": 2200.0,
+   "desde": "2026-11-28",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-11-28"
   },
@@ -15870,7 +15877,8 @@
  },
  "cnm_grupos": {
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 40
+  "approx:19/187611/297065": 40,
+  "street:19/187611/297065": 9
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -16830,7 +16838,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795872848
+  "Catuaí Imóveis": 1795876049
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
