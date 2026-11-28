@@ -1096,6 +1096,13 @@
    "ok": false,
    "visto": "2026-11-28"
   },
+  "barreto-imoveis:AP3987-BAUV": {
+   "aluguel": 1600.0,
+   "desde": "2026-11-28",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
   "camponesa-imoveis:AP0223-CAPC": {
    "aluguel": 950.0,
    "desde": "2026-11-12",
@@ -16838,7 +16845,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795876049
+  "Catuaí Imóveis": 1795878998
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
