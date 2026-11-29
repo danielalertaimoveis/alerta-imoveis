@@ -5900,6 +5900,13 @@
    "ok": false,
    "visto": "2026-11-28"
   },
+  "chaves-na-mao:49321919": {
+   "aluguel": 1500.0,
+   "desde": "2026-11-28",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -16908,7 +16915,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795913518
+  "Catuaí Imóveis": 1795918014
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
