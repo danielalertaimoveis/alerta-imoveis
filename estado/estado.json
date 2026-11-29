@@ -1765,6 +1765,13 @@
    "ok": false,
    "visto": "2026-11-16"
   },
+  "century-21-class:AP10337": {
+   "aluguel": 5099.0,
+   "desde": "2026-11-29",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-29"
+  },
   "century-21-class:AP10387": {
    "aluguel": 2800.0,
    "desde": "2026-11-11",
@@ -4314,7 +4321,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-11-29"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -16971,7 +16978,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795952350
+  "Catuaí Imóveis": 1795955532
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-29"
