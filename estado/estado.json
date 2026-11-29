@@ -1835,6 +1835,13 @@
    "ok": false,
    "visto": "2026-11-12"
   },
+  "century-21-class:AP11232": {
+   "aluguel": 9301.01,
+   "desde": "2026-11-28",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
   "century-21-class:AP11244": {
    "aluguel": 3600.0,
    "desde": "2026-11-25",
@@ -2154,6 +2161,20 @@
    "ok": false,
    "visto": "2026-11-26"
   },
+  "century-21-class:AP12199": {
+   "aluguel": 5100.0,
+   "desde": "2026-11-28",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
+  "century-21-class:AP12200": {
+   "aluguel": 4400.0,
+   "desde": "2026-11-28",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
   "century-21-class:AP12202": {
    "aluguel": 4700.0,
    "desde": "2026-11-12",
@@ -2221,6 +2242,20 @@
    "aluguel": 8800.0,
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
+  "century-21-class:AP12231": {
+   "aluguel": 3249.0,
+   "desde": "2026-11-28",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
+  "century-21-class:AP12235": {
+   "aluguel": 1899.99,
+   "desde": "2026-11-28",
+   "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-11-28"
   },
@@ -2478,6 +2513,13 @@
    "ok": false,
    "visto": "2026-11-28"
   },
+  "century-21-class:AP2308": {
+   "aluguel": 3699.99,
+   "desde": "2026-11-28",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-28"
+  },
   "century-21-class:AP2418": {
    "aluguel": 4500.0,
    "desde": "2026-11-12",
@@ -2571,6 +2613,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-26"
+  },
+  "century-21-class:AP4247": {
+   "aluguel": 2401.01,
+   "desde": "2026-11-28",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-11-28"
   },
   "century-21-class:AP4401": {
    "aluguel": 2751.01,
@@ -16208,7 +16257,9 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "Imobiliária Monaco": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -16859,7 +16910,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795908027
+  "Catuaí Imóveis": 1795910633
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
