@@ -16257,9 +16257,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Monaco": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -16910,7 +16908,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1795910633
+  "Catuaí Imóveis": 1795913518
  },
  "ultimo_resumo_disponiveis": "2026-11-27",
  "ultimo_status": "2026-11-28"
