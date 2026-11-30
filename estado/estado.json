@@ -6029,6 +6029,13 @@
    "ok": false,
    "visto": "2026-11-30"
   },
+  "cmsouza:AP3338": {
+   "aluguel": 7100.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
   "cmsouza:AP3456": {
    "aluguel": 3700.0,
    "desde": "2026-11-12",
@@ -7746,6 +7753,13 @@
    "aluguel": 3800.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
+  "imob3m:AP1994-IMZ1": {
+   "aluguel": 2800.0,
+   "desde": "2026-11-30",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-11-30"
   },
@@ -10690,6 +10704,13 @@
    "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-11-19"
+  },
+  "imobiliaria-raul-fulgencio:10893": {
+   "aluguel": 3400.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
   },
   "imobiliaria-raul-fulgencio:1205": {
    "aluguel": 2100.0,
@@ -17112,7 +17133,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796071119
+  "Catuaí Imóveis": 1796074417
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-30"
