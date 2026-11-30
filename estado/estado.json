@@ -278,9 +278,9 @@
    "visto": "2026-11-30"
   },
   "ag-prime-imoveis:666": {
-   "aluguel": 3300.0,
+   "aluguel": 2800.0,
    "desde": "2026-11-25",
-   "motivo": "aluguel acima do limite",
+   "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-11-30"
   },
@@ -1856,6 +1856,13 @@
    "ok": false,
    "visto": "2026-11-12"
   },
+  "century-21-class:AP11204": {
+   "aluguel": 3800.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
   "century-21-class:AP11232": {
    "aluguel": 9301.01,
    "desde": "2026-11-28",
@@ -2804,7 +2811,7 @@
    "visto": "2026-11-17"
   },
   "century-21-class:AP7243": {
-   "aluguel": 11000.0,
+   "aluguel": 12000.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -6817,6 +6824,13 @@
    "ok": false,
    "visto": "2026-11-30"
   },
+  "cmsouza:AP7022": {
+   "aluguel": 5500.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
   "crv-imobiliaria:AP0009_CRV": {
    "aluguel": 1850.0,
    "dados": {
@@ -7869,7 +7883,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "imobiliaria-europa:AP2657-EURW": {
    "aluguel": 9500.0,
@@ -10267,6 +10281,13 @@
    "ok": false,
    "visto": "2026-11-30"
   },
+  "imobiliaria-monaco:AP4639-MONA": {
+   "aluguel": 2700.0,
+   "desde": "2026-11-30",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
   "imobiliaria-monaco:AP4640-MONA": {
    "aluguel": 900.0,
    "desde": "2026-11-26",
@@ -10652,6 +10673,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-23"
+  },
+  "imobiliaria-raul-fulgencio:13359": {
+   "aluguel": 3600.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
   },
   "imobiliaria-raul-fulgencio:13816": {
    "aluguel": 3500.0,
@@ -17006,7 +17034,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796044211
+  "Catuaí Imóveis": 1796049335
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-30"
