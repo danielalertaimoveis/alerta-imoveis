@@ -1942,6 +1942,13 @@
    "ok": false,
    "visto": "2026-11-16"
   },
+  "century-21-class:AP11701": {
+   "aluguel": 6500.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
   "century-21-class:AP11724": {
    "aluguel": 2400.0,
    "desde": "2026-11-11",
@@ -2734,11 +2741,11 @@
    "visto": "2026-11-30"
   },
   "century-21-class:AP6052": {
-   "aluguel": 2801.01,
+   "aluguel": 2800.0,
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-11-30"
   },
   "century-21-class:AP6371": {
    "aluguel": 2200.0,
@@ -4321,7 +4328,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -12651,7 +12658,7 @@
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "imobiliaria-senador:AP1102": {
    "aluguel": 4500.0,
@@ -13177,6 +13184,13 @@
    "desde": "2026-11-18",
    "ok": true,
    "visto": "2026-11-24"
+  },
+  "imobiliaria-veneza:09961.001": {
+   "aluguel": 2700.0,
+   "desde": "2026-11-30",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-11-30"
   },
   "imobiliaria-wn:AP0006-WETI": {
    "aluguel": 1850.0,
@@ -16334,7 +16348,9 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "JR3 Negócios Imobiliários": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -16985,7 +17001,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796036498
+  "Catuaí Imóveis": 1796040073
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-30"
