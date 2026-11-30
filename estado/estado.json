@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-11-29": 3,
-  "2026-11-30": 3
+  "2026-11-30": 4
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -713,11 +713,11 @@
    "visto": "2026-11-30"
   },
   "barreto-imoveis:AP3815-BAUV": {
-   "aluguel": 2700.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "barreto-imoveis:AP3822-BAUV": {
    "aluguel": 3900.0,
@@ -1224,6 +1224,29 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
+   "visto": "2026-11-30"
+  },
+  "camponesa-imoveis:AP1480-CAPC": {
+   "aluguel": 1500.0,
+   "dados": {
+    "aluguel": 1500.0,
+    "anunciante": "Camponesa Imóveis",
+    "area": 94,
+    "avisos": [
+     "distância não calculada: o anúncio não traz endereço completo"
+    ],
+    "bairro": "Centro",
+    "condominio": 550.0,
+    "elevador": true,
+    "fonte": "Camponesa Imóveis",
+    "quartos": 2,
+    "titulo": "Apartamento de 94 m² Centro - Londrina, aluguel por R$ 1.500/mês",
+    "total": 2050.0,
+    "url": "https://www.camponesaimoveis.com.br/imovel/apartamento-londrina-2-quartos-94-m/AP1480-CAPC",
+    "vagas": 1
+   },
+   "desde": "2026-11-30",
+   "ok": true,
    "visto": "2026-11-30"
   },
   "camponesa-imoveis:AP1513-CAPC": {
@@ -9701,7 +9724,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "imobiliaria-londrina-norte:AP0812-LONF": {
    "aluguel": 850.0,
@@ -10655,7 +10678,7 @@
    "visto": "2026-11-30"
   },
   "imobiliaria-perez:9501": {
-   "aluguel": 1800.0,
+   "aluguel": 1700.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
@@ -17089,7 +17112,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796068352
+  "Catuaí Imóveis": 1796071119
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-30"
