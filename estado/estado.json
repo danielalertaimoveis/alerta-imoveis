@@ -6068,6 +6068,13 @@
    "ok": false,
    "visto": "2026-11-27"
   },
+  "cmsouza:AP4265": {
+   "aluguel": 2800.0,
+   "desde": "2026-11-30",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
   "cmsouza:AP4359": {
    "aluguel": 14000.0,
    "desde": "2026-11-15",
@@ -6293,11 +6300,11 @@
    "visto": "2026-11-13"
   },
   "cmsouza:AP6186": {
-   "aluguel": 35000.0,
+   "aluguel": 32000.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-13"
+   "visto": "2026-11-30"
   },
   "cmsouza:AP6206": {
    "aluguel": 8000.0,
@@ -12710,7 +12717,7 @@
    "visto": "2026-11-30"
   },
   "imobiliaria-senador:AP1147": {
-   "aluguel": 650.0,
+   "aluguel": 700.0,
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
@@ -13148,7 +13155,7 @@
    "visto": "2026-11-23"
   },
   "imobiliaria-veneza:09943.001": {
-   "aluguel": 2000.0,
+   "aluguel": 1900.0,
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
@@ -13496,11 +13503,11 @@
    "visto": "2026-11-29"
   },
   "jr3-negocios-imobiliarios:191118": {
-   "aluguel": 3500.0,
+   "aluguel": 3300.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191123": {
    "aluguel": 3800.0,
@@ -13514,7 +13521,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191135": {
    "aluguel": 4700.0,
@@ -13535,7 +13542,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191159": {
    "aluguel": 1500.0,
@@ -13718,14 +13725,14 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191299": {
    "aluguel": 6200.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191301": {
    "aluguel": 3800.0,
@@ -13746,14 +13753,14 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191310": {
    "aluguel": 4500.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191314": {
    "aluguel": 3890.0,
@@ -13963,7 +13970,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191406": {
    "aluguel": 1980.0,
@@ -13991,7 +13998,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191412": {
    "aluguel": 1450.0,
@@ -14029,11 +14036,11 @@
    "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191422": {
-   "aluguel": 4000.0,
+   "aluguel": 3600.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191423": {
    "aluguel": 3300.0,
@@ -16348,9 +16355,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "JR3 Negócios Imobiliários": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17001,7 +17006,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796040073
+  "Catuaí Imóveis": 1796044211
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-30"
