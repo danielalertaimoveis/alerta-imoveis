@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-11-29": 3
+  "2026-11-29": 3,
+  "2026-11-30": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -1449,7 +1450,7 @@
    "visto": "2026-11-17"
   },
   "camponesa-imoveis:AP1738-CAPC": {
-   "aluguel": 1480.0,
+   "aluguel": 1450.0,
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -6402,7 +6403,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-11-30"
   },
   "cmsouza:AP6624": {
    "aluguel": 3650.0,
@@ -6826,6 +6827,13 @@
   },
   "cmsouza:AP7022": {
    "aluguel": 5500.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
+  "cmsouza:AP7025": {
+   "aluguel": 5800.0,
    "desde": "2026-11-30",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -8266,6 +8274,13 @@
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-11-29"
+  },
+  "imobiliaria-humaita:AP0566-HUMO": {
+   "aluguel": 3100.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
   },
   "imobiliaria-humaita:AP0609-HUMO": {
    "aluguel": 5100.0,
@@ -10319,30 +10334,30 @@
    "visto": "2026-11-30"
   },
   "imobiliaria-natal:AP0428_NATA": {
-   "aluguel": 2700.0,
+   "aluguel": 2699.0,
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
    "visto": "2026-11-30"
   },
   "imobiliaria-natal:AP0441_NATA": {
-   "aluguel": 3500.0,
+   "aluguel": 3499.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-30"
   },
   "imobiliaria-natal:AP0459_NATA": {
-   "aluguel": 1900.0,
+   "aluguel": 1899.0,
    "desde": "2026-11-12",
    "motivo": "mais de 15 min a pé",
    "ok": false,
    "visto": "2026-11-30"
   },
   "imobiliaria-natal:AP0460_NATA": {
-   "aluguel": 1900.0,
+   "aluguel": 1899.0,
    "dados": {
-    "aluguel": 1900.0,
+    "aluguel": 1899.0,
     "anunciante": "Imobiliária Natal",
     "area": 140,
     "avisos": [
@@ -10358,7 +10373,7 @@
     "minutos": 11.2,
     "quartos": 3,
     "titulo": "LOCAÇÃO APARTAMENTO REGIÃO CENTRAL DE LONDRINA, RUA BENJAMIN CONSTANT, 3 QUARTOS, 2 BANHEIRO",
-    "total": 2360.0,
+    "total": 2359.0,
     "url": "https://www.imobiliarianatal.com.br/imovel/apartamento/locacao/londrina/pr/centro/AP0460_NATA"
    },
    "desde": "2026-11-12",
@@ -10366,16 +10381,16 @@
    "visto": "2026-11-30"
   },
   "imobiliaria-natal:AP0517_NATA": {
-   "aluguel": 4500.0,
+   "aluguel": 4499.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-30"
   },
   "imobiliaria-natal:AP0531_NATA": {
-   "aluguel": 2200.0,
+   "aluguel": 2199.0,
    "dados": {
-    "aluguel": 2200.0,
+    "aluguel": 2199.0,
     "anunciante": "Imobiliária Natal",
     "area": 71,
     "bairro": "Vila Filipin",
@@ -10388,7 +10403,7 @@
     "quartos": 2,
     "rua": "Rua Amapá",
     "titulo": "LOCAÇÃO ED NOVITTA , TOTALMENTE MOBILIADO, PROX TERMINAL CENTRAL, 2 QUARTOS, 1 SUITE, 2 BANHEIROS , 1 VAGA.",
-    "total": 2700.0,
+    "total": 2699.0,
     "url": "https://www.imobiliarianatal.com.br/imovel/apartamento/locacao/londrina/pr/vila-filipin/AP0531_NATA",
     "vagas": 1
    },
@@ -10644,7 +10659,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-11-30"
   },
   "imobiliaria-perez:9868": {
    "aluguel": 1300.0,
@@ -10995,6 +11010,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-28"
+  },
+  "imobiliaria-raul-fulgencio:23716": {
+   "aluguel": 15800.0,
+   "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
   },
   "imobiliaria-raul-fulgencio:3072": {
    "aluguel": 1550.0,
@@ -13563,7 +13585,7 @@
    "desde": "2026-11-14",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-19"
+   "visto": "2026-11-30"
   },
   "jr3-negocios-imobiliarios:191142": {
    "aluguel": 12000.0,
@@ -14221,6 +14243,13 @@
    "aluguel": 4700.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-11-30"
+  },
+  "jr3-negocios-imobiliarios:191490": {
+   "aluguel": 3000.0,
+   "desde": "2026-11-30",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-11-30"
   },
@@ -14945,7 +14974,7 @@
    "visto": "2026-11-29"
   },
   "rd-one:AP0753-MOS8": {
-   "aluguel": 10000.0,
+   "aluguel": 10900.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -16122,6 +16151,11 @@
    "chave": "chaves-na-mao:18980817",
    "data": "11/11"
   },
+  "rua amapa|1000|2|2199": {
+   "anunciante": "Imobiliária Natal",
+   "chave": "imobiliaria-natal:AP0531_NATA",
+   "data": "30/11"
+  },
   "rua amapa|1000|2|2200": {
    "anunciante": "Imobiliária Natal",
    "chave": "imobiliaria-natal:AP0531_NATA",
@@ -17034,7 +17068,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796057042
+  "Catuaí Imóveis": 1796060888
  },
  "ultimo_resumo_disponiveis": "2026-11-29",
  "ultimo_status": "2026-11-30"
