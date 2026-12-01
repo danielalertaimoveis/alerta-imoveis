@@ -306,6 +306,13 @@
    "ok": false,
    "visto": "2026-12-01"
   },
+  "ag-prime-imoveis:675": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-01",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
    "desde": "2026-11-12",
@@ -1914,6 +1921,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-28"
+  },
+  "century-21-class:AP11269": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-01",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-01"
   },
   "century-21-class:AP11306": {
    "aluguel": 3700.0,
@@ -6099,6 +6113,13 @@
    "ok": false,
    "visto": "2026-11-23"
   },
+  "cmsouza:AP3688": {
+   "aluguel": 2700.0,
+   "desde": "2026-12-01",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
   "cmsouza:AP3763": {
    "aluguel": 2700.0,
    "desde": "2026-11-24",
@@ -6139,7 +6160,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-01"
   },
   "cmsouza:AP4265": {
    "aluguel": 2800.0,
@@ -13026,6 +13047,13 @@
    "ok": false,
    "visto": "2026-12-01"
   },
+  "imobiliaria-veneza:00095.005": {
+   "aluguel": 1700.0,
+   "desde": "2026-12-01",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
   "imobiliaria-veneza:00221.003": {
    "aluguel": 1300.0,
    "dados": {
@@ -15114,6 +15142,13 @@
    "ok": false,
    "visto": "2026-12-01"
   },
+  "premier-imoveis:AP1536": {
+   "aluguel": 2000.0,
+   "desde": "2026-12-01",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
   "rd-one:AP0169-MOS8": {
    "aluguel": 2000.0,
    "desde": "2026-11-14",
@@ -16606,7 +16641,12 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "Imobiliária Europa": 1,
+  "Imobiliária Humaitá": 1,
+  "Imobiliária Londrina Norte": 1,
+  "Imobiliária WN": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17257,7 +17297,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796148052
+  "Catuaí Imóveis": 1796154989
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
  "ultimo_status": "2026-12-01"
