@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-11-30": 4
+  "2026-11-30": 4,
+  "2026-12-01": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -2750,11 +2751,11 @@
    "visto": "2026-11-16"
   },
   "century-21-class:AP5628": {
-   "aluguel": 2480.0,
+   "aluguel": 2350.0,
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-11-19"
+   "visto": "2026-12-01"
   },
   "century-21-class:AP5712": {
    "aluguel": 1400.0,
@@ -3833,7 +3834,7 @@
    "desde": "2026-11-17",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:43179260": {
    "aluguel": 2800.0,
@@ -3949,7 +3950,7 @@
    "visto": "2026-12-01"
   },
   "chaves-na-mao:44319093": {
-   "aluguel": 2700.0,
+   "aluguel": 2699.0,
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
@@ -4197,14 +4198,14 @@
    "visto": "2026-12-01"
   },
   "chaves-na-mao:45250058": {
-   "aluguel": 1900.0,
+   "aluguel": 1949.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-01"
   },
   "chaves-na-mao:45250059": {
-   "aluguel": 1900.0,
+   "aluguel": 1949.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
@@ -4236,7 +4237,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:45477753": {
    "aluguel": 970.0,
@@ -4372,7 +4373,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -4681,7 +4682,7 @@
    "visto": "2026-12-01"
   },
   "chaves-na-mao:46884451": {
-   "aluguel": 2800.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
@@ -4794,7 +4795,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:47182772": {
    "aluguel": 1800.0,
@@ -4968,7 +4969,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-29"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:47825064": {
    "aluguel": 2800.0,
@@ -5596,7 +5597,7 @@
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:48805661": {
    "aluguel": 1950.0,
@@ -5803,7 +5804,7 @@
    "desde": "2026-11-20",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-01"
   },
   "chaves-na-mao:48940908": {
    "aluguel": 2900.0,
@@ -5813,9 +5814,9 @@
    "visto": "2026-12-01"
   },
   "chaves-na-mao:48959124": {
-   "aluguel": 2200.0,
+   "aluguel": 2199.0,
    "dados": {
-    "aluguel": 2200.0,
+    "aluguel": 2199.0,
     "anunciante": "IMOBILIÁRIA NATAL",
     "area": 71,
     "bairro": "Vila Filipin",
@@ -5828,8 +5829,8 @@
     "quartos": 2,
     "rua": "Rua Amapá",
     "titulo": "Locação ed novitta , totalmente mobiliado, prox terminal central, 2 quartos, 1 suite, 2 banheiros ,",
-    "total": 2700.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-vila-filipin-RS2200/id-48959124/",
+    "total": 2699.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-vila-filipin-RS2199/id-48959124/",
     "vagas": 1
    },
    "desde": "2026-11-17",
@@ -6145,7 +6146,7 @@
    "desde": "2026-11-15",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-19"
+   "visto": "2026-12-01"
   },
   "cmsouza:AP4781": {
    "aluguel": 11000.0,
@@ -6488,7 +6489,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-14"
+   "visto": "2026-12-01"
   },
   "cmsouza:AP6754": {
    "aluguel": 2900.0,
@@ -7894,6 +7895,26 @@
    "ok": true,
    "visto": "2026-12-01"
   },
+  "imobiliaria-atual:10147.001": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "Imobiliária Atual",
+    "avisos": [
+     "distância não calculada: o anúncio não traz endereço completo",
+     "condomínio não informado, o total pode passar do limite"
+    ],
+    "bairro": "Centro",
+    "fonte": "Imobiliária Atual",
+    "quartos": 2,
+    "total": 1800.0,
+    "url": "https://www.imobiliariaatual.com.br/imovel/apartamento-2-quartos-centro-londrina-com-garagem-locacao-rs-1800",
+    "vagas": 1
+   },
+   "desde": "2026-12-01",
+   "ok": true,
+   "visto": "2026-12-01"
+  },
   "imobiliaria-europa:AP0089-EURW": {
    "aluguel": 2650.0,
    "desde": "2026-11-11",
@@ -8387,6 +8408,13 @@
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-11-16"
+  },
+  "imobiliaria-humaita:AP0886-HUMO": {
+   "aluguel": 2400.0,
+   "desde": "2026-12-01",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-01"
   },
   "imobiliaria-humaita:AP0918-HUMO": {
    "aluguel": 2600.0,
@@ -9681,7 +9709,7 @@
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-01"
   },
   "imobiliaria-londrina-norte:AP0703-LONF": {
    "aluguel": 650.0,
@@ -9866,7 +9894,7 @@
    "visto": "2026-12-01"
   },
   "imobiliaria-londrina-norte:AP0848-LONF": {
-   "aluguel": 1600.0,
+   "aluguel": 1500.0,
    "desde": "2026-11-26",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -10788,6 +10816,13 @@
    "ok": false,
    "visto": "2026-11-23"
   },
+  "imobiliaria-raul-fulgencio:14271": {
+   "aluguel": null,
+   "desde": "2026-12-01",
+   "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
   "imobiliaria-raul-fulgencio:14479": {
    "aluguel": 1790.0,
    "desde": "2026-11-30",
@@ -11100,6 +11135,13 @@
    "aluguel": 15800.0,
    "desde": "2026-11-30",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
+  "imobiliaria-raul-fulgencio:23718": {
+   "aluguel": 2700.0,
+   "desde": "2026-12-01",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-01"
   },
@@ -14996,11 +15038,11 @@
    "visto": "2026-12-01"
   },
   "premier-imoveis:AP1525": {
-   "aluguel": 1600.0,
+   "aluguel": 1500.0,
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-01"
   },
   "premier-imoveis:AP1526": {
    "aluguel": 3300.0,
@@ -16192,12 +16234,18 @@
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-01"
+  },
+  "rd-one:AP3131-MOS8": {
+   "aluguel": 6400.0,
+   "desde": "2026-12-01",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-01"
   }
  },
  "cnm_grupos": {
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 41,
-  "street:19/187611/297065": 9
+  "approx:19/187611/297065": 40
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -17167,7 +17215,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796126524
+  "Catuaí Imóveis": 1796133681
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
  "ultimo_status": "2026-12-01"
