@@ -1952,6 +1952,13 @@
    "ok": false,
    "visto": "2026-11-24"
   },
+  "century-21-class:AP11549": {
+   "aluguel": 2200.0,
+   "desde": "2026-12-01",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
   "century-21-class:AP11562": {
    "aluguel": 1700.0,
    "desde": "2026-11-19",
@@ -6044,7 +6051,7 @@
    "visto": "2026-12-01"
   },
   "cmsouza:AP3005": {
-   "aluguel": 2900.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
@@ -6321,7 +6328,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-01"
   },
   "cmsouza:AP5957": {
    "aluguel": 4990.0,
@@ -6886,6 +6893,13 @@
   "cmsouza:AP7025": {
    "aluguel": 5800.0,
    "desde": "2026-11-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
+  "cmsouza:AP7027": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-01",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-01"
@@ -10817,9 +10831,9 @@
    "visto": "2026-11-23"
   },
   "imobiliaria-raul-fulgencio:14271": {
-   "aluguel": null,
+   "aluguel": 1950.0,
    "desde": "2026-12-01",
-   "motivo": "sem valor de aluguel",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-01"
   },
@@ -11142,6 +11156,13 @@
    "aluguel": 2700.0,
    "desde": "2026-12-01",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-01"
+  },
+  "imobiliaria-raul-fulgencio:23722": {
+   "aluguel": null,
+   "desde": "2026-12-01",
+   "motivo": "sem valor de aluguel",
    "ok": false,
    "visto": "2026-12-01"
   },
@@ -17215,7 +17236,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796133681
+  "Catuaí Imóveis": 1796141295
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
  "ultimo_status": "2026-12-01"
