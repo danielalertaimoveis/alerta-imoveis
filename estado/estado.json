@@ -1,8 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-11-30": 4,
   "2026-12-01": 2,
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -6056,6 +6055,30 @@
    "ok": false,
    "visto": "2026-12-02"
   },
+  "chaves-na-mao:49304437": {
+   "aluguel": 2100.0,
+   "dados": {
+    "aluguel": 2100.0,
+    "anunciante": "GOLD PR NEGÓCIOS IMOBILIÁRIOS",
+    "area": 66,
+    "bairro": "Centro",
+    "condominio": 600.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 902,
+    "minutos": 12.1,
+    "numero": "250",
+    "quartos": 2,
+    "rua": "Rua Prefeito Hugo Cabral",
+    "titulo": "Apartamento para locação, Centro, Londrina, PR",
+    "total": 2700.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-centro-115m2-RS2100/id-49304437/",
+    "vagas": 2
+   },
+   "desde": "2026-12-02",
+   "ok": true,
+   "visto": "2026-12-02"
+  },
   "chaves-na-mao:49309987": {
    "aluguel": 2200.0,
    "desde": "2026-11-28",
@@ -6518,6 +6541,13 @@
    "ok": false,
    "visto": "2026-11-24"
   },
+  "cmsouza:AP6510": {
+   "aluguel": 4300.0,
+   "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
   "cmsouza:AP6535": {
    "aluguel": 9850.0,
    "desde": "2026-11-15",
@@ -6719,7 +6749,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-02"
   },
   "cmsouza:AP6885": {
    "aluguel": 4500.0,
@@ -6997,6 +7027,13 @@
   "cmsouza:AP7030": {
    "aluguel": 5500.0,
    "desde": "2026-12-01",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
+  "cmsouza:AP7031": {
+   "aluguel": 3600.0,
+   "desde": "2026-12-02",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-02"
@@ -10942,9 +10979,9 @@
    "visto": "2026-12-02"
   },
   "imobiliaria-raul-fulgencio:14479": {
-   "aluguel": 1790.0,
+   "aluguel": null,
    "desde": "2026-11-30",
-   "motivo": "longe",
+   "motivo": "sem valor de aluguel",
    "ok": false,
    "visto": "2026-12-02"
   },
@@ -16384,7 +16421,7 @@
  },
  "cnm_grupos": {
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 41
+  "approx:19/187611/297065": 42
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -17358,8 +17395,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796207196
+  "Catuaí Imóveis": 1796212948
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
- "ultimo_status": "2026-12-01"
+ "ultimo_status": "2026-12-02"
 }
