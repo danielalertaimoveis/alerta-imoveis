@@ -313,6 +313,27 @@
    "ok": false,
    "visto": "2026-12-02"
   },
+  "ag-prime-imoveis:676": {
+   "aluguel": 8500.0,
+   "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
+  "ag-prime-imoveis:678": {
+   "aluguel": 5100.0,
+   "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
+  "ag-prime-imoveis:679": {
+   "aluguel": 6000.0,
+   "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
    "desde": "2026-11-12",
@@ -2635,6 +2656,20 @@
    "ok": false,
    "visto": "2026-12-02"
   },
+  "century-21-class:AP12361": {
+   "aluguel": 1100.0,
+   "desde": "2026-12-02",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
+  "century-21-class:AP12362": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-02",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
   "century-21-class:AP1237": {
    "aluguel": 2100.0,
    "desde": "2026-11-11",
@@ -2828,7 +2863,7 @@
    "visto": "2026-12-02"
   },
   "century-21-class:AP5712": {
-   "aluguel": 1400.0,
+   "aluguel": 1300.0,
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
@@ -3031,6 +3066,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-14"
+  },
+  "century-21-class:AP8516": {
+   "aluguel": 3000.0,
+   "desde": "2026-12-02",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-02"
   },
   "century-21-class:AP8574": {
    "aluguel": 2200.0,
@@ -8311,14 +8353,14 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2962-EURW": {
    "aluguel": 4500.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2964-EURW": {
    "aluguel": 3500.0,
@@ -8356,42 +8398,42 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2967-EURW": {
    "aluguel": 5950.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2968-EURW": {
    "aluguel": 24000.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2972-EURW": {
    "aluguel": 5500.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2978-EURW": {
    "aluguel": 3500.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2982-EURW": {
    "aluguel": 3900.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2987-EURW": {
    "aluguel": 3100.0,
@@ -8412,7 +8454,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-europa:AP2999-EURW": {
    "aluguel": 4200.0,
@@ -8725,7 +8767,7 @@
    "desde": "2026-11-14",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "imobiliaria-humaita:AP0989-HUMO": {
    "aluguel": 8000.0,
@@ -13618,7 +13660,7 @@
    "visto": "2026-11-24"
   },
   "imobiliaria-veneza:09961.001": {
-   "aluguel": 2700.0,
+   "aluguel": 3000.0,
    "desde": "2026-11-30",
    "motivo": "longe",
    "ok": false,
@@ -14632,6 +14674,13 @@
    "aluguel": 7100.0,
    "desde": "2026-11-30",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
+  "jr3-negocios-imobiliarios:191495": {
+   "aluguel": 1600.0,
+   "desde": "2026-12-02",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-02"
   },
@@ -17490,7 +17539,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796236370
+  "Catuaí Imóveis": 1796244141
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
  "ultimo_status": "2026-12-02"
