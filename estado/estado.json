@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-01": 2,
-  "2026-12-02": 2
+  "2026-12-02": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -375,6 +375,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-01"
+  },
+  "barreto-imoveis:AP3054-BAUV": {
+   "aluguel": 1200.0,
+   "desde": "2026-12-02",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-02"
   },
   "barreto-imoveis:AP3074-BAUV": {
    "aluguel": 2100.0,
@@ -1007,7 +1014,7 @@
    "visto": "2026-12-01"
   },
   "barreto-imoveis:AP3958-BAUV": {
-   "aluguel": 1800.0,
+   "aluguel": 1700.0,
    "desde": "2026-11-14",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -2577,7 +2584,7 @@
    "desde": "2026-11-24",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-02"
   },
   "century-21-class:AP12348": {
    "aluguel": 1990.0,
@@ -4429,7 +4436,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-02"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -6079,6 +6086,29 @@
    "ok": true,
    "visto": "2026-12-02"
   },
+  "chaves-na-mao:49309280": {
+   "aluguel": 1200.0,
+   "dados": {
+    "aluguel": 1200.0,
+    "anunciante": "ITAPUÃ EMPREENDIMENTOS IMOBILIÁRIOS SC LTDA",
+    "area": 53,
+    "bairro": "Vila Nova",
+    "condominio": 330.0,
+    "fonte": "Chaves na Mão",
+    "metros": 377,
+    "minutos": 5.1,
+    "numero": "337",
+    "quartos": 2,
+    "rua": "Rua Itapicuru",
+    "titulo": "Apartamento reformado para locação na Região Central I Vila Nova",
+    "total": 1530.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-vila-nova-70m2-RS1200/id-49309280/",
+    "vagas": 1
+   },
+   "desde": "2026-12-02",
+   "ok": true,
+   "visto": "2026-12-02"
+  },
   "chaves-na-mao:49309987": {
    "aluguel": 2200.0,
    "desde": "2026-11-28",
@@ -6092,6 +6122,13 @@
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-11-28"
+  },
+  "chaves-na-mao:49428334": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-02",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-02"
   },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
@@ -7560,6 +7597,13 @@
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-11-12"
+  },
+  "imob3m:AP1545-IMZ1": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
   },
   "imob3m:AP1619-IMZ1": {
    "aluguel": 1600.0,
@@ -13438,7 +13482,7 @@
    "visto": "2026-11-16"
   },
   "imobiliaria-veneza:09713.001": {
-   "aluguel": 2700.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-11",
    "motivo": "mais de 15 min a pé",
    "ok": false,
@@ -15248,6 +15292,13 @@
    "ok": false,
    "visto": "2026-12-02"
   },
+  "premier-imoveis:AP1537": {
+   "aluguel": 3000.0,
+   "desde": "2026-12-02",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
   "rd-one:AP0169-MOS8": {
    "aluguel": 2000.0,
    "desde": "2026-11-14",
@@ -16549,6 +16600,11 @@
    "chave": "88-imoveis:AP0345_OOIMOB",
    "data": "12/11"
   },
+  "rua itapicuru|337|2|1200": {
+   "anunciante": "ITAPUÃ EMPREENDIMENTOS IMOBILIÁRIOS SC LTDA",
+   "chave": "chaves-na-mao:49309280",
+   "data": "02/12"
+  },
   "rua itapicuru|337|2|1300": {
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:48544618",
@@ -16740,7 +16796,9 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "JR3 Negócios Imobiliários": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17024,6 +17082,10 @@
   "-23.30153,-51.17157": [
    7.9,
    593
+  ],
+  "-23.30169,-51.16506": [
+   5.1,
+   377
   ],
   "-23.30180,-51.16006": [
    13.0,
@@ -17395,7 +17457,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796212948
+  "Catuaí Imóveis": 1796220786
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
  "ultimo_status": "2026-12-02"
