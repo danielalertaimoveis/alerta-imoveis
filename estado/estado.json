@@ -1719,6 +1719,20 @@
    "ok": false,
    "visto": "2026-12-02"
   },
+  "catuai-imoveis:apartamento-para-alugar-palazzo-michelangelo-londrina-1": {
+   "aluguel": 2700.0,
+   "desde": "2026-12-02",
+   "motivo": "total acima do limite",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
+  "catuai-imoveis:apartamento-para-alugar-prime-paranagua-londrina": {
+   "aluguel": 2200.0,
+   "desde": "2026-12-02",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-02"
+  },
   "catuai-imoveis:apartamento-para-alugar-residencial-florenza-londrina": {
    "aluguel": 2400.0,
    "desde": "2026-11-11",
@@ -1776,11 +1790,11 @@
    "visto": "2026-11-26"
   },
   "century-21-class:AP0425": {
-   "aluguel": 3650.0,
+   "aluguel": 3600.0,
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-02"
   },
   "century-21-class:AP0474": {
    "aluguel": 2300.0,
@@ -3061,6 +3075,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-24"
+  },
+  "century-21-class:AP9475": {
+   "aluguel": 1450.0,
+   "desde": "2026-12-02",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-02"
   },
   "century-21-class:AP9589": {
    "aluguel": 24000.0,
@@ -6464,7 +6485,7 @@
    "desde": "2026-11-25",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-02"
   },
   "cmsouza:AP5940": {
    "aluguel": 4400.0,
@@ -17469,7 +17490,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796229205
+  "Catuaí Imóveis": 1796236370
  },
  "ultimo_resumo_disponiveis": "2026-12-01",
  "ultimo_status": "2026-12-02"
