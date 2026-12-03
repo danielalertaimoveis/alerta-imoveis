@@ -2274,7 +2274,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-03"
   },
   "century-21-class:AP12169": {
    "aluguel": 3801.01,
@@ -2501,6 +2501,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-14"
+  },
+  "century-21-class:AP12283": {
+   "aluguel": 3900.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
   },
   "century-21-class:AP12290": {
    "aluguel": 2800.0,
@@ -2811,7 +2818,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-26"
+   "visto": "2026-12-03"
   },
   "century-21-class:AP4247": {
    "aluguel": 2401.01,
@@ -6748,6 +6755,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "cmsouza:AP6531": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "cmsouza:AP6535": {
    "aluguel": 9850.0,
    "desde": "2026-11-15",
@@ -6789,6 +6803,13 @@
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-11-15"
+  },
+  "cmsouza:AP6720": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
   },
   "cmsouza:AP6731": {
    "aluguel": 3900.0,
@@ -6894,6 +6915,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-13"
+  },
+  "cmsouza:AP6848": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
   },
   "cmsouza:AP6849": {
    "aluguel": 8500.0,
@@ -8341,7 +8369,7 @@
    "visto": "2026-12-03"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -10022,6 +10050,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "imobiliaria-londrina-norte:AP0381-LONF": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-03",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "imobiliaria-londrina-norte:AP0432-LONF": {
    "aluguel": 990.0,
    "desde": "2026-11-11",
@@ -11261,6 +11296,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-17"
+  },
+  "imobiliaria-raul-fulgencio:15390": {
+   "aluguel": null,
+   "desde": "2026-12-03",
+   "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-03"
   },
   "imobiliaria-raul-fulgencio:16051": {
    "aluguel": 3900.0,
@@ -17749,7 +17791,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796307592
+  "Catuaí Imóveis": 1796316132
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
