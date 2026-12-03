@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-02": 3,
-  "2026-12-03": 4
+  "2026-12-03": 6
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -3296,6 +3296,58 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "chaves-na-mao:17626892": {
+   "aluguel": 2500.0,
+   "dados": {
+    "aluguel": 2500.0,
+    "anunciante": "IMOBILIÁRIA AVENIDA",
+    "area": 156,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Centro",
+    "condominio": 400.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 714,
+    "minutos": 9.5,
+    "quartos": 3,
+    "rua": "Rua Fernando De Noronha",
+    "titulo": "Apartamento",
+    "total": 2900.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-156m2-RS2500/id-17626892/",
+    "vagas": 1
+   },
+   "desde": "2026-12-03",
+   "ok": true,
+   "visto": "2026-12-03"
+  },
+  "chaves-na-mao:17627331": {
+   "aluguel": 1300.0,
+   "dados": {
+    "aluguel": 1300.0,
+    "anunciante": "IMOBILIÁRIA AVENIDA",
+    "area": 100,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Centro",
+    "condominio": 350.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 714,
+    "minutos": 9.5,
+    "quartos": 3,
+    "rua": "Rua Fernando De Noronha",
+    "titulo": "Apartamento",
+    "total": 1650.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-100m2-RS1300/id-17627331/",
+    "vagas": 1
+   },
+   "desde": "2026-12-03",
+   "ok": true,
+   "visto": "2026-12-03"
+  },
   "chaves-na-mao:17628175": {
    "aluguel": 2400.0,
    "desde": "2026-11-11",
@@ -6339,6 +6391,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "chaves-na-mao:49502640": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-03",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -8422,7 +8481,7 @@
    "visto": "2026-12-03"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -16898,7 +16957,8 @@
  },
  "cnm_grupos": {
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 43
+  "approx:19/187611/297065": 43,
+  "street:19/187611/297065": 9
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -17755,6 +17815,10 @@
    10.4,
    778
   ],
+  "-23.30771,-51.16541": [
+   9.5,
+   714
+  ],
   "-23.30816,-51.16912": [
    10.1,
    761
@@ -17901,7 +17965,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796330581
+  "Catuaí Imóveis": 1796336726
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
