@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-02": 3
+  "2026-12-02": 3,
+  "2026-12-03": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -4519,7 +4520,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-03"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -5965,7 +5966,7 @@
    "visto": "2026-12-03"
   },
   "chaves-na-mao:48900969": {
-   "aluguel": 2500.0,
+   "aluguel": 2200.0,
    "desde": "2026-11-15",
    "motivo": "mais de 15 min a pé",
    "ok": false,
@@ -6213,6 +6214,57 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "chaves-na-mao:49428345": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "IMOBILIÁRIA SANTAMÉRICA LTDA",
+    "area": 48,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Vila Filipin",
+    "condominio": 399.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 1013,
+    "minutos": 13.6,
+    "quartos": 2,
+    "titulo": "Apartamento para locação com 2 quartos no Edifício Spazio Libertá, região central de Londrina",
+    "total": 2199.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-vila-filipin-48m2-RS1800/id-49428345/",
+    "vagas": 1
+   },
+   "desde": "2026-12-03",
+   "ok": true,
+   "visto": "2026-12-03"
+  },
+  "chaves-na-mao:49428348": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "IMOBILIÁRIA SANTAMÉRICA LTDA",
+    "area": 90,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Centro",
+    "condominio": 679.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 729,
+    "minutos": 9.8,
+    "quartos": 3,
+    "rua": "Rua Gomes Carneiro",
+    "titulo": "Apartamento para locação com 3 quartos no Edifício Jatobá, no Centro de Londrina",
+    "total": 2479.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-90m2-RS1800/id-49428348/",
+    "vagas": 1
+   },
+   "desde": "2026-12-03",
+   "ok": true,
+   "visto": "2026-12-03"
+  },
   "chaves-na-mao:49456703": {
    "aluguel": 1600.0,
    "desde": "2026-12-02",
@@ -6229,6 +6281,13 @@
   },
   "chaves-na-mao:49470469": {
    "aluguel": 1970.0,
+   "desde": "2026-12-03",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
+  "chaves-na-mao:49477714": {
+   "aluguel": 2000.0,
    "desde": "2026-12-03",
    "motivo": "longe",
    "ok": false,
@@ -16695,7 +16754,7 @@
  },
  "cnm_grupos": {
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 42
+  "approx:19/187611/297065": 43
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -17019,9 +17078,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Europa": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17135,6 +17192,10 @@
   "rua fernando de noronha londrina": [
    -23.3076953,
    -51.1744515
+  ],
+  "rua gomes carneiro londrina": [
+   -23.3215399,
+   -51.1655826
   ],
   "rua guapore londrina": [
    -23.3076063,
@@ -17510,6 +17571,10 @@
    9.8,
    729
   ],
+  "-23.30670,-51.16308": [
+   9.8,
+   729
+  ],
   "-23.30673,-51.16819": [
    8.3,
    618
@@ -17684,7 +17749,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796299974
+  "Catuaí Imóveis": 1796307592
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
