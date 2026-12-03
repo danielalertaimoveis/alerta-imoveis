@@ -1698,6 +1698,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "camponesa-imoveis:AP1776-CAPC": {
+   "aluguel": 1500.0,
+   "desde": "2026-12-03",
+   "motivo": "sem garagem",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "catuai-imoveis:apartamento-a-venda-e-locacao-solar-saint-honore-londrina": {
    "aluguel": 7400.0,
    "desde": "2026-11-11",
@@ -6489,6 +6496,13 @@
    "ok": false,
    "visto": "2026-11-30"
   },
+  "cmsouza:AP4863": {
+   "aluguel": 10500.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "cmsouza:AP5032": {
    "aluguel": 3400.0,
    "desde": "2026-11-12",
@@ -6557,7 +6571,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-03"
   },
   "cmsouza:AP5451": {
    "aluguel": 10000.0,
@@ -6768,6 +6782,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-01"
+  },
+  "cmsouza:AP6543": {
+   "aluguel": 35000.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
   },
   "cmsouza:AP6548": {
    "aluguel": 4300.0,
@@ -11304,6 +11325,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "imobiliaria-raul-fulgencio:15400": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "imobiliaria-raul-fulgencio:16051": {
    "aluguel": 3900.0,
    "desde": "2026-11-23",
@@ -13448,6 +13476,13 @@
    "aluguel": 1700.0,
    "desde": "2026-11-24",
    "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
+  "imobiliaria-senador:AP1179": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-03",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-03"
   },
@@ -17791,7 +17826,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796316132
+  "Catuaí Imóveis": 1796323164
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
