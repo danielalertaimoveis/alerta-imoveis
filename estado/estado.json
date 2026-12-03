@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-02": 3,
-  "2026-12-03": 2
+  "2026-12-03": 4
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -1347,6 +1347,13 @@
    "ok": false,
    "visto": "2026-12-01"
   },
+  "camponesa-imoveis:AP1661-CAPC": {
+   "aluguel": 1850.0,
+   "desde": "2026-12-03",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "camponesa-imoveis:AP1668-CAPC": {
    "aluguel": 5500.0,
    "desde": "2026-11-12",
@@ -1731,6 +1738,31 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
+   "visto": "2026-12-03"
+  },
+  "catuai-imoveis:apartamento-para-alugar-campo-de-jales-londrina": {
+   "aluguel": 1850.0,
+   "dados": {
+    "aluguel": 1850.0,
+    "anunciante": "Catuaí Imóveis",
+    "area": 75,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Centro",
+    "condominio": 390.0,
+    "fonte": "Catuaí Imóveis",
+    "metros": 352,
+    "minutos": 4.7,
+    "quartos": 3,
+    "rua": "Rua Eduardo Benjamin Hosken",
+    "titulo": "Apartamento Para Alugar Campo De Jales Londrina",
+    "total": 2240.0,
+    "url": "https://www.catuaiimoveis.com.br/imovel/apartamento-para-alugar-campo-de-jales-londrina",
+    "vagas": 1
+   },
+   "desde": "2026-12-03",
+   "ok": true,
    "visto": "2026-12-03"
   },
   "catuai-imoveis:apartamento-para-alugar-coimbra-londrina": {
@@ -6403,7 +6435,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-03"
   },
   "cmsouza:AP3688": {
    "aluguel": 2700.0,
@@ -6938,7 +6970,7 @@
    "visto": "2026-11-13"
   },
   "cmsouza:AP6848": {
-   "aluguel": 3500.0,
+   "aluguel": 3300.0,
    "desde": "2026-12-03",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -10886,30 +10918,30 @@
    "visto": "2026-12-01"
   },
   "imobiliaria-natal:AP0428_NATA": {
-   "aluguel": 2699.0,
+   "aluguel": 2700.0,
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
    "visto": "2026-12-03"
   },
   "imobiliaria-natal:AP0441_NATA": {
-   "aluguel": 3499.0,
+   "aluguel": 3500.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-03"
   },
   "imobiliaria-natal:AP0459_NATA": {
-   "aluguel": 1949.0,
+   "aluguel": 1950.0,
    "desde": "2026-11-12",
    "motivo": "mais de 15 min a pé",
    "ok": false,
    "visto": "2026-12-03"
   },
   "imobiliaria-natal:AP0460_NATA": {
-   "aluguel": 1949.0,
+   "aluguel": 1950.0,
    "dados": {
-    "aluguel": 1949.0,
+    "aluguel": 1950.0,
     "anunciante": "Imobiliária Natal",
     "area": 140,
     "avisos": [
@@ -10925,7 +10957,7 @@
     "minutos": 11.2,
     "quartos": 3,
     "titulo": "LOCAÇÃO APARTAMENTO REGIÃO CENTRAL DE LONDRINA, RUA BENJAMIN CONSTANT, 3 QUARTOS, 1 BANHEIRO",
-    "total": 2409.0,
+    "total": 2410.0,
     "url": "https://www.imobiliarianatal.com.br/imovel/apartamento/locacao/londrina/pr/centro/AP0460_NATA"
    },
    "desde": "2026-11-12",
@@ -10933,7 +10965,7 @@
    "visto": "2026-12-03"
   },
   "imobiliaria-natal:AP0517_NATA": {
-   "aluguel": 4499.0,
+   "aluguel": 4500.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -11381,6 +11413,13 @@
    "ok": false,
    "visto": "2026-11-23"
   },
+  "imobiliaria-raul-fulgencio:20542": {
+   "aluguel": 4800.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "imobiliaria-raul-fulgencio:2197": {
    "aluguel": 4700.0,
    "desde": "2026-11-25",
@@ -11637,6 +11676,20 @@
    "aluguel": null,
    "desde": "2026-12-01",
    "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
+  "imobiliaria-raul-fulgencio:23735": {
+   "aluguel": 1000.0,
+   "desde": "2026-12-03",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
+  "imobiliaria-raul-fulgencio:23736": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-03",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-03"
   },
@@ -13559,6 +13612,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "imobiliaria-veneza:01839.003": {
+   "aluguel": 2450.0,
+   "desde": "2026-12-03",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "imobiliaria-veneza:01923.011": {
    "aluguel": 1650.0,
    "desde": "2026-11-12",
@@ -14903,6 +14963,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "jr3-negocios-imobiliarios:191499": {
+   "aluguel": 10500.0,
+   "desde": "2026-12-03",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-03"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -15526,7 +15593,7 @@
    "visto": "2026-12-03"
   },
   "premier-imoveis:AP1518": {
-   "aluguel": 24000.0,
+   "aluguel": 23990.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -17266,6 +17333,10 @@
    -23.304576,
    -51.1769738
   ],
+  "rua eduardo benjamin hosken londrina": [
+   -23.3048171,
+   -51.1678799
+  ],
   "rua fernando de noronha londrina": [
    -23.3076953,
    -51.1744515
@@ -17572,6 +17643,10 @@
    13.7,
    1020
   ],
+  "-23.30482,-51.16788": [
+   4.7,
+   352
+  ],
   "-23.30493,-51.17751": [
    20.5,
    1537
@@ -17826,7 +17901,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796323164
+  "Catuaí Imóveis": 1796330581
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
