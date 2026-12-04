@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-03": 6,
-  "2026-12-04": 2
+  "2026-12-04": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -1996,6 +1996,13 @@
    "ok": false,
    "visto": "2026-12-01"
   },
+  "century-21-class:AP11054": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-04",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "century-21-class:AP11125": {
    "aluguel": 1300.0,
    "desde": "2026-11-24",
@@ -2808,7 +2815,7 @@
    "visto": "2026-12-02"
   },
   "century-21-class:AP2961": {
-   "aluguel": 3500.0,
+   "aluguel": 4000.0,
    "desde": "2026-12-02",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -6454,6 +6461,30 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "chaves-na-mao:49562199": {
+   "aluguel": 1850.0,
+   "dados": {
+    "aluguel": 1850.0,
+    "anunciante": "CATUAÍ IMÓVEIS",
+    "area": 75,
+    "bairro": "Centro",
+    "condominio": 390.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 537,
+    "minutos": 7.2,
+    "numero": "173",
+    "quartos": 3,
+    "rua": "Rua Eduardo Benjamin Hosken",
+    "titulo": "Apartamento Para Alugar Campo De Jales Londrina",
+    "total": 2240.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-102m2-RS1850/id-49562199/",
+    "vagas": 1
+   },
+   "desde": "2026-12-04",
+   "ok": true,
+   "visto": "2026-12-04"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -7127,11 +7158,11 @@
    "visto": "2026-11-29"
   },
   "cmsouza:AP6855": {
-   "aluguel": 3300.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-19",
-   "motivo": "aluguel acima do limite",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-25"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP6860": {
    "aluguel": 3350.0,
@@ -8593,7 +8624,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -11655,11 +11686,11 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-raul-fulgencio:23516": {
-   "aluguel": 2500.0,
+   "aluguel": 2350.0,
    "desde": "2026-11-17",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-25"
+   "visto": "2026-12-04"
   },
   "imobiliaria-raul-fulgencio:23530": {
    "aluguel": 4200.0,
@@ -17234,6 +17265,11 @@
    "chave": "chaves-na-mao:26681723",
    "data": "11/11"
   },
+  "rua eduardo benjamin hosken|173|3|1850": {
+   "anunciante": "CATUAÍ IMÓVEIS",
+   "chave": "chaves-na-mao:49562199",
+   "data": "04/12"
+  },
   "rua fernando de noronha|608|3|2000": {
    "anunciante": "IMOBSTORE IMOBILIÁRIA",
    "chave": "chaves-na-mao:23698582",
@@ -17920,6 +17956,10 @@
    6.9,
    520
   ],
+  "-23.30586,-51.16988": [
+   7.2,
+   537
+  ],
   "-23.30601,-51.16556": [
    7.3,
    548
@@ -18142,7 +18182,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796413279
+  "Catuaí Imóveis": 1796416140
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
