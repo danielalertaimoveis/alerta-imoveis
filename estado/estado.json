@@ -8481,7 +8481,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -17283,8 +17283,9 @@
   }
  },
  "falhas": {
-  "Imobiliária Atual": 5,
-  "Imobiliária Veneza": 5
+  "Imobiliária Atual": 6,
+  "Imobiliária Monaco": 1,
+  "Imobiliária Veneza": 6
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -17968,7 +17969,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796368187
+  "Catuaí Imóveis": 1796374914
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
