@@ -2743,6 +2743,13 @@
    "ok": false,
    "visto": "2026-11-13"
   },
+  "century-21-class:AP1638": {
+   "aluguel": 4190.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "century-21-class:AP2265": {
    "aluguel": 3300.0,
    "desde": "2026-11-24",
@@ -2862,6 +2869,13 @@
    "aluguel": 2500.0,
    "desde": "2026-11-11",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
+  "century-21-class:AP4190": {
+   "aluguel": 3600.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-04"
   },
@@ -3018,6 +3032,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-01"
+  },
+  "century-21-class:AP6994": {
+   "aluguel": 3950.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
   },
   "century-21-class:AP7192": {
    "aluguel": 4700.0,
@@ -7531,6 +7552,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "crv-imobiliaria:AP2698_CRV": {
+   "aluguel": 1900.0,
+   "desde": "2026-12-04",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "crv-imobiliaria:AP3031_CRV": {
    "aluguel": 2600.0,
    "desde": "2026-11-11",
@@ -10437,7 +10465,7 @@
    "visto": "2026-11-11"
   },
   "imobiliaria-londrina-norte:AP0843-LONF": {
-   "aluguel": 950.0,
+   "aluguel": 930.0,
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -13479,7 +13507,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-senador:AP1100": {
-   "aluguel": 2200.0,
+   "aluguel": 2000.0,
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
@@ -17323,9 +17351,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Atual": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17734,6 +17760,10 @@
    2.4,
    181
   ],
+  "-23.30424,-51.17707": [
+   17.9,
+   1335
+  ],
   "-23.30445,-51.16958": [
    5.1,
    384
@@ -18008,7 +18038,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796393278
+  "Catuaí Imóveis": 1796397264
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
