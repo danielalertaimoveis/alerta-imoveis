@@ -2531,7 +2531,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-17"
+   "visto": "2026-12-04"
   },
   "century-21-class:AP12274": {
    "aluguel": 4800.0,
@@ -4201,7 +4201,7 @@
    "visto": "2026-12-04"
   },
   "chaves-na-mao:44319093": {
-   "aluguel": 2699.0,
+   "aluguel": 2700.0,
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
@@ -4449,14 +4449,14 @@
    "visto": "2026-12-04"
   },
   "chaves-na-mao:45250058": {
-   "aluguel": 1949.0,
+   "aluguel": 1950.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-04"
   },
   "chaves-na-mao:45250059": {
-   "aluguel": 1949.0,
+   "aluguel": 1950.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
@@ -6628,6 +6628,13 @@
    "ok": false,
    "visto": "2026-11-28"
   },
+  "cmsouza:AP5149": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-04",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "cmsouza:AP5152": {
    "aluguel": 6200.0,
    "desde": "2026-11-15",
@@ -7898,7 +7905,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imob3m:AP1434-IMZ1": {
    "aluguel": 5500.0,
@@ -8487,7 +8494,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -11450,6 +11457,13 @@
    "ok": false,
    "visto": "2026-11-17"
   },
+  "imobiliaria-raul-fulgencio:17760": {
+   "aluguel": 3950.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "imobiliaria-raul-fulgencio:18459": {
    "aluguel": 2700.0,
    "desde": "2026-11-26",
@@ -11762,6 +11776,13 @@
    "aluguel": 1800.0,
    "desde": "2026-12-03",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
+  "imobiliaria-raul-fulgencio:23745": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-04"
   },
@@ -13677,6 +13698,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "imobiliaria-veneza:01448.005": {
+   "aluguel": 3200.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "imobiliaria-veneza:01770.007": {
    "aluguel": 1600.0,
    "desde": "2026-11-11",
@@ -14360,7 +14388,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "jr3-negocios-imobiliarios:191159": {
    "aluguel": 1500.0,
@@ -17295,7 +17323,9 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "Imobiliária Atual": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17978,7 +18008,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796388900
+  "Catuaí Imóveis": 1796393278
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
