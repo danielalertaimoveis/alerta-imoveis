@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-03": 6,
-  "2026-12-04": 1
+  "2026-12-04": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -4565,9 +4565,9 @@
    "visto": "2026-12-04"
   },
   "chaves-na-mao:45591322": {
-   "aluguel": 2100.0,
+   "aluguel": 2150.0,
    "dados": {
-    "aluguel": 2100.0,
+    "aluguel": 2150.0,
     "anunciante": "CENTURY 21 CLASS IMÓVEIS",
     "area": 73,
     "bairro": "Centro",
@@ -4580,8 +4580,8 @@
     "quartos": 3,
     "rua": "Rua Belo Horizonte",
     "titulo": "Apartamento para alugar em Londrina, Centro, com 3 quartos, com 73.6 m², Edifício Maria Del Carmem",
-    "total": 2670.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-112m2-RS2100/id-45591322/",
+    "total": 2720.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-112m2-RS2150/id-45591322/",
     "vagas": 1
    },
    "desde": "2026-11-11",
@@ -6601,6 +6601,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "cmsouza:AP4255": {
+   "aluguel": 4000.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "cmsouza:AP4265": {
    "aluguel": 2800.0,
    "desde": "2026-11-30",
@@ -7210,6 +7217,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "cmsouza:AP6905": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "cmsouza:AP6914": {
    "aluguel": 3200.0,
    "desde": "2026-11-16",
@@ -7472,6 +7486,20 @@
   "cmsouza:AP7039": {
    "aluguel": 4000.0,
    "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
+  "cmsouza:AP7044": {
+   "aluguel": 7000.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
+  "cmsouza:AP7045": {
+   "aluguel": 3250.0,
+   "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-04"
@@ -11591,6 +11619,13 @@
    "ok": false,
    "visto": "2026-11-27"
   },
+  "imobiliaria-raul-fulgencio:22892": {
+   "aluguel": 8000.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "imobiliaria-raul-fulgencio:23069": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -11603,7 +11638,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-04"
   },
   "imobiliaria-raul-fulgencio:23436": {
    "aluguel": 4800.0,
@@ -11617,7 +11652,7 @@
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-04"
   },
   "imobiliaria-raul-fulgencio:23516": {
    "aluguel": 2500.0,
@@ -11659,7 +11694,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-04"
   },
   "imobiliaria-raul-fulgencio:23573": {
    "aluguel": 4800.0,
@@ -13810,6 +13845,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-12"
+  },
+  "imobiliaria-veneza:02266.003": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-04",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:02629.003": {
    "aluguel": 2100.0,
@@ -18100,7 +18142,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796408647
+  "Catuaí Imóveis": 1796413279
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
