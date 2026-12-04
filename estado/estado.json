@@ -305,6 +305,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "ag-prime-imoveis:674": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "ag-prime-imoveis:675": {
    "aluguel": 4500.0,
    "desde": "2026-12-01",
@@ -329,6 +336,13 @@
   "ag-prime-imoveis:679": {
    "aluguel": 6000.0,
    "desde": "2026-12-02",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
+  "ag-prime-imoveis:681": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-04"
@@ -6759,7 +6773,7 @@
    "desde": "2026-11-20",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-25"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP5834": {
    "aluguel": 3800.0,
@@ -7354,7 +7368,7 @@
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP7009": {
    "aluguel": 3900.0,
@@ -8536,7 +8550,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18059,7 +18073,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796401371
+  "Catuaí Imóveis": 1796405241
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
