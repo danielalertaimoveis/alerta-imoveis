@@ -17282,7 +17282,10 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "Imobiliária Atual": 1,
+  "Imobiliária Veneza": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17965,7 +17968,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796343271
+  "Catuaí Imóveis": 1796349756
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
