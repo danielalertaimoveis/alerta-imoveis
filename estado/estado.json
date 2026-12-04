@@ -2950,6 +2950,13 @@
    "ok": false,
    "visto": "2026-11-13"
   },
+  "century-21-class:AP5381": {
+   "aluguel": 4190.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "century-21-class:AP5429": {
    "aluguel": 3500.0,
    "desde": "2026-11-16",
@@ -8624,7 +8631,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18182,7 +18189,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796422779
+  "Catuaí Imóveis": 1796426303
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
