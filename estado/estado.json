@@ -8478,10 +8478,10 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -8492,7 +8492,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2458-EURW": {
    "aluguel": 2500.0,
@@ -8548,7 +8548,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2907-EURW": {
    "aluguel": 3200.0,
@@ -8578,7 +8578,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2943-EURW": {
    "aluguel": 2750.0,
@@ -8750,7 +8750,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP3015-EURW": {
    "aluguel": 2700.0,
@@ -16464,7 +16464,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "rd-one:AP2969-MOS8": {
    "aluguel": 5500.0,
@@ -17283,8 +17283,8 @@
   }
  },
  "falhas": {
-  "Imobiliária Atual": 2,
-  "Imobiliária Veneza": 2
+  "Imobiliária Atual": 3,
+  "Imobiliária Veneza": 3
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -17968,7 +17968,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796355558
+  "Catuaí Imóveis": 1796360780
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-03"
