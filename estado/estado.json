@@ -1,6 +1,5 @@
 {
  "alertas_por_dia": {
-  "2026-12-02": 3,
   "2026-12-03": 6
  },
  "anuncios": {
@@ -2730,6 +2729,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "century-21-class:AP12363": {
+   "aluguel": 2500.0,
+   "desde": "2026-12-04",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "century-21-class:AP1237": {
    "aluguel": 2100.0,
    "desde": "2026-11-11",
@@ -3987,7 +3993,7 @@
    "visto": "2026-12-04"
   },
   "chaves-na-mao:42658145": {
-   "aluguel": 2500.0,
+   "aluguel": 2100.0,
    "desde": "2026-11-11",
    "motivo": "mais de 15 min a pé",
    "ok": false,
@@ -8481,7 +8487,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -17283,8 +17289,8 @@
   }
  },
  "falhas": {
-  "Imobiliária Atual": 8,
-  "Imobiliária Veneza": 8
+  "Imobiliária Atual": 9,
+  "Imobiliária Veneza": 9
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -17968,8 +17974,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796381492
+  "Catuaí Imóveis": 1796384928
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
- "ultimo_status": "2026-12-03"
+ "ultimo_status": "2026-12-04"
 }
