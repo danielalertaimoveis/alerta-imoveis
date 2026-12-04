@@ -4624,7 +4624,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -6759,7 +6759,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-15"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP5979": {
    "aluguel": 4900.0,
@@ -7084,11 +7084,11 @@
    "visto": "2026-11-27"
   },
   "cmsouza:AP6871": {
-   "aluguel": 12500.0,
+   "aluguel": 11800.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP6874": {
    "aluguel": 4500.0,
@@ -7256,7 +7256,7 @@
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP6999": {
    "aluguel": 2500.0,
@@ -8395,7 +8395,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-atual:05115.001": {
    "aluguel": 2310.0,
@@ -8416,7 +8416,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-atual:10141.001": {
    "aluguel": 1500.0,
@@ -8436,7 +8436,7 @@
    },
    "desde": "2026-11-19",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-atual:10147.001": {
    "aluguel": 1800.0,
@@ -8456,7 +8456,7 @@
    },
    "desde": "2026-12-01",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP0089-EURW": {
    "aluguel": 2650.0,
@@ -8487,7 +8487,7 @@
    "visto": "2026-12-04"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -9097,7 +9097,7 @@
    "desde": "2026-11-23",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-humaita:AP1018-HUMO": {
    "aluguel": 1200.0,
@@ -11235,6 +11235,13 @@
    },
    "desde": "2026-11-24",
    "ok": true,
+   "visto": "2026-12-04"
+  },
+  "imobiliaria-perez:201": {
+   "aluguel": 1500.0,
+   "desde": "2026-12-04",
+   "motivo": "longe",
+   "ok": false,
    "visto": "2026-12-04"
   },
   "imobiliaria-perez:273": {
@@ -13609,7 +13616,7 @@
    "desde": "2026-12-01",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:00221.003": {
    "aluguel": 1300.0,
@@ -13640,7 +13647,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:00781.003": {
    "aluguel": 1100.0,
@@ -13661,28 +13668,28 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:01423.001": {
    "aluguel": 1390.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:01770.007": {
    "aluguel": 1600.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:01839.003": {
    "aluguel": 2450.0,
    "desde": "2026-12-03",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:01923.011": {
    "aluguel": 1650.0,
@@ -13703,21 +13710,21 @@
    "desde": "2026-11-26",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:02962.003": {
    "aluguel": 2100.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:03948.001": {
    "aluguel": 3600.0,
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:04002.003": {
    "aluguel": 1200.0,
@@ -13769,7 +13776,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:07193.001": {
    "aluguel": 2000.0,
@@ -13824,7 +13831,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:07849.001": {
    "aluguel": 2650.0,
@@ -13855,7 +13862,7 @@
    "desde": "2026-11-24",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:08461.001": {
    "aluguel": 1380.0,
@@ -13879,21 +13886,21 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:08541.001": {
    "aluguel": 2100.0,
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:08851.001": {
    "aluguel": 2700.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:08877.002": {
    "aluguel": 2050.0,
@@ -13907,21 +13914,21 @@
    "desde": "2026-11-11",
    "motivo": "mais de 15 min a pé",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09785.001": {
    "aluguel": 1890.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09811.007": {
    "aluguel": 3300.0,
    "desde": "2026-11-25",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09841.001": {
    "aluguel": 1800.0,
@@ -13935,14 +13942,14 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09884.001": {
    "aluguel": 3300.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09903.001": {
    "aluguel": 1700.0,
@@ -13956,7 +13963,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09933.001": {
    "aluguel": 1400.0,
@@ -13970,14 +13977,14 @@
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09944.001": {
    "aluguel": 2550.0,
    "desde": "2026-11-13",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-veneza:09949.001": {
    "aluguel": 1400.0,
@@ -14008,7 +14015,7 @@
    "desde": "2026-11-30",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-04"
   },
   "imobiliaria-wn:AP0006-WETI": {
    "aluguel": 1850.0,
@@ -17288,10 +17295,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Atual": 9,
-  "Imobiliária Veneza": 9
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -17974,7 +17978,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796384928
+  "Catuaí Imóveis": 1796388900
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
