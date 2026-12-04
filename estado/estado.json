@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-03": 6
+  "2026-12-03": 6,
+  "2026-12-04": 1
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -2842,9 +2843,9 @@
    "visto": "2026-11-26"
   },
   "century-21-class:AP4044": {
-   "aluguel": 2100.0,
+   "aluguel": 2150.0,
    "dados": {
-    "aluguel": 2100.0,
+    "aluguel": 2150.0,
     "anunciante": "Century 21 Class",
     "area": 73,
     "bairro": "Centro",
@@ -2857,13 +2858,13 @@
     "quartos": 3,
     "rua": "Rua Belo Horizonte",
     "titulo": "Apartamento para alugar em Londrina, Centro, com 3 quartos, com 73.6 m², Edifício Maria Del Carmem",
-    "total": 2670.0,
+    "total": 2720.0,
     "url": "https://www.c21class.com.br/imoveis/apartamento-locacao-3-dormitorios-1-vaga-73m2-londrina-centro-AP4044",
     "vagas": 1
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-11-24"
+   "visto": "2026-12-04"
   },
   "century-21-class:AP4066": {
    "aluguel": 3301.01,
@@ -2998,6 +2999,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "century-21-class:AP6216": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "century-21-class:AP6371": {
    "aluguel": 2200.0,
    "desde": "2026-11-11",
@@ -3081,6 +3089,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-23"
+  },
+  "century-21-class:AP7469": {
+   "aluguel": 7200.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
   },
   "century-21-class:AP7495": {
    "aluguel": 2500.0,
@@ -6510,11 +6525,11 @@
    "visto": "2026-12-04"
   },
   "cmsouza:AP3456": {
-   "aluguel": 3700.0,
+   "aluguel": 3600.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-15"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP3468": {
    "aluguel": 2800.0,
@@ -6682,7 +6697,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-13"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP5210": {
    "aluguel": 7450.0,
@@ -6969,7 +6984,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-15"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP6720": {
    "aluguel": 4500.0,
@@ -7354,14 +7369,14 @@
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP7007": {
    "aluguel": 2800.0,
    "desde": "2026-11-19",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-25"
+   "visto": "2026-12-04"
   },
   "cmsouza:AP7008": {
    "aluguel": 6950.0,
@@ -14727,6 +14742,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "jr3-negocios-imobiliarios:191340": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-04"
+  },
   "jr3-negocios-imobiliarios:191343": {
    "aluguel": 6000.0,
    "desde": "2026-11-14",
@@ -17150,6 +17172,11 @@
    "chave": "chaves-na-mao:45591322",
    "data": "11/11"
   },
+  "rua belo horizonte|99|3|2150": {
+   "anunciante": "Century 21 Class",
+   "chave": "century-21-class:AP4044",
+   "data": "04/12"
+  },
   "rua benjamin constant|1551|2|3000": {
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:45269829",
@@ -18073,7 +18100,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796405241
+  "Catuaí Imóveis": 1796408647
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
