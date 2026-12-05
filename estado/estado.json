@@ -8635,10 +8635,10 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -8649,7 +8649,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-europa:AP2458-EURW": {
    "aluguel": 2500.0,
@@ -8705,7 +8705,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-europa:AP2907-EURW": {
    "aluguel": 3200.0,
@@ -8735,7 +8735,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-europa:AP2943-EURW": {
    "aluguel": 2750.0,
@@ -8907,7 +8907,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-europa:AP3015-EURW": {
    "aluguel": 2700.0,
@@ -18200,7 +18200,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796446639
+  "Catuaí Imóveis": 1796450228
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
