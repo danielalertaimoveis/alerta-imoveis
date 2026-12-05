@@ -8638,7 +8638,7 @@
    "visto": "2026-12-05"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -11615,6 +11615,13 @@
    "ok": false,
    "visto": "2026-12-05"
   },
+  "imobiliaria-raul-fulgencio:18333": {
+   "aluguel": null,
+   "desde": "2026-12-05",
+   "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-05"
+  },
   "imobiliaria-raul-fulgencio:18459": {
    "aluguel": 2700.0,
    "desde": "2026-11-26",
@@ -11669,7 +11676,7 @@
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-raul-fulgencio:23069": {
    "aluguel": 3650.0,
@@ -11739,7 +11746,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "imobiliaria-raul-fulgencio:23573": {
    "aluguel": 4800.0,
@@ -18200,7 +18207,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796450228
+  "Catuaí Imóveis": 1796454083
  },
  "ultimo_resumo_disponiveis": "2026-12-03",
  "ultimo_status": "2026-12-04"
