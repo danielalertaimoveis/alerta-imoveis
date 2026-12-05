@@ -6410,7 +6410,7 @@
    "visto": "2026-12-05"
   },
   "chaves-na-mao:49309987": {
-   "aluguel": 2200.0,
+   "aluguel": 2300.0,
    "desde": "2026-11-28",
    "motivo": "longe",
    "ok": false,
@@ -6538,6 +6538,20 @@
    },
    "desde": "2026-12-04",
    "ok": true,
+   "visto": "2026-12-05"
+  },
+  "chaves-na-mao:49580267": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-05",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-05"
+  },
+  "chaves-na-mao:49581003": {
+   "aluguel": 1900.0,
+   "desde": "2026-12-05",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
    "visto": "2026-12-05"
   },
   "cmsouza:AP0031": {
@@ -17288,7 +17302,7 @@
  },
  "cnm_grupos": {
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 43,
+  "approx:19/187611/297065": 41,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -18300,6 +18314,10 @@
    16.1,
    1192
   ],
+  "-23.31214,-51.16795": [
+   16.2,
+   1214
+  ],
   "-23.31215,-51.16784": [
    16.2,
    1213
@@ -18318,7 +18336,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796474223
+  "Catuaí Imóveis": 1796478444
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-05"
