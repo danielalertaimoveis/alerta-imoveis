@@ -6827,6 +6827,13 @@
    "ok": false,
    "visto": "2026-12-02"
   },
+  "cmsouza:AP5314": {
+   "aluguel": 3300.0,
+   "desde": "2026-12-05",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-05"
+  },
   "cmsouza:AP5396": {
    "aluguel": 2500.0,
    "desde": "2026-11-14",
@@ -18336,7 +18343,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796478444
+  "Catuaí Imóveis": 1796481180
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-05"
