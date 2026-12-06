@@ -8735,7 +8735,7 @@
    "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -17652,8 +17652,8 @@
   }
  },
  "falhas": {
-  "AG Prime Imóveis": 14,
-  "Imobiliária Raul Fulgêncio": 14
+  "AG Prime Imóveis": 15,
+  "Imobiliária Raul Fulgêncio": 15
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -18353,7 +18353,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796550726
+  "Catuaí Imóveis": 1796554135
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-05"
