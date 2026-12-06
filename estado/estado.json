@@ -266,14 +266,14 @@
    "desde": "2026-11-25",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:665": {
    "aluguel": 7900.0,
    "desde": "2026-11-25",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:666": {
    "aluguel": 2800.0,
@@ -287,63 +287,63 @@
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:668": {
    "aluguel": 3900.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:670": {
    "aluguel": 3500.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:674": {
    "aluguel": 3500.0,
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:675": {
    "aluguel": 4500.0,
    "desde": "2026-12-01",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:676": {
    "aluguel": 8500.0,
    "desde": "2026-12-02",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:678": {
    "aluguel": 5100.0,
    "desde": "2026-12-02",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:679": {
    "aluguel": 6000.0,
    "desde": "2026-12-02",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "ag-prime-imoveis:681": {
    "aluguel": 3500.0,
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
@@ -11715,14 +11715,14 @@
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-raul-fulgencio:18333": {
    "aluguel": null,
    "desde": "2026-12-05",
    "motivo": "sem valor de aluguel",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-raul-fulgencio:18459": {
    "aluguel": 2700.0,
@@ -11778,7 +11778,7 @@
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-raul-fulgencio:23069": {
    "aluguel": 3650.0,
@@ -17649,10 +17649,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "AG Prime Imóveis": 17,
-  "Imobiliária Raul Fulgêncio": 17
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -18351,7 +18348,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796560264
+  "Catuaí Imóveis": 1796564337
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-06"
