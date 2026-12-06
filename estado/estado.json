@@ -1,7 +1,5 @@
 {
- "alertas_por_dia": {
-  "2026-12-04": 3
- },
+ "alertas_por_dia": {},
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
    "aluguel": 2800.0,
@@ -4736,7 +4734,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -8735,7 +8733,7 @@
    "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -17652,8 +17650,8 @@
   }
  },
  "falhas": {
-  "AG Prime Imóveis": 16,
-  "Imobiliária Raul Fulgêncio": 16
+  "AG Prime Imóveis": 17,
+  "Imobiliária Raul Fulgêncio": 17
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -18353,8 +18351,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796557267
+  "Catuaí Imóveis": 1796560264
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
- "ultimo_status": "2026-12-05"
+ "ultimo_status": "2026-12-06"
 }
