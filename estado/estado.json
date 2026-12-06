@@ -8735,7 +8735,7 @@
    "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -9032,7 +9032,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP3029-EURW": {
    "aluguel": 1950.0,
@@ -9121,28 +9121,28 @@
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP3063-EURW": {
    "aluguel": 1500.0,
    "desde": "2026-11-27",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP3064-EURW": {
    "aluguel": 3900.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-europa:AP3069-EURW": {
    "aluguel": null,
    "desde": "2026-12-02",
    "motivo": "sem valor de aluguel",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-humaita:AP0390-HUMO": {
    "aluguel": 3850.0,
@@ -10724,7 +10724,7 @@
    "desde": "2026-11-12",
    "motivo": "sem garagem",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP0899-MONA": {
    "aluguel": 3100.0,
@@ -10796,7 +10796,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP2326-MONA": {
    "aluguel": 2200.0,
@@ -10831,7 +10831,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP2767-MONA": {
    "aluguel": 1250.0,
@@ -10852,7 +10852,7 @@
    "desde": "2026-11-12",
    "motivo": "sem garagem",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP2901-MONA": {
    "aluguel": 3400.0,
@@ -10950,7 +10950,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP4434-MONA": {
    "aluguel": 7000.0,
@@ -11142,7 +11142,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP4600-MONA": {
    "aluguel": 1400.0,
@@ -11163,7 +11163,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "imobiliaria-monaco:AP4614-MONA": {
    "aluguel": 9200.0,
@@ -17652,8 +17652,8 @@
   }
  },
  "falhas": {
-  "AG Prime Imóveis": 9,
-  "Imobiliária Raul Fulgêncio": 9
+  "AG Prime Imóveis": 10,
+  "Imobiliária Raul Fulgêncio": 10
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -18353,7 +18353,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796529352
+  "Catuaí Imóveis": 1796533339
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-05"
