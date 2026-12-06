@@ -17652,8 +17652,9 @@
   }
  },
  "falhas": {
-  "AG Prime Imóveis": 11,
-  "Imobiliária Raul Fulgêncio": 11
+  "AG Prime Imóveis": 12,
+  "Imobiliária Raul Fulgêncio": 12,
+  "JR3 Negócios Imobiliários": 1
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -18353,7 +18354,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796536684
+  "Catuaí Imóveis": 1796540640
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-05"
