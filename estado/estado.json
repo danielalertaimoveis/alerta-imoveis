@@ -345,6 +345,13 @@
    "ok": false,
    "visto": "2026-12-07"
   },
+  "ag-prime-imoveis:684": {
+   "aluguel": 6000.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
    "desde": "2026-11-12",
@@ -18439,7 +18446,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796661675
+  "Catuaí Imóveis": 1796665321
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
