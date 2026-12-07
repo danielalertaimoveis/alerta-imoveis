@@ -1,6 +1,6 @@
 {
  "alertas_por_dia": {
-  "2026-12-07": 1
+  "2026-12-07": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -3565,7 +3565,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-03"
+   "visto": "2026-12-07"
   },
   "chaves-na-mao:19046806": {
    "aluguel": 2600.0,
@@ -6580,23 +6580,23 @@
    "visto": "2026-12-07"
   },
   "chaves-na-mao:49562199": {
-   "aluguel": 1850.0,
+   "aluguel": 1790.0,
    "dados": {
-    "aluguel": 1850.0,
+    "aluguel": 1790.0,
     "anunciante": "CATUAÍ IMÓVEIS",
     "area": 75,
     "bairro": "Centro",
     "condominio": 390.0,
     "elevador": true,
     "fonte": "Chaves na Mão",
-    "metros": 537,
-    "minutos": 7.2,
+    "metros": 534,
+    "minutos": 7.1,
     "numero": "173",
     "quartos": 3,
     "rua": "Rua Eduardo Benjamin Hosken",
     "titulo": "Apartamento Para Alugar Campo De Jales Londrina",
-    "total": 2240.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-102m2-RS1850/id-49562199/",
+    "total": 2180.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-102m2-RS1790/id-49562199/",
     "vagas": 1
    },
    "desde": "2026-12-04",
@@ -7121,6 +7121,20 @@
    "ok": false,
    "visto": "2026-11-28"
   },
+  "cmsouza:AP6500": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "cmsouza:AP6501": {
+   "aluguel": 3800.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
   "cmsouza:AP6506": {
    "aluguel": 4500.0,
    "desde": "2026-11-14",
@@ -7283,11 +7297,11 @@
    "visto": "2026-11-24"
   },
   "cmsouza:AP6826": {
-   "aluguel": 4500.0,
+   "aluguel": 4300.0,
    "desde": "2026-11-28",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-07"
   },
   "cmsouza:AP6829": {
    "aluguel": 2970.0,
@@ -7841,6 +7855,13 @@
    "motivo": "total acima do limite",
    "ok": false,
    "visto": "2026-12-02"
+  },
+  "crv-imobiliaria:AP4642_CRV": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-07",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-07"
   },
   "crv-imobiliaria:AP4673_CRV": {
    "aluguel": 2800.0,
@@ -9233,6 +9254,28 @@
    "desde": "2026-12-02",
    "motivo": "sem valor de aluguel",
    "ok": false,
+   "visto": "2026-12-07"
+  },
+  "imobiliaria-humaita:AP0245-HUMO": {
+   "aluguel": 2100.0,
+   "dados": {
+    "aluguel": 2100.0,
+    "anunciante": "Imobiliária Humaitá",
+    "area": 130,
+    "avisos": [
+     "distância não calculada: o anúncio não traz endereço completo"
+    ],
+    "bairro": "Centro",
+    "condominio": 450.0,
+    "fonte": "Imobiliária Humaitá",
+    "quartos": 3,
+    "titulo": "Apartamento de 130 m² Centro - Londrina, aluguel por R$ 2.100/mês",
+    "total": 2550.0,
+    "url": "https://www.imobiliariahumaita.com.br/imovel/apartamento-londrina-3-quartos-130-m/AP0245-HUMO",
+    "vagas": 1
+   },
+   "desde": "2026-12-07",
+   "ok": true,
    "visto": "2026-12-07"
   },
   "imobiliaria-humaita:AP0390-HUMO": {
@@ -11310,7 +11353,7 @@
    "desde": "2026-11-26",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-07"
   },
   "imobiliaria-natal:AP0204_NATA": {
    "aluguel": 1400.0,
@@ -17572,6 +17615,11 @@
    "chave": "chaves-na-mao:26681723",
    "data": "11/11"
   },
+  "rua eduardo benjamin hosken|173|3|1790": {
+   "anunciante": "CATUAÍ IMÓVEIS",
+   "chave": "chaves-na-mao:49562199",
+   "data": "07/12"
+  },
   "rua eduardo benjamin hosken|173|3|1850": {
    "anunciante": "CATUAÍ IMÓVEIS",
    "chave": "chaves-na-mao:49562199",
@@ -18215,6 +18263,10 @@
    17.9,
    1335
   ],
+  "-23.30440,-51.17582": [
+   15.7,
+   1167
+  ],
   "-23.30445,-51.16958": [
    5.1,
    384
@@ -18266,6 +18318,10 @@
   "-23.30575,-51.16528": [
    6.9,
    520
+  ],
+  "-23.30582,-51.16987": [
+   7.1,
+   534
   ],
   "-23.30586,-51.16988": [
    7.2,
@@ -18497,7 +18553,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796674260
+  "Catuaí Imóveis": 1796677508
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
