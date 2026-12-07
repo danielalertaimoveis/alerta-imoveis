@@ -6944,6 +6944,13 @@
    "ok": false,
    "visto": "2026-12-07"
   },
+  "cmsouza:AP5815": {
+   "aluguel": 3800.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
   "cmsouza:AP5826": {
    "aluguel": 2800.0,
    "desde": "2026-11-20",
@@ -7195,6 +7202,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-16"
+  },
+  "cmsouza:AP6789": {
+   "aluguel": 3400.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
   },
   "cmsouza:AP6790": {
    "aluguel": 4400.0,
@@ -7600,7 +7614,7 @@
    "desde": "2026-11-30",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-07"
   },
   "cmsouza:AP7027": {
    "aluguel": 4500.0,
@@ -8293,7 +8307,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imob3m:AP1815-IMZ1": {
    "aluguel": 2400.0,
@@ -18425,7 +18439,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796658017
+  "Catuaí Imóveis": 1796661675
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
