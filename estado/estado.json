@@ -759,7 +759,7 @@
    "visto": "2026-12-07"
   },
   "barreto-imoveis:AP3815-BAUV": {
-   "aluguel": 2600.0,
+   "aluguel": 2400.0,
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -1956,7 +1956,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-11"
+   "visto": "2026-12-07"
   },
   "century-21-class:AP10403": {
    "aluguel": 3401.01,
@@ -2018,6 +2018,13 @@
    "aluguel": 2800.0,
    "desde": "2026-12-04",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "century-21-class:AP11103": {
+   "aluguel": 6900.1,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-07"
   },
@@ -3270,6 +3277,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-27"
+  },
+  "century-21-class:AP8726": {
+   "aluguel": 3380.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
   },
   "century-21-class:AP9204": {
    "aluguel": 2150.0,
@@ -8754,7 +8768,7 @@
    "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -11869,7 +11883,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-07"
   },
   "imobiliaria-raul-fulgencio:23573": {
    "aluguel": 4800.0,
@@ -18369,7 +18383,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796641534
+  "Catuaí Imóveis": 1796644647
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
