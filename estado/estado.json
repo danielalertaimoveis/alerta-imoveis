@@ -8744,10 +8744,10 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -8758,7 +8758,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2458-EURW": {
    "aluguel": 2500.0,
@@ -8814,7 +8814,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2907-EURW": {
    "aluguel": 3200.0,
@@ -8844,7 +8844,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2943-EURW": {
    "aluguel": 2750.0,
@@ -9016,7 +9016,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP3015-EURW": {
    "aluguel": 2700.0,
@@ -10736,7 +10736,7 @@
    "desde": "2026-11-12",
    "motivo": "sem garagem",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP0899-MONA": {
    "aluguel": 3100.0,
@@ -10808,7 +10808,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP2326-MONA": {
    "aluguel": 2200.0,
@@ -10843,7 +10843,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP2767-MONA": {
    "aluguel": 1250.0,
@@ -10864,7 +10864,7 @@
    "desde": "2026-11-12",
    "motivo": "sem garagem",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP2901-MONA": {
    "aluguel": 3400.0,
@@ -10962,7 +10962,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP4434-MONA": {
    "aluguel": 7000.0,
@@ -11154,7 +11154,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP4600-MONA": {
    "aluguel": 1400.0,
@@ -11175,7 +11175,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-06"
+   "visto": "2026-12-07"
   },
   "imobiliaria-monaco:AP4614-MONA": {
    "aluguel": 9200.0,
@@ -18362,7 +18362,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796620434
+  "Catuaí Imóveis": 1796628314
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-06"
