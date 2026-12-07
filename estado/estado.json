@@ -1,5 +1,7 @@
 {
- "alertas_por_dia": {},
+ "alertas_por_dia": {
+  "2026-12-07": 1
+ },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
    "aluguel": 2800.0,
@@ -347,6 +349,13 @@
   },
   "ag-prime-imoveis:684": {
    "aluguel": 6000.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "ag-prime-imoveis:685": {
+   "aluguel": 3500.0,
    "desde": "2026-12-07",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -1780,9 +1789,9 @@
    "visto": "2026-12-07"
   },
   "catuai-imoveis:apartamento-para-alugar-campo-de-jales-londrina": {
-   "aluguel": 1850.0,
+   "aluguel": 1790.0,
    "dados": {
-    "aluguel": 1850.0,
+    "aluguel": 1790.0,
     "anunciante": "Catuaí Imóveis",
     "area": 75,
     "avisos": [
@@ -1796,7 +1805,7 @@
     "quartos": 3,
     "rua": "Rua Eduardo Benjamin Hosken",
     "titulo": "Apartamento Para Alugar Campo De Jales Londrina",
-    "total": 2240.0,
+    "total": 2180.0,
     "url": "https://www.catuaiimoveis.com.br/imovel/apartamento-para-alugar-campo-de-jales-londrina",
     "vagas": 1
    },
@@ -1961,6 +1970,13 @@
   "century-21-class:AP10388": {
    "aluguel": 8000.0,
    "desde": "2026-11-11",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "century-21-class:AP10389": {
+   "aluguel": 6000.0,
+   "desde": "2026-12-07",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-07"
@@ -2622,6 +2638,13 @@
    "ok": false,
    "visto": "2026-12-07"
   },
+  "century-21-class:AP12279": {
+   "aluguel": 2050.0,
+   "desde": "2026-12-07",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
   "century-21-class:AP12283": {
    "aluguel": 3900.0,
    "desde": "2026-12-03",
@@ -2679,7 +2702,7 @@
    "visto": "2026-11-13"
   },
   "century-21-class:AP12311": {
-   "aluguel": 2400.0,
+   "aluguel": 2500.0,
    "desde": "2026-12-07",
    "motivo": "quartos a menos",
    "ok": false,
@@ -3242,6 +3265,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-28"
+  },
+  "century-21-class:AP8088": {
+   "aluguel": 1250.0,
+   "desde": "2026-12-07",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-07"
   },
   "century-21-class:AP8390": {
    "aluguel": 2800.0,
@@ -13879,7 +13909,7 @@
    "visto": "2026-12-07"
   },
   "imobiliaria-senador:AP1139": {
-   "aluguel": 1980.0,
+   "aluguel": 1850.0,
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
@@ -15061,6 +15091,13 @@
    "aluguel": 11000.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "jr3-negocios-imobiliarios:191351": {
+   "aluguel": 1300.0,
+   "desde": "2026-12-07",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-07"
   },
@@ -18446,7 +18483,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796665321
+  "Catuaí Imóveis": 1796668875
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
