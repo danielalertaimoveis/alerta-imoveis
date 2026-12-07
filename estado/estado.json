@@ -5066,7 +5066,7 @@
    "visto": "2026-12-07"
   },
   "chaves-na-mao:46751142": {
-   "aluguel": 1980.0,
+   "aluguel": 1850.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
@@ -8847,7 +8847,7 @@
    "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18553,7 +18553,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796677508
+  "Catuaí Imóveis": 1796681103
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
