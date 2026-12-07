@@ -17013,7 +17013,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-06"
   },
   "rd-one:AP3034-MOS8": {
    "aluguel": 5500.0,
@@ -18362,7 +18362,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796604913
+  "Catuaí Imóveis": 1796609912
  },
  "ultimo_resumo_disponiveis": "2026-12-05",
  "ultimo_status": "2026-12-06"
