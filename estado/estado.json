@@ -7241,7 +7241,7 @@
    "visto": "2026-11-16"
   },
   "cmsouza:AP6789": {
-   "aluguel": 3400.0,
+   "aluguel": 3500.0,
    "desde": "2026-12-07",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -7392,7 +7392,7 @@
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-07"
   },
   "cmsouza:AP6898": {
    "aluguel": 4500.0,
@@ -10790,7 +10790,7 @@
    "visto": "2026-12-07"
   },
   "imobiliaria-londrina-norte:AP0848-LONF": {
-   "aluguel": 1500.0,
+   "aluguel": 1300.0,
    "desde": "2026-11-26",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -12180,6 +12180,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-04"
+  },
+  "imobiliaria-raul-fulgencio:23757": {
+   "aluguel": 9000.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-07"
   },
   "imobiliaria-raul-fulgencio:3072": {
    "aluguel": 1550.0,
@@ -14146,6 +14153,13 @@
    "aluguel": 2100.0,
    "desde": "2026-11-11",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "imobiliaria-veneza:03570.002": {
+   "aluguel": 3180.0,
+   "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-07"
   },
@@ -18483,7 +18497,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796668875
+  "Catuaí Imóveis": 1796674260
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
