@@ -7022,7 +7022,7 @@
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "cmsouza:AP5614": {
    "aluguel": 4370.0,
@@ -9022,7 +9022,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP2955-EURW": {
    "aluguel": 4500.0,
@@ -11073,6 +11073,13 @@
    "ok": false,
    "visto": "2026-12-08"
   },
+  "imobiliaria-monaco:AP3325-MONA": {
+   "aluguel": 1900.0,
+   "desde": "2026-12-08",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "imobiliaria-monaco:AP3350-MONA": {
    "aluguel": 1000.0,
    "desde": "2026-11-12",
@@ -12320,6 +12327,13 @@
    "aluguel": 4600.0,
    "desde": "2026-12-08",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "imobiliaria-raul-fulgencio:23769": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-08"
   },
@@ -18653,7 +18667,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796751289
+  "Catuaí Imóveis": 1796754491
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
