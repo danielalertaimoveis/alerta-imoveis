@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-07": 3
+  "2026-12-07": 3,
+  "2026-12-08": 1
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -2727,7 +2728,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-08"
   },
   "century-21-class:AP12325": {
    "aluguel": 3300.0,
@@ -3392,7 +3393,7 @@
    "desde": "2026-12-02",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "century-21-class:AP9589": {
    "aluguel": 24000.0,
@@ -4827,7 +4828,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -6547,9 +6548,9 @@
    "visto": "2026-12-08"
   },
   "chaves-na-mao:49428348": {
-   "aluguel": 1800.0,
+   "aluguel": 1900.0,
    "dados": {
-    "aluguel": 1800.0,
+    "aluguel": 1900.0,
     "anunciante": "IMOBILIÁRIA SANTAMÉRICA LTDA",
     "area": 90,
     "avisos": [
@@ -6564,8 +6565,8 @@
     "quartos": 3,
     "rua": "Rua Gomes Carneiro",
     "titulo": "Apartamento para locação com 3 quartos no Edifício Jatobá, no Centro de Londrina",
-    "total": 2479.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-90m2-RS1800/id-49428348/",
+    "total": 2579.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-90m2-RS1900/id-49428348/",
     "vagas": 1
    },
    "desde": "2026-12-03",
@@ -6663,6 +6664,20 @@
    "aluguel": 2900.0,
    "desde": "2026-12-08",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "chaves-na-mao:49642446": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-08",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "chaves-na-mao:49642681": {
+   "aluguel": 1200.0,
+   "desde": "2026-12-08",
+   "motivo": "mais de 15 min a pé",
    "ok": false,
    "visto": "2026-12-08"
   },
@@ -11909,6 +11924,13 @@
    "ok": false,
    "visto": "2026-12-07"
   },
+  "imobiliaria-raul-fulgencio:18218": {
+   "aluguel": 2200.0,
+   "desde": "2026-12-08",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "imobiliaria-raul-fulgencio:18333": {
    "aluguel": null,
    "desde": "2026-12-05",
@@ -14155,7 +14177,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-02"
+   "visto": "2026-12-08"
   },
   "imobiliaria-veneza:00285.001": {
    "aluguel": 1700.0,
@@ -14513,7 +14535,7 @@
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-veneza:09944.001": {
    "aluguel": 2550.0,
@@ -18603,7 +18625,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796730838
+  "Catuaí Imóveis": 1796734897
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
