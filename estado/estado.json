@@ -1768,6 +1768,13 @@
    "ok": false,
    "visto": "2026-12-08"
   },
+  "camponesa-imoveis:AP1778-CAPC": {
+   "aluguel": null,
+   "desde": "2026-12-08",
+   "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "catuai-imoveis:apartamento-a-venda-e-locacao-solar-saint-honore-londrina": {
    "aluguel": 7400.0,
    "desde": "2026-11-11",
@@ -2893,6 +2900,13 @@
   },
   "century-21-class:AP12373": {
    "aluguel": 2100.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "century-21-class:AP12375": {
+   "aluguel": 2000.0,
    "desde": "2026-12-08",
    "motivo": "longe",
    "ok": false,
@@ -14375,6 +14389,13 @@
    "ok": false,
    "visto": "2026-11-25"
   },
+  "imobiliaria-veneza:04305.001": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "imobiliaria-veneza:04916.001": {
    "aluguel": 1700.0,
    "desde": "2026-11-11",
@@ -18716,7 +18737,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796758363
+  "Catuaí Imóveis": 1796761831
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
