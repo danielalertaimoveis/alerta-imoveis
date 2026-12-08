@@ -8872,10 +8872,10 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -8886,7 +8886,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP2458-EURW": {
    "aluguel": 2500.0,
@@ -8942,7 +8942,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP2907-EURW": {
    "aluguel": 3200.0,
@@ -8972,7 +8972,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP2943-EURW": {
    "aluguel": 2750.0,
@@ -9144,7 +9144,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP3015-EURW": {
    "aluguel": 2700.0,
@@ -10914,7 +10914,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP1281-MONA": {
    "aluguel": 1950.0,
@@ -10986,7 +10986,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP2565-MONA": {
    "aluguel": 1500.0,
@@ -11007,7 +11007,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP2838-MONA": {
    "aluguel": 1500.0,
@@ -11035,14 +11035,14 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP3350-MONA": {
    "aluguel": 1000.0,
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP3370-MONA": {
    "aluguel": 2500.0,
@@ -11184,7 +11184,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP4503-MONA": {
    "aluguel": 1450.0,
@@ -11227,7 +11227,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP4516-MONA": {
    "aluguel": 5900.0,
@@ -11241,7 +11241,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP4540-MONA": {
    "aluguel": 1000.0,
@@ -11255,7 +11255,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP4549-MONA": {
    "aluguel": 1100.0,
@@ -11283,7 +11283,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP4583-MONA": {
    "aluguel": 1200.0,
@@ -11353,7 +11353,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imobiliaria-monaco:AP4637-MONA": {
    "aluguel": 2000.0,
@@ -16458,7 +16458,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "rd-one:AP2057-MOS8": {
    "aluguel": 3500.0,
@@ -17013,7 +17013,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "rd-one:AP2969-MOS8": {
    "aluguel": 5500.0,
@@ -18582,7 +18582,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796706098
+  "Catuaí Imóveis": 1796709449
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
