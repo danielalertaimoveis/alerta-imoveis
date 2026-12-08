@@ -11826,6 +11826,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "imobiliaria-raul-fulgencio:13661": {
+   "aluguel": 1.0,
+   "desde": "2026-12-08",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "imobiliaria-raul-fulgencio:13816": {
    "aluguel": 3500.0,
    "desde": "2026-11-17",
@@ -11923,6 +11930,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-07"
+  },
+  "imobiliaria-raul-fulgencio:17903": {
+   "aluguel": 6990.0,
+   "desde": "2026-12-08",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-08"
   },
   "imobiliaria-raul-fulgencio:18218": {
    "aluguel": 2200.0,
@@ -12298,6 +12312,13 @@
   "imobiliaria-raul-fulgencio:23757": {
    "aluguel": 9000.0,
    "desde": "2026-12-07",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "imobiliaria-raul-fulgencio:23766": {
+   "aluguel": 4600.0,
+   "desde": "2026-12-08",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-08"
@@ -18632,7 +18653,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796739625
+  "Catuaí Imóveis": 1796743699
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
