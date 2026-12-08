@@ -3491,6 +3491,13 @@
    "ok": false,
    "visto": "2026-12-07"
   },
+  "chaves-na-mao:17008657": {
+   "aluguel": 2400.0,
+   "desde": "2026-12-07",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
   "chaves-na-mao:17626892": {
    "aluguel": 2500.0,
    "dados": {
@@ -7115,11 +7122,11 @@
    "visto": "2026-12-02"
   },
   "cmsouza:AP6466": {
-   "aluguel": 16000.0,
+   "aluguel": 15000.0,
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-07"
   },
   "cmsouza:AP6473": {
    "aluguel": 2350.0,
@@ -18575,7 +18582,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796691568
+  "Catuaí Imóveis": 1796696461
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
