@@ -1258,7 +1258,7 @@
    "desde": "2026-11-12",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "camponesa-imoveis:AP0798-CAPC": {
    "aluguel": 1400.0,
@@ -2927,7 +2927,7 @@
    "visto": "2026-12-02"
   },
   "century-21-class:AP2961": {
-   "aluguel": 4000.0,
+   "aluguel": 3500.0,
    "desde": "2026-12-02",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -12020,7 +12020,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-08"
   },
   "imobiliaria-raul-fulgencio:23229": {
    "aluguel": 4500.0,
@@ -12048,7 +12048,7 @@
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-08"
   },
   "imobiliaria-raul-fulgencio:23516": {
    "aluguel": 2350.0,
@@ -15621,6 +15621,13 @@
    "ok": false,
    "visto": "2026-12-05"
   },
+  "jr3-negocios-imobiliarios:191505": {
+   "aluguel": 2700.0,
+   "desde": "2026-12-08",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -18625,7 +18632,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796734897
+  "Catuaí Imóveis": 1796739625
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
