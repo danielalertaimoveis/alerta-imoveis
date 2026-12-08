@@ -5332,7 +5332,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-11-17"
+   "visto": "2026-12-07"
   },
   "chaves-na-mao:47609673": {
    "aluguel": 1350.0,
@@ -6627,6 +6627,13 @@
   "chaves-na-mao:49581003": {
    "aluguel": 1900.0,
    "desde": "2026-12-05",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-07"
+  },
+  "chaves-na-mao:49628584": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-07",
    "motivo": "mais de 15 min a pé",
    "ok": false,
    "visto": "2026-12-07"
@@ -8861,7 +8868,7 @@
    "visto": "2026-12-07"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -17519,6 +17526,7 @@
   }
  },
  "cnm_grupos": {
+  "19/187624/297063": 9,
   "19/187630/297067@391295:250": 9,
   "approx:19/187611/297065": 41,
   "street:19/187611/297065": 9
@@ -18567,7 +18575,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796684998
+  "Catuaí Imóveis": 1796688205
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-07"
