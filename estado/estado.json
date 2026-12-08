@@ -776,7 +776,7 @@
    "visto": "2026-12-08"
   },
   "barreto-imoveis:AP3815-BAUV": {
-   "aluguel": 2400.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18737,7 +18737,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796765007
+  "Catuaí Imóveis": 1796768737
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
