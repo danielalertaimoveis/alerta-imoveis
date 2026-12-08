@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-07": 3,
-  "2026-12-08": 1
+  "2026-12-08": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -1761,6 +1761,13 @@
    "ok": false,
    "visto": "2026-12-08"
   },
+  "camponesa-imoveis:AP1777-CAPC": {
+   "aluguel": 1600.0,
+   "desde": "2026-12-08",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "catuai-imoveis:apartamento-a-venda-e-locacao-solar-saint-honore-londrina": {
    "aluguel": 7400.0,
    "desde": "2026-11-11",
@@ -2009,6 +2016,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-18"
+  },
+  "century-21-class:AP10648": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
   },
   "century-21-class:AP10666": {
    "aluguel": 2701.01,
@@ -2876,6 +2890,13 @@
    "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-11-13"
+  },
+  "century-21-class:AP12373": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
   },
   "century-21-class:AP1638": {
    "aluguel": 4190.0,
@@ -7218,7 +7239,7 @@
    "desde": "2026-12-03",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "cmsouza:AP6535": {
    "aluguel": 9850.0,
@@ -7783,6 +7804,27 @@
   "cmsouza:AP7045": {
    "aluguel": 3250.0,
    "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "cmsouza:AP7053": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "cmsouza:AP7056": {
+   "aluguel": 15000.0,
+   "desde": "2026-12-08",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "cmsouza:AP7057": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-08",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-08"
@@ -8911,7 +8953,7 @@
    "visto": "2026-12-08"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -9317,6 +9359,13 @@
    "aluguel": null,
    "desde": "2026-12-02",
    "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "imobiliaria-europa:AP3072-EURW": {
+   "aluguel": 1400.0,
+   "desde": "2026-12-08",
+   "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-08"
   },
@@ -14714,9 +14763,9 @@
    "visto": "2026-12-08"
   },
   "imobiliaria-wn:AP0111-WETI": {
-   "aluguel": 2100.0,
+   "aluguel": 2400.0,
    "dados": {
-    "aluguel": 2100.0,
+    "aluguel": 2400.0,
     "anunciante": "Imobiliária WN",
     "area": 65,
     "avisos": [
@@ -14727,8 +14776,8 @@
     "elevador": true,
     "fonte": "Imobiliária WN",
     "quartos": 3,
-    "titulo": "Apartamento de 65 m² Centro - Londrina, aluguel por R$ 2.100/mês",
-    "total": 2600.0,
+    "titulo": "Apartamento de 65 m² Centro - Londrina, aluguel por R$ 2.400/mês",
+    "total": 2900.0,
     "url": "https://www.imobiliariawn.com.br/imovel/apartamento-londrina-3-quartos-65-m/AP0111-WETI",
     "vagas": 1
    },
@@ -18667,7 +18716,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796754491
+  "Catuaí Imóveis": 1796758363
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
