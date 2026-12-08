@@ -2044,6 +2044,13 @@
    "ok": false,
    "visto": "2026-12-08"
   },
+  "century-21-class:AP11087": {
+   "aluguel": 4450.0,
+   "desde": "2026-12-08",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "century-21-class:AP11103": {
    "aluguel": 6900.1,
    "desde": "2026-12-07",
@@ -6645,6 +6652,20 @@
    "ok": false,
    "visto": "2026-12-08"
   },
+  "chaves-na-mao:49635151": {
+   "aluguel": 1850.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
+  "chaves-na-mao:49635152": {
+   "aluguel": 2900.0,
+   "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-08"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -8372,7 +8393,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "imob3m:AP1753-IMZ1": {
    "aluguel": 1750.0,
@@ -17535,8 +17556,8 @@
  "cnm_grupos": {
   "19/187624/297063": 9,
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 40,
-  "street:19/187611/297065": 9
+  "approx:19/187611/297065": 39,
+  "street:19/187611/297065": 10
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -18582,8 +18603,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796727114
+  "Catuaí Imóveis": 1796730838
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
- "ultimo_status": "2026-12-07"
+ "ultimo_status": "2026-12-08"
 }
