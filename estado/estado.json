@@ -2953,6 +2953,13 @@
    "ok": false,
    "visto": "2026-12-03"
   },
+  "century-21-class:AP2744": {
+   "aluguel": 900.0,
+   "desde": "2026-12-09",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "century-21-class:AP2901": {
    "aluguel": 10000.0,
    "desde": "2026-11-27",
@@ -3321,6 +3328,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-28"
+  },
+  "century-21-class:AP8024": {
+   "aluguel": 3400.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
   },
   "century-21-class:AP8088": {
    "aluguel": 1250.0,
@@ -6709,7 +6723,7 @@
    "visto": "2026-12-09"
   },
   "chaves-na-mao:49642681": {
-   "aluguel": 1200.0,
+   "aluguel": 1850.0,
    "desde": "2026-12-08",
    "motivo": "mais de 15 min a pé",
    "ok": false,
@@ -6856,11 +6870,11 @@
    "visto": "2026-11-14"
   },
   "cmsouza:AP4013": {
-   "aluguel": 8200.0,
+   "aluguel": 7800.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-09"
   },
   "cmsouza:AP4035": {
    "aluguel": 3600.0,
@@ -7846,6 +7860,13 @@
    "aluguel": 4500.0,
    "desde": "2026-12-08",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "cmsouza:AP7058": {
+   "aluguel": 2900.0,
+   "desde": "2026-12-09",
+   "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-12-09"
   },
@@ -10993,6 +11014,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "imobiliaria-londrina-norte:AP0853-LONF": {
+   "aluguel": 1000.0,
+   "desde": "2026-12-09",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "imobiliaria-monaco:AP0066-MONA": {
    "aluguel": 1900.0,
    "desde": "2026-11-12",
@@ -11807,6 +11835,13 @@
    "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-11-25"
+  },
+  "imobiliaria-perez:447": {
+   "aluguel": 1200.0,
+   "desde": "2026-12-09",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-09"
   },
   "imobiliaria-perez:5634": {
    "aluguel": 3300.0,
@@ -16452,6 +16487,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "premier-imoveis:AP1539": {
+   "aluguel": 2300.0,
+   "desde": "2026-12-09",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "rd-one:AP0169-MOS8": {
    "aluguel": 2000.0,
    "desde": "2026-11-14",
@@ -18785,7 +18827,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796821427
+  "Catuaí Imóveis": 1796828451
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
