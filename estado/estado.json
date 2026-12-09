@@ -3462,7 +3462,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-14"
+   "visto": "2026-12-09"
   },
   "century-21-class:AP9997": {
    "aluguel": 1000.0,
@@ -4862,7 +4862,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -6715,6 +6715,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "chaves-na-mao:49682640": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-09",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -8150,6 +8157,13 @@
   "human-imoveis:AP6321_HMN": {
    "aluguel": 3300.0,
    "desde": "2026-11-11",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "human-imoveis:AP6492_HMN": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-09",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-09"
@@ -18064,9 +18078,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Europa": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -18773,7 +18785,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796816152
+  "Catuaí Imóveis": 1796821427
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
