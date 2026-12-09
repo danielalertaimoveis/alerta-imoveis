@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-08": 2,
-  "2026-12-09": 2
+  "2026-12-09": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -6765,6 +6765,30 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "chaves-na-mao:49696271": {
+   "aluguel": 2500.0,
+   "dados": {
+    "aluguel": 2500.0,
+    "anunciante": "IMOBILIÁRIA PEREZ",
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Centro",
+    "condominio": 400.0,
+    "fonte": "Chaves na Mão",
+    "metros": 714,
+    "minutos": 9.5,
+    "quartos": 3,
+    "rua": "Rua Fernando De Noronha",
+    "titulo": "-",
+    "total": 2900.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-RS2500/id-49696271/",
+    "vagas": 1
+   },
+   "desde": "2026-12-09",
+   "ok": true,
+   "visto": "2026-12-09"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -7941,6 +7965,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "cmsouza:AP7060": {
+   "aluguel": 3800.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "crv-imobiliaria:AP0009_CRV": {
    "aluguel": 1850.0,
    "dados": {
@@ -8472,7 +8503,7 @@
    "visto": "2026-12-04"
   },
   "imob3m:AP1356-IMZ1": {
-   "aluguel": 2800.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18989,7 +19020,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796847910
+  "Catuaí Imóveis": 1796852110
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
