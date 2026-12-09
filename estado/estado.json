@@ -362,6 +362,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "ag-prime-imoveis:690": {
+   "aluguel": 2400.0,
+   "desde": "2026-12-09",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
    "desde": "2026-11-12",
@@ -8211,6 +8218,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "human-imoveis:AP1028_HMN": {
+   "aluguel": 2900.0,
+   "desde": "2026-12-09",
+   "motivo": "total acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "human-imoveis:AP3171_HMN": {
    "aluguel": 3500.0,
    "desde": "2026-11-11",
@@ -10892,6 +10906,13 @@
   "imobiliaria-londrina-norte:AP0736-LONF": {
    "aluguel": 1000.0,
    "desde": "2026-11-11",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "imobiliaria-londrina-norte:AP0744-LONF": {
+   "aluguel": 1700.0,
+   "desde": "2026-12-09",
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-09"
@@ -15918,6 +15939,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "jr3-negocios-imobiliarios:191509": {
+   "aluguel": 3900.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -18961,7 +18989,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796843121
+  "Catuaí Imóveis": 1796847910
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
