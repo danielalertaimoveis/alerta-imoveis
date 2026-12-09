@@ -4458,7 +4458,7 @@
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-09"
   },
   "chaves-na-mao:44573763": {
    "aluguel": 2100.0,
@@ -8967,7 +8967,7 @@
    "visto": "2026-12-09"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18030,7 +18030,12 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "88 Imóveis": 1,
+  "CRV Imobiliária": 1,
+  "Imobiliária Natal": 1,
+  "Sérgio Cortez Imóveis": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -18737,7 +18742,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796806906
+  "Catuaí Imóveis": 1796813246
  },
  "ultimo_resumo_disponiveis": "2026-12-07",
  "ultimo_status": "2026-12-08"
