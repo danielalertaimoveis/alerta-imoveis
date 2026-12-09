@@ -1870,6 +1870,20 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "catuai-imoveis:apartamento-para-alugar-prime-piaui-londrina-3": {
+   "aluguel": 2650.0,
+   "desde": "2026-12-09",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "catuai-imoveis:apartamento-para-alugar-prime-piaui-londrina-4": {
+   "aluguel": 2650.0,
+   "desde": "2026-12-09",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "catuai-imoveis:apartamento-para-alugar-residencial-florenza-londrina": {
    "aluguel": 2400.0,
    "desde": "2026-11-11",
@@ -2915,6 +2929,13 @@
   "century-21-class:AP1638": {
    "aluguel": 4190.0,
    "desde": "2026-12-04",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "century-21-class:AP1729": {
+   "aluguel": 9000.0,
+   "desde": "2026-12-09",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-09"
@@ -7032,11 +7053,11 @@
    "visto": "2026-12-09"
   },
   "cmsouza:AP5396": {
-   "aluguel": 2500.0,
+   "aluguel": 2300.0,
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-17"
+   "visto": "2026-12-09"
   },
   "cmsouza:AP5423": {
    "aluguel": 3200.0,
@@ -18892,7 +18913,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796834599
+  "Catuaí Imóveis": 1796839589
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
