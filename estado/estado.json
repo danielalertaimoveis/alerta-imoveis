@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-08": 2
+  "2026-12-08": 2,
+  "2026-12-09": 1
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -7191,12 +7192,26 @@
    "ok": false,
    "visto": "2026-11-27"
   },
+  "cmsouza:AP6236": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "cmsouza:AP6285": {
    "aluguel": 6300.0,
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-01"
+  },
+  "cmsouza:AP6336": {
+   "aluguel": 5400.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
   },
   "cmsouza:AP6351": {
    "aluguel": 5700.0,
@@ -7233,6 +7248,13 @@
    "ok": false,
    "visto": "2026-11-14"
   },
+  "cmsouza:AP6484": {
+   "aluguel": 6900.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "cmsouza:AP6486": {
    "aluguel": 5200.0,
    "desde": "2026-11-15",
@@ -7259,7 +7281,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-09"
   },
   "cmsouza:AP6510": {
    "aluguel": 4300.0,
@@ -7528,11 +7550,11 @@
    "visto": "2026-12-09"
   },
   "cmsouza:AP6898": {
-   "aluguel": 4500.0,
+   "aluguel": 3600.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-09"
   },
   "cmsouza:AP6901": {
    "aluguel": 2700.0,
@@ -7867,6 +7889,13 @@
    "aluguel": 2900.0,
    "desde": "2026-12-09",
    "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "cmsouza:AP7059": {
+   "aluguel": 3800.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-09"
   },
@@ -11535,6 +11564,35 @@
    "desde": "2026-11-26",
    "motivo": "bairro fora da região",
    "ok": false,
+   "visto": "2026-12-09"
+  },
+  "imobiliaria-monaco:AP4645-MONA": {
+   "aluguel": 1900.0,
+   "desde": "2026-12-09",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
+  "imobiliaria-monaco:AP4647-MONA": {
+   "aluguel": 2300.0,
+   "dados": {
+    "aluguel": 2300.0,
+    "anunciante": "Imobiliária Monaco",
+    "area": 84,
+    "avisos": [
+     "distância não calculada: o anúncio não traz endereço completo"
+    ],
+    "bairro": "Centro",
+    "condominio": 600.0,
+    "fonte": "Imobiliária Monaco",
+    "quartos": 3,
+    "titulo": "Apartamento de 85 m² Centro - Londrina, aluguel por R$ 2.300/mês",
+    "total": 2900.0,
+    "url": "https://www.imobiliariamonaco.com.br/imovel/apartamento-londrina-3-quartos-85-m/AP4647-MONA",
+    "vagas": 1
+   },
+   "desde": "2026-12-09",
+   "ok": true,
    "visto": "2026-12-09"
   },
   "imobiliaria-natal:AP0204_NATA": {
@@ -15788,6 +15846,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "jr3-negocios-imobiliarios:191507": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -18827,7 +18892,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796828451
+  "Catuaí Imóveis": 1796834599
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
