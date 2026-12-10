@@ -2385,7 +2385,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-12"
+   "visto": "2026-12-10"
   },
   "century-21-class:AP12091": {
    "aluguel": 3000.1,
@@ -3835,7 +3835,7 @@
    },
    "desde": "2026-11-18",
    "ok": true,
-   "visto": "2026-12-05"
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:25098593": {
    "aluguel": 1600.0,
@@ -6460,7 +6460,7 @@
    "desde": "2026-11-19",
    "motivo": "mais de 15 min a pé",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:49036793": {
    "aluguel": 2100.0,
@@ -6547,14 +6547,14 @@
    "desde": "2026-11-26",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:49248176": {
    "aluguel": 2100.0,
    "desde": "2026-11-26",
    "motivo": "mais de 15 min a pé",
    "ok": false,
-   "visto": "2026-12-05"
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:49250434": {
    "aluguel": 2100.0,
@@ -9146,7 +9146,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-10"
   },
   "imobiliaria-europa:AP1399-EURW": {
    "aluguel": 2300.0,
@@ -9170,7 +9170,7 @@
    "visto": "2026-12-10"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -9372,7 +9372,7 @@
    "visto": "2026-12-10"
   },
   "imobiliaria-europa:AP2972-EURW": {
-   "aluguel": 5500.0,
+   "aluguel": 4500.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -15252,6 +15252,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "jr3-negocios-imobiliarios:191104": {
+   "aluguel": 3350.0,
+   "desde": "2026-12-10",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-10"
+  },
   "jr3-negocios-imobiliarios:191108": {
    "aluguel": 5000.0,
    "desde": "2026-11-14",
@@ -19091,7 +19098,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796921083
+  "Catuaí Imóveis": 1796926548
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-10"
