@@ -12616,6 +12616,13 @@
    "ok": false,
    "visto": "2026-12-09"
   },
+  "imobiliaria-raul-fulgencio:23767": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-09",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-09"
+  },
   "imobiliaria-raul-fulgencio:23769": {
    "aluguel": 2800.0,
    "desde": "2026-12-08",
@@ -18309,9 +18316,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "JR3 Negócios Imobiliários": 2
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -19022,7 +19027,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796859953
+  "Catuaí Imóveis": 1796864048
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
