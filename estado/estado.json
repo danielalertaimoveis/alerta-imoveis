@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-09": 3,
-  "2026-12-10": 2
+  "2026-12-10": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -3460,6 +3460,13 @@
    "ok": false,
    "visto": "2026-12-10"
   },
+  "century-21-class:AP8822": {
+   "aluguel": 2300.0,
+   "desde": "2026-12-10",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-10"
+  },
   "century-21-class:AP9204": {
    "aluguel": 2150.0,
    "dados": {
@@ -6826,6 +6833,13 @@
    },
    "desde": "2026-12-09",
    "ok": true,
+   "visto": "2026-12-10"
+  },
+  "chaves-na-mao:49725849": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-10",
+   "motivo": "longe",
+   "ok": false,
    "visto": "2026-12-10"
   },
   "cmsouza:AP0031": {
@@ -11759,7 +11773,7 @@
    "visto": "2026-12-01"
   },
   "imobiliaria-natal:AP0428_NATA": {
-   "aluguel": 2700.0,
+   "aluguel": 2699.0,
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
@@ -11773,16 +11787,16 @@
    "visto": "2026-12-03"
   },
   "imobiliaria-natal:AP0459_NATA": {
-   "aluguel": 1950.0,
+   "aluguel": 1949.0,
    "desde": "2026-11-12",
    "motivo": "mais de 15 min a pé",
    "ok": false,
    "visto": "2026-12-10"
   },
   "imobiliaria-natal:AP0460_NATA": {
-   "aluguel": 1950.0,
+   "aluguel": 1949.0,
    "dados": {
-    "aluguel": 1950.0,
+    "aluguel": 1949.0,
     "anunciante": "Imobiliária Natal",
     "area": 140,
     "avisos": [
@@ -11798,7 +11812,7 @@
     "minutos": 11.2,
     "quartos": 3,
     "titulo": "LOCAÇÃO APARTAMENTO REGIÃO CENTRAL DE LONDRINA, RUA BENJAMIN CONSTANT, 3 QUARTOS, 1 BANHEIRO",
-    "total": 2410.0,
+    "total": 2409.0,
     "url": "https://www.imobiliarianatal.com.br/imovel/apartamento/locacao/londrina/pr/centro/AP0460_NATA"
    },
    "desde": "2026-11-12",
@@ -11806,7 +11820,7 @@
    "visto": "2026-12-10"
   },
   "imobiliaria-natal:AP0517_NATA": {
-   "aluguel": 4500.0,
+   "aluguel": 4499.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -12680,6 +12694,13 @@
    "aluguel": 2800.0,
    "desde": "2026-12-08",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-10"
+  },
+  "imobiliaria-raul-fulgencio:23780": {
+   "aluguel": 3850.0,
+   "desde": "2026-12-10",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-10"
   },
@@ -16051,6 +16072,13 @@
    "ok": false,
    "visto": "2026-12-10"
   },
+  "jr3-negocios-imobiliarios:191512": {
+   "aluguel": 8000.0,
+   "desde": "2026-12-10",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-10"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -16727,7 +16755,7 @@
    "desde": "2026-11-26",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-10"
   },
   "premier-imoveis:AP1532": {
    "aluguel": 5800.0,
@@ -18044,7 +18072,7 @@
   "19/187624/297063": 9,
   "19/187630/297067@391295:250": 9,
   "approx:19/187611/297065": 37,
-  "street:19/187611/297065": 10
+  "street:19/187611/297065": 9
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -19098,7 +19126,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796926548
+  "Catuaí Imóveis": 1796932135
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-10"
