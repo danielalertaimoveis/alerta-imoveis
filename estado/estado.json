@@ -1842,6 +1842,13 @@
    "ok": false,
    "visto": "2026-11-19"
   },
+  "catuai-imoveis:apartamento-para-alugar-garden-plaza-londrina": {
+   "aluguel": 2000.0,
+   "desde": "2026-12-10",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-10"
+  },
   "catuai-imoveis:apartamento-para-alugar-imperador-londrina": {
    "aluguel": 6500.0,
    "desde": "2026-11-11",
@@ -2227,7 +2234,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-16"
+   "visto": "2026-12-10"
   },
   "century-21-class:AP11701": {
    "aluguel": 6500.0,
@@ -2745,11 +2752,11 @@
    "visto": "2026-11-21"
   },
   "century-21-class:AP12310": {
-   "aluguel": 3900.0,
+   "aluguel": 3899.99,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-13"
+   "visto": "2026-12-10"
   },
   "century-21-class:AP12311": {
    "aluguel": 2500.0,
@@ -3056,11 +3063,11 @@
    "visto": "2026-12-10"
   },
   "century-21-class:AP4066": {
-   "aluguel": 3301.01,
+   "aluguel": 3300.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-12"
+   "visto": "2026-12-10"
   },
   "century-21-class:AP4157": {
    "aluguel": 2100.0,
@@ -4912,7 +4919,7 @@
    "desde": "2026-11-12",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:45918854": {
    "aluguel": 2500.0,
@@ -5169,7 +5176,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-11-26"
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:46675275": {
    "aluguel": 2700.0,
@@ -7181,6 +7188,13 @@
    "ok": false,
    "visto": "2026-12-08"
   },
+  "cmsouza:AP5832": {
+   "aluguel": 3200.0,
+   "desde": "2026-12-10",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-10"
+  },
   "cmsouza:AP5834": {
    "aluguel": 3800.0,
    "desde": "2026-11-14",
@@ -7382,7 +7396,7 @@
    "desde": "2026-11-25",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-10"
   },
   "cmsouza:AP6614": {
    "aluguel": 4500.0,
@@ -12671,6 +12685,13 @@
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-11-26"
+  },
+  "imobiliaria-raul-fulgencio:942": {
+   "aluguel": 3900.0,
+   "desde": "2026-12-10",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-10"
   },
   "imobiliaria-santamerica:47777": {
    "aluguel": 3800.0,
@@ -19034,7 +19055,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796902329
+  "Catuaí Imóveis": 1796908317
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-10"
