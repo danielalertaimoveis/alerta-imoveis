@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-09": 3,
-  "2026-12-10": 3
+  "2026-12-10": 4
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -3736,6 +3736,30 @@
    "ok": true,
    "visto": "2026-12-10"
   },
+  "chaves-na-mao:19539881": {
+   "aluguel": 1980.0,
+   "dados": {
+    "aluguel": 1980.0,
+    "anunciante": "CATUAÍ IMÓVEIS",
+    "area": 73,
+    "bairro": "Centro",
+    "condominio": 430.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 686,
+    "minutos": 9.1,
+    "numero": "130",
+    "quartos": 3,
+    "rua": "Rua Mossoró",
+    "titulo": "Apartamento À Venda E Locação Inedito Clube Residencial Londrina",
+    "total": 2410.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-109m2-RS1980/id-19539881/",
+    "vagas": 1
+   },
+   "desde": "2026-12-10",
+   "ok": true,
+   "visto": "2026-12-10"
+  },
   "chaves-na-mao:19794754": {
    "aluguel": 1280.0,
    "dados": {
@@ -3849,6 +3873,13 @@
    "desde": "2026-11-11",
    "ok": true,
    "visto": "2026-11-13"
+  },
+  "chaves-na-mao:25277229": {
+   "aluguel": 2000.0,
+   "desde": "2026-12-10",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-10"
   },
   "chaves-na-mao:25480846": {
    "aluguel": 1150.0,
@@ -9184,7 +9215,7 @@
    "visto": "2026-12-10"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -18250,6 +18281,11 @@
    "chave": "chaves-na-mao:46404915",
    "data": "13/11"
   },
+  "rua mossoro|130|3|1980": {
+   "anunciante": "CATUAÍ IMÓVEIS",
+   "chave": "chaves-na-mao:19539881",
+   "data": "10/12"
+  },
   "rua mossoro|130|3|2300": {
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:48544470",
@@ -18900,6 +18936,10 @@
    14.0,
    1044
   ],
+  "-23.30630,-51.16476": [
+   9.1,
+   686
+  ],
   "-23.30640,-51.16828": [
    8.4,
    628
@@ -19126,7 +19166,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796932135
+  "Catuaí Imóveis": 1796936328
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-10"
