@@ -18447,9 +18447,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "JR3 Negócios Imobiliários": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -19168,7 +19166,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796940703
+  "Catuaí Imóveis": 1796945635
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-10"
