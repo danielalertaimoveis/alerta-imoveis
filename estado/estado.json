@@ -1,7 +1,8 @@
 {
  "alertas_por_dia": {
   "2026-12-08": 2,
-  "2026-12-09": 3
+  "2026-12-09": 3,
+  "2026-12-10": 1
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -6125,9 +6126,9 @@
    "visto": "2026-12-01"
   },
   "chaves-na-mao:48794480": {
-   "aluguel": 1450.0,
+   "aluguel": 1350.0,
    "dados": {
-    "aluguel": 1450.0,
+    "aluguel": 1350.0,
     "anunciante": "IMOBILIÁRIA CONECTA",
     "area": 75,
     "avisos": [
@@ -6142,8 +6143,8 @@
     "quartos": 3,
     "rua": "Rua São Vicente",
     "titulo": "Apartamento",
-    "total": 2050.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-jardim-palmares-RS1450/id-48794480/",
+    "total": 1950.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-jardim-palmares-RS1350/id-48794480/",
     "vagas": 1
    },
    "desde": "2026-12-02",
@@ -9117,7 +9118,7 @@
    "visto": "2026-12-10"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -11156,7 +11157,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP0947-MONA": {
    "aluguel": 2750.0,
@@ -11191,7 +11192,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP1814-MONA": {
    "aluguel": 1400.0,
@@ -11249,7 +11250,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP2565-MONA": {
    "aluguel": 1500.0,
@@ -11298,7 +11299,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP3325-MONA": {
    "aluguel": 1900.0,
@@ -11454,7 +11455,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP4503-MONA": {
    "aluguel": 1450.0,
@@ -11497,7 +11498,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP4516-MONA": {
    "aluguel": 5900.0,
@@ -11511,7 +11512,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP4540-MONA": {
    "aluguel": 1000.0,
@@ -11525,7 +11526,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP4549-MONA": {
    "aluguel": 1100.0,
@@ -11553,7 +11554,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP4583-MONA": {
    "aluguel": 1200.0,
@@ -11623,7 +11624,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-10"
   },
   "imobiliaria-monaco:AP4637-MONA": {
    "aluguel": 2000.0,
@@ -19027,7 +19028,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796888713
+  "Catuaí Imóveis": 1796896753
  },
  "ultimo_resumo_disponiveis": "2026-12-09",
  "ultimo_status": "2026-12-09"
