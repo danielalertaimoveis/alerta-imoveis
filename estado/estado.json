@@ -2781,7 +2781,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-14"
+   "visto": "2026-12-11"
   },
   "century-21-class:AP12303": {
    "aluguel": 2100.0,
@@ -11789,7 +11789,7 @@
    "visto": "2026-12-11"
   },
   "imobiliaria-monaco:AP4622-MONA": {
-   "aluguel": 1800.0,
+   "aluguel": 1700.0,
    "desde": "2026-11-12",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
@@ -12144,6 +12144,13 @@
    "ok": false,
    "visto": "2026-12-11"
   },
+  "imobiliaria-perez:1756": {
+   "aluguel": 800.0,
+   "desde": "2026-12-11",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-11"
+  },
   "imobiliaria-perez:1951": {
    "aluguel": 1800.0,
    "dados": {
@@ -12463,6 +12470,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-26"
+  },
+  "imobiliaria-raul-fulgencio:19708": {
+   "aluguel": 2600.0,
+   "desde": "2026-12-11",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-11"
   },
   "imobiliaria-raul-fulgencio:200": {
    "aluguel": 1950.0,
@@ -19338,7 +19352,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797015488
+  "Catuaí Imóveis": 1797020358
  },
  "ultimo_resumo_disponiveis": "2026-12-11",
  "ultimo_status": "2026-12-11"
