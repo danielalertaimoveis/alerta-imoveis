@@ -2770,11 +2770,11 @@
    "visto": "2026-11-19"
   },
   "century-21-class:AP12294": {
-   "aluguel": 1700.0,
+   "aluguel": 1699.99,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-15"
+   "visto": "2026-12-11"
   },
   "century-21-class:AP12296": {
    "aluguel": 4900.0,
@@ -2963,7 +2963,7 @@
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-11-13"
+   "visto": "2026-12-11"
   },
   "century-21-class:AP12373": {
    "aluguel": 2100.0,
@@ -3540,11 +3540,11 @@
    "visto": "2026-12-01"
   },
   "century-21-class:AP9798": {
-   "aluguel": 1000.0,
+   "aluguel": 999.99,
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-11-13"
+   "visto": "2026-12-11"
   },
   "century-21-class:AP9929": {
    "aluguel": 4500.0,
@@ -9266,7 +9266,7 @@
    "visto": "2026-12-11"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -9427,7 +9427,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "imobiliaria-europa:AP2966-EURW": {
    "aluguel": 1980.0,
@@ -18549,9 +18549,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Europa": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -19270,7 +19268,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1796988414
+  "Catuaí Imóveis": 1796993677
  },
  "ultimo_resumo_disponiveis": "2026-12-11",
  "ultimo_status": "2026-12-11"
