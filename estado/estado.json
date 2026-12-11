@@ -2865,7 +2865,7 @@
    "desde": "2026-11-17",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "century-21-class:AP12340": {
    "aluguel": 2500.0,
@@ -12499,6 +12499,13 @@
    "ok": false,
    "visto": "2026-11-27"
   },
+  "imobiliaria-raul-fulgencio:22804": {
+   "aluguel": 5200.0,
+   "desde": "2026-12-11",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-11"
+  },
   "imobiliaria-raul-fulgencio:22892": {
    "aluguel": 8000.0,
    "desde": "2026-12-04",
@@ -18288,7 +18295,7 @@
  "cnm_grupos": {
   "19/187624/297063": 9,
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 37,
+  "approx:19/187611/297065": 38,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -19352,7 +19359,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797020358
+  "Catuaí Imóveis": 1797024627
  },
  "ultimo_resumo_disponiveis": "2026-12-11",
  "ultimo_status": "2026-12-11"
