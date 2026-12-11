@@ -1523,7 +1523,7 @@
    },
    "desde": "2026-11-12",
    "ok": true,
-   "visto": "2026-11-16"
+   "visto": "2026-12-11"
   },
   "camponesa-imoveis:AP1716-CAPC": {
    "aluguel": 1900.0,
@@ -11133,7 +11133,7 @@
    "visto": "2026-12-11"
   },
   "imobiliaria-londrina-norte:AP0764-LONF": {
-   "aluguel": 1350.0,
+   "aluguel": 1200.0,
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -12825,6 +12825,13 @@
    "aluguel": 3850.0,
    "desde": "2026-12-10",
    "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-11"
+  },
+  "imobiliaria-raul-fulgencio:23788": {
+   "aluguel": 1700.0,
+   "desde": "2026-12-11",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-11"
   },
@@ -19331,7 +19338,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797011417
+  "Catuaí Imóveis": 1797015488
  },
  "ultimo_resumo_disponiveis": "2026-12-11",
  "ultimo_status": "2026-12-11"
