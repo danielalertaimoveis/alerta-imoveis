@@ -3213,6 +3213,13 @@
    "ok": false,
    "visto": "2026-12-11"
   },
+  "century-21-class:AP5913": {
+   "aluguel": 3400.0,
+   "desde": "2026-12-11",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-11"
+  },
   "century-21-class:AP5991": {
    "aluguel": 2700.0,
    "desde": "2026-11-22",
@@ -7587,6 +7594,13 @@
    "ok": false,
    "visto": "2026-12-11"
   },
+  "cmsouza:AP6795": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-11",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-11"
+  },
   "cmsouza:AP6803": {
    "aluguel": 4900.0,
    "desde": "2026-11-12",
@@ -9273,7 +9287,7 @@
    "visto": "2026-12-11"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -19317,7 +19331,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797005571
+  "Catuaí Imóveis": 1797011417
  },
  "ultimo_resumo_disponiveis": "2026-12-11",
  "ultimo_status": "2026-12-11"
