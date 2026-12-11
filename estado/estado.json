@@ -2979,6 +2979,13 @@
    "ok": false,
    "visto": "2026-12-11"
   },
+  "century-21-class:AP12381": {
+   "aluguel": 2300.0,
+   "desde": "2026-12-11",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-11"
+  },
   "century-21-class:AP1638": {
    "aluguel": 4190.0,
    "desde": "2026-12-04",
@@ -3069,6 +3076,13 @@
    "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-11-30"
+  },
+  "century-21-class:AP3608": {
+   "aluguel": 2200.0,
+   "desde": "2026-12-11",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-11"
   },
   "century-21-class:AP3693": {
    "aluguel": 2300.0,
@@ -18295,7 +18309,7 @@
  "cnm_grupos": {
   "19/187624/297063": 9,
   "19/187630/297067@391295:250": 9,
-  "approx:19/187611/297065": 40,
+  "approx:19/187611/297065": 41,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -19359,7 +19373,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797028766
+  "Catuaí Imóveis": 1797032517
  },
  "ultimo_resumo_disponiveis": "2026-12-11",
  "ultimo_status": "2026-12-11"
