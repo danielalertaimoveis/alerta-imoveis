@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-15": 6
+  "2026-12-15": 6,
+  "2026-12-16": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -296,7 +297,7 @@
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-16"
   },
   "ag-prime-imoveis:670": {
    "aluguel": 3500.0,
@@ -1178,7 +1179,7 @@
    "desde": "2026-11-29",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "barreto-imoveis:AP3985-BAUV": {
    "aluguel": 3900.0,
@@ -1845,6 +1846,20 @@
    "ok": false,
    "visto": "2026-12-16"
   },
+  "camponesa-imoveis:AP1783-CAPC": {
+   "aluguel": 1100.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "camponesa-imoveis:AP1784-CAPC": {
+   "aluguel": 900.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "catuai-imoveis:apartamento-a-venda-e-locacao-inedito-clube-residencial-londrina": {
    "aluguel": 1980.0,
    "dados": {
@@ -1868,6 +1883,13 @@
    },
    "desde": "2026-12-10",
    "ok": true,
+   "visto": "2026-12-16"
+  },
+  "catuai-imoveis:apartamento-a-venda-e-locacao-santos-1250-londrina": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
    "visto": "2026-12-16"
   },
   "catuai-imoveis:apartamento-a-venda-e-locacao-solar-saint-honore-londrina": {
@@ -2061,7 +2083,7 @@
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP0474": {
    "aluguel": 2300.0,
@@ -2078,11 +2100,11 @@
    "visto": "2026-11-27"
   },
   "century-21-class:AP10025": {
-   "aluguel": 14901.01,
+   "aluguel": 14900.0,
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-18"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP10136": {
    "aluguel": 5350.0,
@@ -2134,11 +2156,11 @@
    "visto": "2026-12-02"
   },
   "century-21-class:AP10409": {
-   "aluguel": 8701.01,
+   "aluguel": 8700.0,
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-18"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP10622": {
    "aluguel": 3499.99,
@@ -2148,11 +2170,11 @@
    "visto": "2026-12-16"
   },
   "century-21-class:AP10624": {
-   "aluguel": 5700.0,
+   "aluguel": 5699.99,
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-18"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP10648": {
    "aluguel": 1800.0,
@@ -2253,11 +2275,11 @@
    "visto": "2026-12-05"
   },
   "century-21-class:AP11306": {
-   "aluguel": 3700.0,
+   "aluguel": 3600.0,
    "desde": "2026-11-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP11386": {
    "aluguel": 2501.01,
@@ -2416,11 +2438,11 @@
    "visto": "2026-11-23"
   },
   "century-21-class:AP12007": {
-   "aluguel": 10001.01,
+   "aluguel": 10000.0,
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-17"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP12010": {
    "aluguel": 3300.0,
@@ -2756,11 +2778,11 @@
    "visto": "2026-12-13"
   },
   "century-21-class:AP12260": {
-   "aluguel": 2780.0,
+   "aluguel": 2699.99,
    "desde": "2026-11-16",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-18"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP12264": {
    "aluguel": 4999.99,
@@ -2881,6 +2903,13 @@
    "ok": false,
    "visto": "2026-11-18"
   },
+  "century-21-class:AP12316": {
+   "aluguel": 2350.0,
+   "desde": "2026-12-16",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "century-21-class:AP12318": {
    "aluguel": 3200.0,
    "desde": "2026-11-11",
@@ -2956,7 +2985,7 @@
    "desde": "2026-11-18",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP12345": {
    "aluguel": 2700.0,
@@ -3086,6 +3115,20 @@
    "ok": false,
    "visto": "2026-12-16"
   },
+  "century-21-class:AP12390": {
+   "aluguel": 6950.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "century-21-class:AP12394": {
+   "aluguel": 1790.0,
+   "desde": "2026-12-16",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "century-21-class:AP1638": {
    "aluguel": 4190.0,
    "desde": "2026-12-04",
@@ -3142,6 +3185,30 @@
    "ok": false,
    "visto": "2026-12-14"
   },
+  "century-21-class:AP2840": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "Century 21 Class",
+    "area": 58,
+    "bairro": "Centro",
+    "condominio": 450.0,
+    "elevador": true,
+    "fonte": "Century 21 Class",
+    "metros": 498,
+    "minutos": 6.6,
+    "numero": "130",
+    "quartos": 2,
+    "rua": "Rua Mossoró",
+    "titulo": "Apartamento para alugar em Londrina, Centro, com 2 quartos, com 58.65 m², Inédito Clube Residence",
+    "total": 2250.0,
+    "url": "https://www.c21class.com.br/imoveis/apartamento-locacao-2-dormitorios-1-vaga-58m2-londrina-centro-AP2840",
+    "vagas": 1
+   },
+   "desde": "2026-12-16",
+   "ok": true,
+   "visto": "2026-12-16"
+  },
   "century-21-class:AP2901": {
    "aluguel": 10000.0,
    "desde": "2026-11-27",
@@ -3156,12 +3223,26 @@
    "ok": false,
    "visto": "2026-12-11"
   },
+  "century-21-class:AP3182": {
+   "aluguel": 2300.0,
+   "desde": "2026-12-16",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "century-21-class:AP3257": {
    "aluguel": 2150.0,
    "desde": "2026-11-27",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-01"
+  },
+  "century-21-class:AP3464": {
+   "aluguel": 3300.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
   },
   "century-21-class:AP3603": {
    "aluguel": 3300.0,
@@ -3284,6 +3365,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-13"
+  },
+  "century-21-class:AP5212": {
+   "aluguel": 2000.0,
+   "desde": "2026-12-16",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-16"
   },
   "century-21-class:AP5370": {
    "aluguel": 2590.0,
@@ -3423,7 +3511,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP6949": {
    "aluguel": 3650.0,
@@ -3472,7 +3560,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP7469": {
    "aluguel": 7200.0,
@@ -3708,6 +3796,30 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-07"
+  },
+  "chaves-na-mao:11693040": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "CENTURY 21 CLASS IMÓVEIS",
+    "area": 58,
+    "bairro": "Centro",
+    "condominio": 450.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 669,
+    "minutos": 8.9,
+    "numero": "130",
+    "quartos": 2,
+    "rua": "Rua Mossoró",
+    "titulo": "Apartamento para alugar em Londrina, Centro, com 2 quartos, com 58.65 m², Inédito Clube Residence",
+    "total": 2250.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-centro-86m2-RS1800/id-11693040/",
+    "vagas": 1
+   },
+   "desde": "2026-12-16",
+   "ok": true,
+   "visto": "2026-12-16"
   },
   "chaves-na-mao:12882819": {
    "aluguel": 2150.0,
@@ -5588,7 +5700,7 @@
    "visto": "2026-12-16"
   },
   "chaves-na-mao:46895452": {
-   "aluguel": 2250.0,
+   "aluguel": 2100.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
@@ -6119,7 +6231,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-16"
   },
   "chaves-na-mao:48378908": {
    "aluguel": 2200.0,
@@ -7402,6 +7514,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "cmsouza:AP4089": {
+   "aluguel": 4000.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "cmsouza:AP4255": {
    "aluguel": 4000.0,
    "desde": "2026-12-04",
@@ -8481,7 +8600,7 @@
    "visto": "2026-12-16"
   },
   "cmsouza:AP7063": {
-   "aluguel": 8000.0,
+   "aluguel": 8150.0,
    "desde": "2026-12-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -10142,6 +10261,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "imobiliaria-humaita:AP0445-HUMO": {
+   "aluguel": 3400.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "imobiliaria-humaita:AP0504-HUMO": {
    "aluguel": 1490.0,
    "desde": "2026-11-14",
@@ -11457,6 +11583,13 @@
    "ok": false,
    "visto": "2026-12-15"
   },
+  "imobiliaria-londrina-norte:AP0525-LONF": {
+   "aluguel": 1350.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "imobiliaria-londrina-norte:AP0538-LONF": {
    "aluguel": 900.0,
    "desde": "2026-11-15",
@@ -11739,6 +11872,13 @@
    "ok": false,
    "visto": "2026-12-15"
   },
+  "imobiliaria-londrina-norte:AP0855-LONF": {
+   "aluguel": 1480.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "imobiliaria-monaco:AP0066-MONA": {
    "aluguel": 1900.0,
    "desde": "2026-11-12",
@@ -11823,6 +11963,13 @@
    },
    "desde": "2026-11-26",
    "ok": true,
+   "visto": "2026-12-16"
+  },
+  "imobiliaria-monaco:AP1997-MONA": {
+   "aluguel": 1600.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
    "visto": "2026-12-16"
   },
   "imobiliaria-monaco:AP2051-MONA": {
@@ -12672,6 +12819,13 @@
    "ok": true,
    "visto": "2026-12-15"
   },
+  "imobiliaria-perez:8506": {
+   "aluguel": 3300.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "imobiliaria-perez:8902": {
    "aluguel": 1700.0,
    "desde": "2026-11-12",
@@ -12683,6 +12837,13 @@
    "aluguel": 1800.0,
    "desde": "2026-11-25",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "imobiliaria-perez:9111": {
+   "aluguel": 1100.0,
+   "desde": "2026-12-16",
+   "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-12-16"
   },
@@ -12971,7 +13132,7 @@
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-16"
   },
   "imobiliaria-raul-fulgencio:23229": {
    "aluguel": 4500.0,
@@ -13037,11 +13198,11 @@
    "visto": "2026-11-13"
   },
   "imobiliaria-raul-fulgencio:23569": {
-   "aluguel": 4500.0,
+   "aluguel": 3990.0,
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "imobiliaria-raul-fulgencio:23573": {
    "aluguel": 4800.0,
@@ -15289,7 +15450,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "imobiliaria-veneza:01448.005": {
    "aluguel": 3200.0,
@@ -15667,8 +15828,15 @@
    "visto": "2026-11-24"
   },
   "imobiliaria-veneza:09961.001": {
-   "aluguel": 3000.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-30",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "imobiliaria-veneza:10129.001": {
+   "aluguel": 1600.0,
+   "desde": "2026-12-16",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-16"
@@ -15872,7 +16040,7 @@
    "visto": "2026-12-13"
   },
   "jr3-negocios-imobiliarios:190704": {
-   "aluguel": 3450.0,
+   "aluguel": 3250.0,
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -15949,11 +16117,11 @@
    "visto": "2026-12-13"
   },
   "jr3-negocios-imobiliarios:191100": {
-   "aluguel": 6300.0,
+   "aluguel": 6200.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-13"
+   "visto": "2026-12-16"
   },
   "jr3-negocios-imobiliarios:191104": {
    "aluguel": 3350.0,
@@ -16810,6 +16978,34 @@
    "ok": false,
    "visto": "2026-12-16"
   },
+  "jr3-negocios-imobiliarios:191521": {
+   "aluguel": 7800.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "jr3-negocios-imobiliarios:191523": {
+   "aluguel": 3000.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "jr3-negocios-imobiliarios:191524": {
+   "aluguel": 3900.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
+  "jr3-negocios-imobiliarios:191527": {
+   "aluguel": 3700.0,
+   "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -17403,6 +17599,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-16"
+  },
+  "premier-imoveis:AP1489": {
+   "aluguel": 1400.0,
+   "desde": "2026-12-16",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
   },
   "premier-imoveis:AP1491": {
    "aluguel": 2200.0,
@@ -18902,8 +19105,8 @@
  },
  "cnm_grupos": {
   "19/187624/297063": 9,
-  "approx:19/187611/297065": 43,
-  "street:19/187611/297065": 9
+  "approx:19/187611/297065": 44,
+  "street:19/187611/297065": 10
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -19070,6 +19273,11 @@
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:35450312",
    "data": "11/11"
+  },
+  "rua mossoro|130|2|1800": {
+   "anunciante": "CENTURY 21 CLASS IMÓVEIS",
+   "chave": "chaves-na-mao:11693040",
+   "data": "16/12"
   },
   "rua mossoro|130|2|2000": {
    "anunciante": "Chaves na Mão",
@@ -19272,9 +19480,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "Imobiliária Europa": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -19803,6 +20009,10 @@
    8.6,
    646
   ],
+  "-23.30655,-51.16682": [
+   6.6,
+   498
+  ],
   "-23.30658,-51.16752": [
    7.6,
    569
@@ -20017,7 +20227,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797420091
+  "Catuaí Imóveis": 1797450459
  },
  "ultimo_resumo_disponiveis": "2026-12-15",
  "ultimo_status": "2026-12-16"
