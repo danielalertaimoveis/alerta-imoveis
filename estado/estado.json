@@ -1,6 +1,5 @@
 {
  "alertas_por_dia": {
-  "2026-12-14": 2,
   "2026-12-15": 6
  },
  "anuncios": {
@@ -9606,7 +9605,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "imobiliaria-atual:05115.001": {
    "aluguel": 2310.0,
@@ -9627,7 +9626,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "imobiliaria-atual:10141.001": {
    "aluguel": 1500.0,
@@ -9647,7 +9646,7 @@
    },
    "desde": "2026-11-19",
    "ok": true,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "imobiliaria-atual:10147.001": {
    "aluguel": 1800.0,
@@ -9667,7 +9666,7 @@
    },
    "desde": "2026-12-01",
    "ok": true,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "imobiliaria-europa:AP0089-EURW": {
    "aluguel": 2650.0,
@@ -19274,7 +19273,7 @@
   }
  },
  "falhas": {
-  "Imobiliária Atual": 2
+  "Imobiliária Europa": 1
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -20018,8 +20017,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797396149
+  "Catuaí Imóveis": 1797420091
  },
  "ultimo_resumo_disponiveis": "2026-12-15",
- "ultimo_status": "2026-12-15"
+ "ultimo_status": "2026-12-16"
 }
