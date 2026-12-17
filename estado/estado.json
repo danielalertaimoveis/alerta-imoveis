@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-16": 3
+  "2026-12-16": 3,
+  "2026-12-17": 1
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -2148,11 +2149,11 @@
    "visto": "2026-11-24"
   },
   "century-21-class:AP10388": {
-   "aluguel": 8000.0,
+   "aluguel": 6500.0,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-17"
   },
   "century-21-class:AP10389": {
    "aluguel": 6000.0,
@@ -2264,7 +2265,7 @@
    "desde": "2026-11-30",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-17"
   },
   "century-21-class:AP11232": {
    "aluguel": 9301.01,
@@ -2532,7 +2533,7 @@
    "desde": "2026-11-17",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-11-20"
+   "visto": "2026-12-17"
   },
   "century-21-class:AP12139": {
    "aluguel": 10500.0,
@@ -2966,11 +2967,11 @@
    "visto": "2026-11-28"
   },
   "century-21-class:AP12337": {
-   "aluguel": 6400.0,
+   "aluguel": 6399.99,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-22"
+   "visto": "2026-12-17"
   },
   "century-21-class:AP12339": {
    "aluguel": 2700.0,
@@ -6274,7 +6275,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "chaves-na-mao:48378908": {
    "aluguel": 2200.0,
@@ -7555,11 +7556,18 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-17"
   },
   "cmsouza:AP4089": {
    "aluguel": 4000.0,
    "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
+  "cmsouza:AP4174": {
+   "aluguel": 4300.0,
+   "desde": "2026-12-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-17"
@@ -9859,7 +9867,7 @@
    "visto": "2026-12-17"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2500.0,
+   "aluguel": 2900.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -10339,6 +10347,13 @@
    "ok": false,
    "visto": "2026-12-17"
   },
+  "imobiliaria-humaita:AP0640-HUMO": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-17",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
   "imobiliaria-humaita:AP0665-HUMO": {
    "aluguel": 1980.0,
    "dados": {
@@ -10535,6 +10550,13 @@
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-13"
+  },
+  "imobiliaria-humaita:AP1021-HUMO": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-17",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-17"
   },
   "imobiliaria-inglaterra:AP0373-INIC": {
    "aluguel": 3200.0,
@@ -11822,7 +11844,7 @@
    "desde": "2026-11-11",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-11-14"
+   "visto": "2026-12-17"
   },
   "imobiliaria-londrina-norte:AP0828-LONF": {
    "aluguel": 1500.0,
@@ -12037,7 +12059,7 @@
    "visto": "2026-12-17"
   },
   "imobiliaria-monaco:AP2548-MONA": {
-   "aluguel": 7500.0,
+   "aluguel": 7900.0,
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -12895,7 +12917,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-17"
   },
   "imobiliaria-perez:9868": {
    "aluguel": 1300.0,
@@ -13575,6 +13597,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-27"
+  },
+  "imobiliaria-raul-fulgencio:3429": {
+   "aluguel": 3800.0,
+   "desde": "2026-12-17",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
   },
   "imobiliaria-raul-fulgencio:348": {
    "aluguel": 2350.0,
@@ -15240,6 +15269,13 @@
    "ok": true,
    "visto": "2026-12-02"
   },
+  "imobiliaria-senador:AP1037": {
+   "aluguel": 1300.0,
+   "desde": "2026-12-17",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
   "imobiliaria-senador:AP1042": {
    "aluguel": 1300.0,
    "desde": "2026-11-12",
@@ -15439,6 +15475,13 @@
   "imobiliaria-senador:AP1180": {
    "aluguel": 2000.0,
    "desde": "2026-12-15",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
+  "imobiliaria-senador:AP1181": {
+   "aluguel": 1500.0,
+   "desde": "2026-12-17",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-17"
@@ -15896,6 +15939,30 @@
    "desde": "2026-12-16",
    "motivo": "longe",
    "ok": false,
+   "visto": "2026-12-17"
+  },
+  "imobiliaria-veneza:10141.001": {
+   "aluguel": 2500.0,
+   "dados": {
+    "aluguel": 2500.0,
+    "anunciante": "Imobiliária Veneza",
+    "area": 156,
+    "avisos": [
+     "condomínio não informado, o total pode passar do limite"
+    ],
+    "bairro": "Centro",
+    "fonte": "Imobiliária Veneza",
+    "metros": 699,
+    "minutos": 9.3,
+    "numero": "299",
+    "quartos": 3,
+    "rua": "R. Fernando de Noronha",
+    "total": 2500.0,
+    "url": "https://www.veneza.com.br/imovel/apartamento-3-quartos-centro-londrina-1-vaga-156m2-locacao-rs-2500/5770/10141.001",
+    "vagas": 1
+   },
+   "desde": "2026-12-17",
+   "ok": true,
    "visto": "2026-12-17"
   },
   "imobiliaria-wn:AP0006-WETI": {
@@ -17057,8 +17124,15 @@
    "visto": "2026-12-17"
   },
   "jr3-negocios-imobiliarios:191527": {
-   "aluguel": 3700.0,
+   "aluguel": 3500.0,
    "desde": "2026-12-16",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
+  "jr3-negocios-imobiliarios:191532": {
+   "aluguel": 7900.0,
+   "desde": "2026-12-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-17"
@@ -19169,8 +19243,8 @@
  },
  "cnm_grupos": {
   "19/187624/297063": 9,
-  "approx:19/187611/297065": 43,
-  "street:19/187611/297065": 10
+  "approx:19/187611/297065": 44,
+  "street:19/187611/297065": 9
  },
  "enderecos": {
   "avenida juscelino kubitschek|635|3|2100": {
@@ -19197,6 +19271,11 @@
    "anunciante": "Imobiliária Veneza",
    "chave": "imobiliaria-veneza:09949.001",
    "data": "18/11"
+  },
+  "r fernando de noronha|299|3|2500": {
+   "anunciante": "Imobiliária Veneza",
+   "chave": "imobiliaria-veneza:10141.001",
+   "data": "17/12"
   },
   "r mato grosso|1056|3|1600": {
    "anunciante": "Imobiliária Veneza",
@@ -19618,6 +19697,10 @@
   "r belo horizonte londrina": [
    -23.318011,
    -51.1666727
+  ],
+  "r fernando de noronha londrina": [
+   -23.3077071,
+   -51.1654104
   ],
   "r mato grosso londrina": [
    -23.3164302,
@@ -20296,7 +20379,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797507026
+  "Catuaí Imóveis": 1797524068
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
  "ultimo_status": "2026-12-17"
