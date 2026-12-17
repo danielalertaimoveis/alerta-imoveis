@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-15": 6,
-  "2026-12-16": 2
+  "2026-12-16": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -2092,6 +2092,13 @@
    "ok": false,
    "visto": "2026-12-16"
   },
+  "century-21-class:AP0720": {
+   "aluguel": 2200.0,
+   "desde": "2026-12-16",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "century-21-class:AP0859": {
    "aluguel": 2649.0,
    "desde": "2026-11-27",
@@ -2233,11 +2240,11 @@
    "visto": "2026-12-11"
   },
   "century-21-class:AP11125": {
-   "aluguel": 1300.0,
+   "aluguel": 1200.0,
    "desde": "2026-11-24",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-16"
   },
   "century-21-class:AP11170": {
    "aluguel": 4200.0,
@@ -3997,6 +4004,29 @@
    "ok": false,
    "visto": "2026-12-16"
   },
+  "chaves-na-mao:17869682": {
+   "aluguel": 1200.0,
+   "dados": {
+    "aluguel": 1200.0,
+    "anunciante": "C N I IMOBILIÁRIA",
+    "area": 60,
+    "bairro": "Vila Shimabokuro",
+    "condominio": 450.0,
+    "fonte": "Chaves na Mão",
+    "metros": 73,
+    "minutos": 1.0,
+    "numero": "255",
+    "quartos": 2,
+    "rua": "Rua São Luiz",
+    "titulo": "Residencial Nova Era - 02 Quartos",
+    "total": 1650.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-vila-shimabokuro-68m2-RS1200/id-17869682/",
+    "vagas": 1
+   },
+   "desde": "2026-12-16",
+   "ok": true,
+   "visto": "2026-12-16"
+  },
   "chaves-na-mao:18758536": {
    "aluguel": 2200.0,
    "desde": "2026-11-11",
@@ -4182,6 +4212,13 @@
    },
    "desde": "2026-11-18",
    "ok": true,
+   "visto": "2026-12-16"
+  },
+  "chaves-na-mao:25073325": {
+   "aluguel": 2400.0,
+   "desde": "2026-12-16",
+   "motivo": "total acima do limite",
+   "ok": false,
    "visto": "2026-12-16"
   },
   "chaves-na-mao:25098593": {
@@ -12987,6 +13024,13 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "imobiliaria-raul-fulgencio:15509": {
+   "aluguel": 2150.0,
+   "desde": "2026-12-16",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-16"
+  },
   "imobiliaria-raul-fulgencio:16051": {
    "aluguel": 3900.0,
    "desde": "2026-11-23",
@@ -13532,6 +13576,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-11-13"
+  },
+  "imobiliaria-raul-fulgencio:4738": {
+   "aluguel": 2900.0,
+   "desde": "2026-12-16",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-16"
   },
   "imobiliaria-raul-fulgencio:6773": {
    "aluguel": 2800.0,
@@ -19444,6 +19495,11 @@
    "chave": "chaves-na-mao:40694740",
    "data": "11/11"
   },
+  "rua sao luiz|255|2|1200": {
+   "anunciante": "C N I IMOBILIÁRIA",
+   "chave": "chaves-na-mao:17869682",
+   "data": "16/12"
+  },
   "rua sao luiz|255|2|970": {
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:45477753",
@@ -20227,7 +20283,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797450459
+  "Catuaí Imóveis": 1797469780
  },
  "ultimo_resumo_disponiveis": "2026-12-15",
  "ultimo_status": "2026-12-16"
