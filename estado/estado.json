@@ -369,6 +369,20 @@
    "ok": false,
    "visto": "2026-12-17"
   },
+  "ag-prime-imoveis:699": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-17",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
+  "ag-prime-imoveis:700": {
+   "aluguel": 5600.0,
+   "desde": "2026-12-17",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
    "desde": "2026-11-12",
@@ -3090,7 +3104,7 @@
    "desde": "2026-12-08",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-14"
+   "visto": "2026-12-17"
   },
   "century-21-class:AP12381": {
    "aluguel": 2300.0,
@@ -3432,6 +3446,13 @@
   "century-21-class:AP5806": {
    "aluguel": 4100.0,
    "desde": "2026-12-15",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
+  "century-21-class:AP5847": {
+   "aluguel": 3600.0,
+   "desde": "2026-12-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-17"
@@ -3789,6 +3810,13 @@
    "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-12-15"
+  },
+  "century-21-class:AP9859": {
+   "aluguel": 1700.0,
+   "desde": "2026-12-17",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-17"
   },
   "century-21-class:AP9929": {
    "aluguel": 4500.0,
@@ -7577,7 +7605,7 @@
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-17"
   },
   "cmsouza:AP4265": {
    "aluguel": 2700.0,
@@ -7731,7 +7759,7 @@
    "desde": "2026-12-05",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-17"
   },
   "cmsouza:AP5396": {
    "aluguel": 2300.0,
@@ -7850,7 +7878,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-17"
   },
   "cmsouza:AP5957": {
    "aluguel": 4990.0,
@@ -8667,6 +8695,13 @@
   "cmsouza:AP7065": {
    "aluguel": 3900.0,
    "desde": "2026-12-15",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
+  "cmsouza:AP7072": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-17"
@@ -9867,7 +9902,7 @@
    "visto": "2026-12-17"
   },
   "imobiliaria-europa:AP2279-EURW": {
-   "aluguel": 2900.0,
+   "aluguel": 2500.0,
    "desde": "2026-11-16",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -12660,6 +12695,13 @@
    "ok": false,
    "visto": "2026-12-07"
   },
+  "imobiliaria-perez:12185": {
+   "aluguel": 1000.0,
+   "desde": "2026-12-17",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
   "imobiliaria-perez:12228": {
    "aluguel": 4500.0,
    "desde": "2026-11-11",
@@ -15155,6 +15197,13 @@
    "ok": false,
    "visto": "2026-11-19"
   },
+  "imobiliaria-senador:AP0094": {
+   "aluguel": 1100.0,
+   "desde": "2026-12-17",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
   "imobiliaria-senador:AP0105": {
    "aluguel": 1250.0,
    "desde": "2026-11-12",
@@ -16522,7 +16571,7 @@
    "visto": "2026-11-19"
   },
   "jr3-negocios-imobiliarios:191309": {
-   "aluguel": 6500.0,
+   "aluguel": 6250.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -19239,11 +19288,18 @@
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-17"
+  },
+  "rd-one:AP3167-MOS8": {
+   "aluguel": 8500.0,
+   "desde": "2026-12-17",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-17"
   }
  },
  "cnm_grupos": {
   "19/187624/297063": 9,
-  "approx:19/187611/297065": 44,
+  "approx:19/187611/297065": 45,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -20379,7 +20435,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797524068
+  "Catuaí Imóveis": 1797539905
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
  "ultimo_status": "2026-12-17"
