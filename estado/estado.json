@@ -3826,11 +3826,11 @@
    "visto": "2026-12-02"
   },
   "century-21-class:AP9986": {
-   "aluguel": 2700.0,
+   "aluguel": 2450.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-13"
+   "visto": "2026-12-17"
   },
   "century-21-class:AP9997": {
    "aluguel": 1000.0,
@@ -12874,6 +12874,13 @@
    "ok": false,
    "visto": "2026-11-25"
   },
+  "imobiliaria-perez:4151": {
+   "aluguel": 1300.0,
+   "desde": "2026-12-17",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-17"
+  },
   "imobiliaria-perez:447": {
    "aluguel": 1200.0,
    "desde": "2026-12-09",
@@ -20435,7 +20442,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797539905
+  "Catuaí Imóveis": 1797551639
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
  "ultimo_status": "2026-12-17"
