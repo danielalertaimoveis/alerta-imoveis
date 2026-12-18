@@ -8748,6 +8748,13 @@
    "ok": false,
    "visto": "2026-12-18"
   },
+  "cmsouza:AP7084": {
+   "aluguel": 7500.0,
+   "desde": "2026-12-18",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-18"
+  },
   "crv-imobiliaria:AP0009_CRV": {
    "aluguel": 1850.0,
    "dados": {
@@ -17142,7 +17149,7 @@
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "jr3-negocios-imobiliarios:191480": {
    "aluguel": 4400.0,
@@ -20637,7 +20644,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797625808
+  "Catuaí Imóveis": 1797637879
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
  "ultimo_status": "2026-12-18"
