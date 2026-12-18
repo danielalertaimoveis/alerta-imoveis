@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-16": 3,
-  "2026-12-17": 1
+  "2026-12-17": 1,
+  "2026-12-18": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -1881,6 +1881,13 @@
    "ok": false,
    "visto": "2026-12-18"
   },
+  "camponesa-imoveis:AP1785-CAPC": {
+   "aluguel": 1500.0,
+   "desde": "2026-12-18",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-18"
+  },
   "catuai-imoveis:apartamento-a-venda-e-locacao-inedito-clube-residencial-londrina": {
    "aluguel": 1980.0,
    "dados": {
@@ -1942,9 +1949,9 @@
    "visto": "2026-12-18"
   },
   "catuai-imoveis:apartamento-para-alugar-campo-de-jales-londrina": {
-   "aluguel": 1790.0,
+   "aluguel": 1690.0,
    "dados": {
-    "aluguel": 1790.0,
+    "aluguel": 1690.0,
     "anunciante": "Catuaí Imóveis",
     "area": 75,
     "avisos": [
@@ -1958,7 +1965,7 @@
     "quartos": 3,
     "rua": "Rua Eduardo Benjamin Hosken",
     "titulo": "Apartamento Para Alugar Campo De Jales Londrina",
-    "total": 2180.0,
+    "total": 2080.0,
     "url": "https://www.catuaiimoveis.com.br/imovel/apartamento-para-alugar-campo-de-jales-londrina",
     "vagas": 1
    },
@@ -1992,7 +1999,7 @@
    "desde": "2026-12-10",
    "motivo": "mais de 15 min a pé",
    "ok": false,
-   "visto": "2026-12-14"
+   "visto": "2026-12-18"
   },
   "catuai-imoveis:apartamento-para-alugar-imperador-londrina": {
    "aluguel": 6500.0,
@@ -2111,7 +2118,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-16"
+   "visto": "2026-12-18"
   },
   "century-21-class:AP0720": {
    "aluguel": 2200.0,
@@ -2340,11 +2347,11 @@
    "visto": "2026-12-18"
   },
   "century-21-class:AP11547": {
-   "aluguel": 3500.0,
+   "aluguel": 3400.0,
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-18"
   },
   "century-21-class:AP11549": {
    "aluguel": 2200.0,
@@ -2978,7 +2985,7 @@
    "desde": "2026-11-18",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-18"
   },
   "century-21-class:AP12337": {
    "aluguel": 6399.99,
@@ -7871,7 +7878,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-17"
+   "visto": "2026-12-18"
   },
   "cmsouza:AP5907": {
    "aluguel": 2900.0,
@@ -7941,7 +7948,7 @@
    "desde": "2026-12-15",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-17"
+   "visto": "2026-12-18"
   },
   "cmsouza:AP6236": {
    "aluguel": 5500.0,
@@ -8158,7 +8165,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-18"
   },
   "cmsouza:AP6789": {
    "aluguel": 3500.0,
@@ -8186,14 +8193,14 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-18"
   },
   "cmsouza:AP6809": {
    "aluguel": 2500.0,
    "desde": "2026-11-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-16"
+   "visto": "2026-12-18"
   },
   "cmsouza:AP6812": {
    "aluguel": 2700.0,
@@ -12000,6 +12007,13 @@
    "ok": false,
    "visto": "2026-12-17"
   },
+  "imobiliaria-monaco:AP0887-MONA": {
+   "aluguel": 1600.0,
+   "desde": "2026-12-18",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-18"
+  },
   "imobiliaria-monaco:AP0899-MONA": {
    "aluguel": 3100.0,
    "desde": "2026-11-12",
@@ -13087,6 +13101,13 @@
    "ok": false,
    "visto": "2026-12-01"
   },
+  "imobiliaria-raul-fulgencio:14834": {
+   "aluguel": 3400.0,
+   "desde": "2026-12-18",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-18"
+  },
   "imobiliaria-raul-fulgencio:14979": {
    "aluguel": 2700.0,
    "desde": "2026-11-13",
@@ -13487,11 +13508,11 @@
    "visto": "2026-11-28"
   },
   "imobiliaria-raul-fulgencio:23715": {
-   "aluguel": 7500.0,
+   "aluguel": 7700.0,
    "desde": "2026-11-30",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-18"
   },
   "imobiliaria-raul-fulgencio:23716": {
    "aluguel": 15800.0,
@@ -13647,6 +13668,13 @@
    "ok": false,
    "visto": "2026-12-17"
   },
+  "imobiliaria-raul-fulgencio:23820": {
+   "aluguel": 7650.0,
+   "desde": "2026-12-18",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-18"
+  },
   "imobiliaria-raul-fulgencio:23826": {
    "aluguel": 3100.0,
    "desde": "2026-12-18",
@@ -13695,6 +13723,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-17"
+  },
+  "imobiliaria-raul-fulgencio:8106": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-18",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-18"
   },
   "imobiliaria-raul-fulgencio:8404": {
    "aluguel": 2500.0,
@@ -15594,6 +15629,30 @@
    "ok": false,
    "visto": "2026-12-04"
   },
+  "imobiliaria-veneza:00610.004": {
+   "aluguel": 1600.0,
+   "dados": {
+    "aluguel": 1600.0,
+    "anunciante": "Imobiliária Veneza",
+    "area": 87,
+    "avisos": [
+     "condomínio não informado, o total pode passar do limite"
+    ],
+    "bairro": "Centro",
+    "fonte": "Imobiliária Veneza",
+    "metros": 1050,
+    "minutos": 14.0,
+    "numero": "840",
+    "quartos": 2,
+    "rua": "R. Belo Horizonte",
+    "total": 1600.0,
+    "url": "https://www.veneza.com.br/imovel/apartamento-2-quartos-centro-londrina-1-vaga-87m2-locacao-rs-1600/5770/00610.004",
+    "vagas": 1
+   },
+   "desde": "2026-12-18",
+   "ok": true,
+   "visto": "2026-12-18"
+  },
   "imobiliaria-veneza:00781.003": {
    "aluguel": 1100.0,
    "desde": "2026-11-23",
@@ -16218,6 +16277,13 @@
    "desde": "2026-11-16",
    "ok": true,
    "visto": "2026-12-08"
+  },
+  "jr3-negocios-imobiliarios:190297": {
+   "aluguel": 2500.0,
+   "desde": "2026-12-18",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-18"
   },
   "jr3-negocios-imobiliarios:190650": {
    "aluguel": 4480.0,
@@ -19349,6 +19415,11 @@
    "chave": "imobiliaria-veneza:09949.001",
    "data": "18/11"
   },
+  "r belo horizonte|840|2|1600": {
+   "anunciante": "Imobiliária Veneza",
+   "chave": "imobiliaria-veneza:00610.004",
+   "data": "18/12"
+  },
   "r fernando de noronha|299|3|2500": {
    "anunciante": "Imobiliária Veneza",
    "chave": "imobiliaria-veneza:10141.001",
@@ -20410,6 +20481,10 @@
    16.8,
    1259
   ],
+  "-23.31167,-51.16685": [
+   14.0,
+   1050
+  ],
   "-23.31169,-51.16686": [
    14.0,
    1052
@@ -20456,8 +20531,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797591495
+  "Catuaí Imóveis": 1797609726
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
- "ultimo_status": "2026-12-17"
+ "ultimo_status": "2026-12-18"
 }
