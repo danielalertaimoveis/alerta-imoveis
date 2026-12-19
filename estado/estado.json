@@ -3553,7 +3553,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-19"
   },
   "century-21-class:AP6920": {
    "aluguel": 6000.0,
@@ -20683,7 +20683,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797653398
+  "Catuaí Imóveis": 1797676206
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
  "ultimo_status": "2026-12-18"
