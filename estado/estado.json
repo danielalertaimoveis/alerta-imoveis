@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-17": 1,
-  "2026-12-18": 3
+  "2026-12-18": 4
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -5832,6 +5832,13 @@
    "ok": true,
    "visto": "2026-12-05"
   },
+  "chaves-na-mao:47059858": {
+   "aluguel": 2600.0,
+   "desde": "2026-12-18",
+   "motivo": "total acima do limite",
+   "ok": false,
+   "visto": "2026-12-18"
+  },
   "chaves-na-mao:47104979": {
    "aluguel": 2800.0,
    "desde": "2026-11-11",
@@ -7430,6 +7437,31 @@
    "desde": "2026-12-16",
    "motivo": "mais de 15 min a pé",
    "ok": false,
+   "visto": "2026-12-18"
+  },
+  "chaves-na-mao:50008641": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "GLEBA IMÓVEIS",
+    "area": 47,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio"
+    ],
+    "bairro": "Vila Filipin",
+    "condominio": 410.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 1013,
+    "minutos": 13.6,
+    "quartos": 2,
+    "titulo": "Spazio Libertá - Apartamento com 2 dormitórios para locação em Londrina/PR",
+    "total": 2210.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-vila-filipin-55m2-RS1800/id-50008641/",
+    "vagas": 1
+   },
+   "desde": "2026-12-18",
+   "ok": true,
    "visto": "2026-12-18"
   },
   "cmsouza:AP0031": {
@@ -20644,7 +20676,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797637879
+  "Catuaí Imóveis": 1797648398
  },
  "ultimo_resumo_disponiveis": "2026-12-17",
  "ultimo_status": "2026-12-18"
