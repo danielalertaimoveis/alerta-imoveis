@@ -380,6 +380,13 @@
    "ok": false,
    "visto": "2026-12-21"
   },
+  "ag-prime-imoveis:704": {
+   "aluguel": 8000.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "barreto-imoveis:AP0912-BAUV": {
    "aluguel": 5800.0,
    "desde": "2026-11-12",
@@ -444,7 +451,7 @@
    "visto": "2026-12-21"
   },
   "barreto-imoveis:AP3054-BAUV": {
-   "aluguel": 1300.0,
+   "aluguel": 1500.0,
    "desde": "2026-12-02",
    "motivo": "bairro fora da região",
    "ok": false,
@@ -1945,6 +1952,13 @@
    "ok": false,
    "visto": "2026-12-21"
   },
+  "catuai-imoveis:apartamento-para-alugar-aqua-jardim-londrina-4": {
+   "aluguel": 2200.0,
+   "desde": "2026-12-21",
+   "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "catuai-imoveis:apartamento-para-alugar-arkadia-londrina": {
    "aluguel": 10200.0,
    "desde": "2026-11-11",
@@ -2103,6 +2117,13 @@
    "ok": false,
    "visto": "2026-12-21"
   },
+  "catuai-imoveis:apartamento-para-alugar-spot-residence-londrina-7": {
+   "aluguel": 2750.0,
+   "desde": "2026-12-21",
+   "motivo": "total acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "catuai-imoveis:apartamento-para-alugar-terralis-jardin-londrina-3": {
    "aluguel": 2950.0,
    "desde": "2026-11-11",
@@ -2230,7 +2251,7 @@
    "visto": "2026-12-17"
   },
   "century-21-class:AP10718": {
-   "aluguel": 1800.0,
+   "aluguel": 1700.0,
    "desde": "2026-11-16",
    "motivo": "longe",
    "ok": false,
@@ -2306,6 +2327,13 @@
    "ok": false,
    "visto": "2026-11-28"
   },
+  "century-21-class:AP11250": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "century-21-class:AP11269": {
    "aluguel": 3500.0,
    "desde": "2026-12-01",
@@ -2341,6 +2369,13 @@
    },
    "desde": "2026-11-13",
    "ok": true,
+   "visto": "2026-12-21"
+  },
+  "century-21-class:AP11441": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
    "visto": "2026-12-21"
   },
   "century-21-class:AP11540": {
@@ -2463,18 +2498,18 @@
    "visto": "2026-12-21"
   },
   "century-21-class:AP11992": {
-   "aluguel": 4500.0,
+   "aluguel": 4550.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-21"
   },
   "century-21-class:AP11993": {
-   "aluguel": 3950.0,
+   "aluguel": 3900.0,
    "desde": "2026-11-18",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-23"
+   "visto": "2026-12-21"
   },
   "century-21-class:AP12007": {
    "aluguel": 10000.0,
@@ -2557,6 +2592,13 @@
    "aluguel": 3000.0,
    "desde": "2026-11-17",
    "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
+  "century-21-class:AP12129": {
+   "aluguel": 2600.0,
+   "desde": "2026-12-21",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-12-21"
   },
@@ -2970,6 +3012,20 @@
    "ok": false,
    "visto": "2026-11-16"
   },
+  "century-21-class:AP12330": {
+   "aluguel": 3600.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
+  "century-21-class:AP12331": {
+   "aluguel": 3600.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "century-21-class:AP12334": {
    "aluguel": 1900.0,
    "desde": "2026-11-14",
@@ -2999,11 +3055,11 @@
    "visto": "2026-12-21"
   },
   "century-21-class:AP12339": {
-   "aluguel": 2700.0,
+   "aluguel": 2600.0,
    "desde": "2026-11-17",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-13"
+   "visto": "2026-12-21"
   },
   "century-21-class:AP12340": {
    "aluguel": 2500.0,
@@ -3165,6 +3221,13 @@
    "aluguel": 1790.0,
    "desde": "2026-12-16",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
+  "century-21-class:AP12398": {
+   "aluguel": 3400.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-21"
   },
@@ -3524,6 +3587,13 @@
    "ok": false,
    "visto": "2026-11-12"
   },
+  "century-21-class:AP6459": {
+   "aluguel": 2500.0,
+   "desde": "2026-12-21",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "century-21-class:AP6502": {
    "aluguel": 2100.0,
    "desde": "2026-11-11",
@@ -3807,6 +3877,13 @@
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-14"
+  },
+  "century-21-class:AP9581": {
+   "aluguel": 3500.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
   },
   "century-21-class:AP9589": {
    "aluguel": 24000.0,
@@ -7646,7 +7723,7 @@
    "desde": "2026-12-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP3763": {
    "aluguel": 2700.0,
@@ -7669,6 +7746,13 @@
    "ok": false,
    "visto": "2026-11-14"
   },
+  "cmsouza:AP4002": {
+   "aluguel": 25000.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "cmsouza:AP4013": {
    "aluguel": 7800.0,
    "desde": "2026-11-27",
@@ -7688,7 +7772,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP4089": {
    "aluguel": 4000.0,
@@ -8052,14 +8136,14 @@
    "desde": "2026-12-09",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6263": {
    "aluguel": 7800.0,
    "desde": "2026-12-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6285": {
    "aluguel": 6300.0,
@@ -8068,12 +8152,19 @@
    "ok": false,
    "visto": "2026-12-18"
   },
+  "cmsouza:AP6297": {
+   "aluguel": 3000.0,
+   "desde": "2026-12-21",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "cmsouza:AP6336": {
    "aluguel": 5400.0,
    "desde": "2026-12-09",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-09"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6351": {
    "aluguel": 5700.0,
@@ -8122,7 +8213,7 @@
    "desde": "2026-12-09",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6486": {
    "aluguel": 5200.0,
@@ -8465,7 +8556,7 @@
    "desde": "2026-12-09",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6914": {
    "aluguel": 3200.0,
@@ -8556,21 +8647,21 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6963": {
    "aluguel": 4800.0,
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6964": {
    "aluguel": 3900.0,
    "desde": "2026-11-13",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP6965": {
    "aluguel": 2600.0,
@@ -8661,7 +8752,7 @@
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-21"
   },
   "cmsouza:AP7014": {
    "aluguel": 11500.0,
@@ -12128,6 +12219,13 @@
   "imobiliaria-londrina-norte:AP0856-LONF": {
    "aluguel": 950.0,
    "desde": "2026-12-19",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
+  "imobiliaria-londrina-norte:AP0857-LONF": {
+   "aluguel": 1100.0,
+   "desde": "2026-12-21",
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-21"
@@ -15829,7 +15927,7 @@
    },
    "desde": "2026-12-18",
    "ok": true,
-   "visto": "2026-12-18"
+   "visto": "2026-12-21"
   },
   "imobiliaria-veneza:00781.003": {
    "aluguel": 1100.0,
@@ -15953,6 +16051,13 @@
   "imobiliaria-veneza:04305.001": {
    "aluguel": 2100.0,
    "desde": "2026-12-08",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
+  "imobiliaria-veneza:04810.003": {
+   "aluguel": 2730.0,
+   "desde": "2026-12-21",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-21"
@@ -17197,21 +17302,21 @@
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   "jr3-negocios-imobiliarios:191458": {
    "aluguel": 8500.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   "jr3-negocios-imobiliarios:191459": {
    "aluguel": 3650.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   "jr3-negocios-imobiliarios:191468": {
    "aluguel": 2700.0,
@@ -18016,6 +18121,13 @@
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
    "visto": "2026-12-15"
+  },
+  "premier-imoveis:AP0979": {
+   "aluguel": 1700.0,
+   "desde": "2026-12-21",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-21"
   },
   "premier-imoveis:AP1117": {
    "aluguel": 2600.0,
@@ -20017,9 +20129,7 @@
    "data": "11/11"
   }
  },
- "falhas": {
-  "JR3 Negócios Imobiliários": 1
- },
+ "falhas": {},
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -20778,7 +20888,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797856944
+  "Catuaí Imóveis": 1797882023
  },
  "ultimo_resumo_disponiveis": "2026-12-21",
  "ultimo_status": "2026-12-21"
