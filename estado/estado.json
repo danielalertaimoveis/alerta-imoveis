@@ -1539,7 +1539,7 @@
    "desde": "2026-11-12",
    "motivo": "bairro fora da região",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "camponesa-imoveis:AP1699-CAPC": {
    "aluguel": 2900.0,
@@ -2153,11 +2153,11 @@
    "visto": "2026-12-19"
   },
   "century-21-class:AP0720": {
-   "aluguel": 2200.0,
+   "aluguel": 2500.0,
    "desde": "2026-12-16",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "century-21-class:AP0859": {
    "aluguel": 2649.0,
@@ -7162,7 +7162,7 @@
    "desde": "2026-12-18",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49235194": {
    "aluguel": 2000.0,
@@ -8131,6 +8131,13 @@
    "ok": false,
    "visto": "2026-11-13"
   },
+  "cmsouza:AP6170": {
+   "aluguel": 4600.0,
+   "desde": "2026-12-22",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-22"
+  },
   "cmsouza:AP6186": {
    "aluguel": 32000.0,
    "desde": "2026-11-12",
@@ -8171,7 +8178,7 @@
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-22"
   },
   "cmsouza:AP6297": {
    "aluguel": 3000.0,
@@ -8227,7 +8234,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-14"
+   "visto": "2026-12-22"
   },
   "cmsouza:AP6484": {
    "aluguel": 6800.0,
@@ -18361,9 +18368,9 @@
    "visto": "2026-12-08"
   },
   "premier-imoveis:AP1537": {
-   "aluguel": 3000.0,
+   "aluguel": 3500.0,
    "desde": "2026-12-02",
-   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-22"
   },
@@ -19802,7 +19809,7 @@
  },
  "cnm_grupos": {
   "19/187624/297063": 9,
-  "approx:19/187611/297065": 39,
+  "approx:19/187611/297065": 45,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -20192,7 +20199,9 @@
    "data": "11/11"
   }
  },
- "falhas": {},
+ "falhas": {
+  "Catuaí Imóveis": 1
+ },
  "fontes_iniciadas": [
   "Chaves na Mão",
   "Imobiliária Inglaterra",
@@ -20951,7 +20960,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797946704
+  "Catuaí Imóveis": 1797960161
  },
  "ultimo_resumo_disponiveis": "2026-12-21",
  "ultimo_status": "2026-12-22"
