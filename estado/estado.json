@@ -2693,7 +2693,7 @@
    "desde": "2026-11-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-22"
   },
   "century-21-class:AP12183": {
    "aluguel": 1899.99,
@@ -2849,14 +2849,14 @@
    "desde": "2026-11-24",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-22"
   },
   "century-21-class:AP12255": {
    "aluguel": 3700.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-22"
   },
   "century-21-class:AP12256": {
    "aluguel": 1600.0,
@@ -3034,11 +3034,11 @@
    "visto": "2026-12-22"
   },
   "century-21-class:AP12334": {
-   "aluguel": 1900.0,
+   "aluguel": 1800.0,
    "desde": "2026-11-14",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-11-17"
+   "visto": "2026-12-22"
   },
   "century-21-class:AP12335": {
    "aluguel": 4500.0,
@@ -3786,11 +3786,11 @@
    "visto": "2026-12-01"
   },
   "century-21-class:AP8416": {
-   "aluguel": 4700.0,
+   "aluguel": 4500.0,
    "desde": "2026-11-22",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-25"
+   "visto": "2026-12-22"
   },
   "century-21-class:AP8421": {
    "aluguel": 2500.0,
@@ -3931,6 +3931,13 @@
    "aluguel": 2450.0,
    "desde": "2026-11-11",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-22"
+  },
+  "century-21-class:AP9990": {
+   "aluguel": 1800.0,
+   "desde": "2026-12-22",
+   "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-12-22"
   },
@@ -4676,7 +4683,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:40228520": {
    "aluguel": 2500.0,
@@ -4742,7 +4749,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:41527990": {
    "aluguel": 2950.0,
@@ -4978,7 +4985,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:43287874": {
    "aluguel": 2800.0,
@@ -5006,7 +5013,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:43622063": {
    "aluguel": 1650.0,
@@ -6431,7 +6438,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-17"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:48378908": {
    "aluguel": 2200.0,
@@ -6961,7 +6968,7 @@
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:48876314": {
    "aluguel": 2500.0,
@@ -7023,7 +7030,7 @@
    "desde": "2026-11-26",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:48959124": {
    "aluguel": 2199.0,
@@ -7054,7 +7061,7 @@
    "desde": "2026-12-01",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49026651": {
    "aluguel": 2950.0,
@@ -7089,14 +7096,14 @@
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49065137": {
    "aluguel": 1950.0,
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49088143": {
    "aluguel": 1400.0,
@@ -7244,7 +7251,7 @@
    "desde": "2026-11-28",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49321919": {
    "aluguel": 1500.0,
@@ -7337,14 +7344,14 @@
    "desde": "2026-12-03",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49502640": {
    "aluguel": 2800.0,
    "desde": "2026-12-03",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49562199": {
    "aluguel": 1790.0,
@@ -7403,7 +7410,7 @@
    "desde": "2026-12-08",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49642446": {
    "aluguel": 2100.0,
@@ -7507,7 +7514,7 @@
    "desde": "2026-12-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-22"
   },
   "chaves-na-mao:49846743": {
    "aluguel": 1100.0,
@@ -7589,6 +7596,13 @@
    "aluguel": 1500.0,
    "desde": "2026-12-19",
    "motivo": "mais de 15 min a pé",
+   "ok": false,
+   "visto": "2026-12-22"
+  },
+  "chaves-na-mao:50084288": {
+   "aluguel": 1980.0,
+   "desde": "2026-12-22",
+   "motivo": "longe",
    "ok": false,
    "visto": "2026-12-22"
   },
@@ -8468,11 +8482,11 @@
    "visto": "2026-12-22"
   },
   "cmsouza:AP6860": {
-   "aluguel": 3350.0,
+   "aluguel": 3350.01,
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-24"
+   "visto": "2026-12-22"
   },
   "cmsouza:AP6863": {
    "aluguel": 2400.0,
@@ -10837,6 +10851,13 @@
    "ok": false,
    "visto": "2026-12-22"
   },
+  "imobiliaria-humaita:AP1022-HUMO": {
+   "aluguel": 4600.0,
+   "desde": "2026-12-22",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-22"
+  },
   "imobiliaria-inglaterra:AP0373-INIC": {
    "aluguel": 3200.0,
    "desde": "2026-11-11",
@@ -11976,6 +11997,13 @@
    },
    "desde": "2026-11-11",
    "ok": true,
+   "visto": "2026-12-22"
+  },
+  "imobiliaria-londrina-norte:AP0591-LONF": {
+   "aluguel": 1300.0,
+   "desde": "2026-12-22",
+   "motivo": "sem garagem",
+   "ok": false,
    "visto": "2026-12-22"
   },
   "imobiliaria-londrina-norte:AP0681-LONF": {
@@ -17605,6 +17633,20 @@
    "ok": false,
    "visto": "2026-12-22"
   },
+  "jr3-negocios-imobiliarios:191538": {
+   "aluguel": 2800.0,
+   "desde": "2026-12-22",
+   "motivo": "quartos a menos",
+   "ok": false,
+   "visto": "2026-12-22"
+  },
+  "jr3-negocios-imobiliarios:191539": {
+   "aluguel": 4600.0,
+   "desde": "2026-12-22",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-22"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -19760,7 +19802,7 @@
  },
  "cnm_grupos": {
   "19/187624/297063": 9,
-  "approx:19/187611/297065": 44,
+  "approx:19/187611/297065": 39,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -20909,8 +20951,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797918496
+  "Catuaí Imóveis": 1797946704
  },
  "ultimo_resumo_disponiveis": "2026-12-21",
- "ultimo_status": "2026-12-21"
+ "ultimo_status": "2026-12-22"
 }
