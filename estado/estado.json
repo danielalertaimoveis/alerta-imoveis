@@ -1327,6 +1327,13 @@
    "ok": false,
    "visto": "2026-12-21"
   },
+  "camponesa-imoveis:AP0896-CAPC": {
+   "aluguel": 1650.0,
+   "desde": "2026-12-21",
+   "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "camponesa-imoveis:AP0920-CAPC": {
    "aluguel": 850.0,
    "desde": "2026-11-12",
@@ -13968,6 +13975,20 @@
    "ok": false,
    "visto": "2026-11-17"
   },
+  "imobiliaria-raul-fulgencio:8100": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
+  "imobiliaria-raul-fulgencio:8101": {
+   "aluguel": 5500.0,
+   "desde": "2026-12-21",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-21"
+  },
   "imobiliaria-raul-fulgencio:8106": {
    "aluguel": 5500.0,
    "desde": "2026-12-18",
@@ -19738,7 +19759,7 @@
   }
  },
  "cnm_grupos": {
-  "19/187624/297063": 10,
+  "19/187624/297063": 9,
   "approx:19/187611/297065": 44,
   "street:19/187611/297065": 9
  },
@@ -20888,7 +20909,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797882023
+  "Catuaí Imóveis": 1797904401
  },
  "ultimo_resumo_disponiveis": "2026-12-21",
  "ultimo_status": "2026-12-21"
