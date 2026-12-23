@@ -1272,6 +1272,13 @@
    "ok": false,
    "visto": "2026-12-23"
   },
+  "barreto-imoveis:AP4002-BAUV": {
+   "aluguel": null,
+   "desde": "2026-12-23",
+   "motivo": "sem valor de aluguel",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
   "barreto-imoveis:AP4003-BAUV": {
    "aluguel": 3000.0,
    "desde": "2026-12-19",
@@ -1950,6 +1957,20 @@
    "aluguel": 1470.0,
    "desde": "2026-12-22",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "camponesa-imoveis:AP1788-CAPC": {
+   "aluguel": 1670.0,
+   "desde": "2026-12-23",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "camponesa-imoveis:AP1789-CAPC": {
+   "aluguel": 1200.0,
+   "desde": "2026-12-23",
+   "motivo": "quartos a menos",
    "ok": false,
    "visto": "2026-12-23"
   },
@@ -3261,6 +3282,13 @@
    "aluguel": 2400.0,
    "desde": "2026-12-16",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "century-21-class:AP12387": {
+   "aluguel": 4200.0,
+   "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-23"
   },
@@ -8357,6 +8385,13 @@
    "ok": false,
    "visto": "2026-12-21"
   },
+  "cmsouza:AP6453": {
+   "aluguel": 4100.0,
+   "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
   "cmsouza:AP6466": {
    "aluguel": 15000.0,
    "desde": "2026-11-24",
@@ -9102,6 +9137,13 @@
   "cmsouza:AP7086": {
    "aluguel": 4100.0,
    "desde": "2026-12-22",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "cmsouza:AP7087": {
+   "aluguel": 8200.0,
+   "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-23"
@@ -10728,6 +10770,13 @@
   "imobiliaria-europa:AP3072-EURW": {
    "aluguel": 2300.0,
    "desde": "2026-12-08",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "imobiliaria-humaita:AP0112-HUMO": {
+   "aluguel": 2100.0,
+   "desde": "2026-12-23",
    "motivo": "bairro fora da região",
    "ok": false,
    "visto": "2026-12-23"
@@ -17862,6 +17911,13 @@
    "ok": false,
    "visto": "2026-12-23"
   },
+  "jr3-negocios-imobiliarios:191544": {
+   "aluguel": 8200.0,
+   "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
    "desde": "2026-11-14",
@@ -18600,6 +18656,13 @@
    "aluguel": 2800.0,
    "desde": "2026-12-19",
    "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "premier-imoveis:AP1545": {
+   "aluguel": 22000.0,
+   "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-23"
   },
@@ -20442,7 +20505,7 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 6
+  "Catuaí Imóveis": 7
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21218,7 +21281,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798045181
+  "Catuaí Imóveis": 1798062788
  },
  "ultimo_resumo_disponiveis": "2026-12-23",
  "ultimo_status": "2026-12-23"
