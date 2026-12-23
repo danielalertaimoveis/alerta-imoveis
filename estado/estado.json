@@ -1,6 +1,6 @@
 {
  "alertas_por_dia": {
-  "2026-12-22": 3
+  "2026-12-22": 4
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -7661,6 +7661,30 @@
     "titulo": "Apartamento Para Alugar Aqua Jardim Londrina",
     "total": 2650.0,
     "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-1m2-RS2200/id-50094714/",
+    "vagas": 1
+   },
+   "desde": "2026-12-22",
+   "ok": true,
+   "visto": "2026-12-22"
+  },
+  "chaves-na-mao:50101106": {
+   "aluguel": 2400.0,
+   "dados": {
+    "aluguel": 2400.0,
+    "anunciante": "IMOBILIÁRIA PORTAL DA SELVA",
+    "area": 116,
+    "bairro": "Vila Filipin",
+    "condominio": 550.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 591,
+    "minutos": 8.0,
+    "numero": "1000",
+    "quartos": 3,
+    "rua": "Rua Amapá",
+    "titulo": "-",
+    "total": 2950.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-vila-filipin-116m2-RS2400/id-50101106/",
     "vagas": 1
    },
    "desde": "2026-12-22",
@@ -19973,6 +19997,11 @@
    "chave": "chaves-na-mao:12882819",
    "data": "11/11"
   },
+  "rua amapa|1000|3|2400": {
+   "anunciante": "IMOBILIÁRIA PORTAL DA SELVA",
+   "chave": "chaves-na-mao:50101106",
+   "data": "22/12"
+  },
   "rua amapa|1000|3|2500": {
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:45140771",
@@ -20285,7 +20314,7 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 2
+  "Catuaí Imóveis": 3
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21057,7 +21086,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1797977853
+  "Catuaí Imóveis": 1797993073
  },
  "ultimo_resumo_disponiveis": "2026-12-21",
  "ultimo_status": "2026-12-22"
