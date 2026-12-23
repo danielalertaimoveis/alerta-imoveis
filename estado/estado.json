@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-22": 4
+  "2026-12-22": 4,
+  "2026-12-23": 3
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -1329,6 +1330,29 @@
    "ok": false,
    "visto": "2026-12-23"
   },
+  "camponesa-imoveis:AP0653-CAPC": {
+   "aluguel": 1500.0,
+   "dados": {
+    "aluguel": 1500.0,
+    "anunciante": "Camponesa Imóveis",
+    "area": 90,
+    "avisos": [
+     "distância não calculada: o anúncio não traz endereço completo"
+    ],
+    "bairro": "Centro",
+    "condominio": 400.0,
+    "elevador": true,
+    "fonte": "Camponesa Imóveis",
+    "quartos": 2,
+    "titulo": "Apartamento de 90 m² Centro - Londrina, aluguel por R$ 1.500/mês",
+    "total": 1900.0,
+    "url": "https://www.camponesaimoveis.com.br/imovel/apartamento-londrina-2-quartos-90-m/AP0653-CAPC",
+    "vagas": 1
+   },
+   "desde": "2026-12-23",
+   "ok": true,
+   "visto": "2026-12-23"
+  },
   "camponesa-imoveis:AP0798-CAPC": {
    "aluguel": 1400.0,
    "desde": "2026-11-23",
@@ -2197,11 +2221,11 @@
    "visto": "2026-12-19"
   },
   "century-21-class:AP10136": {
-   "aluguel": 5350.0,
+   "aluguel": 5360.0,
    "desde": "2026-11-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-26"
+   "visto": "2026-12-23"
   },
   "century-21-class:AP10150": {
    "aluguel": 4400.0,
@@ -2320,7 +2344,7 @@
    "desde": "2026-12-07",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-23"
   },
   "century-21-class:AP11125": {
    "aluguel": 1200.0,
@@ -2602,7 +2626,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-23"
   },
   "century-21-class:AP12096": {
    "aluguel": 1000.0,
@@ -2761,11 +2785,11 @@
    "visto": "2026-12-14"
   },
   "century-21-class:AP12203": {
-   "aluguel": 2250.0,
+   "aluguel": 2350.0,
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-23"
   },
   "century-21-class:AP12208": {
    "aluguel": 1951.01,
@@ -2956,7 +2980,7 @@
    "desde": "2026-12-05",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-23"
   },
   "century-21-class:AP12290": {
    "aluguel": 2800.0,
@@ -3082,7 +3106,7 @@
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-23"
   },
   "century-21-class:AP12339": {
    "aluguel": 2600.0,
@@ -5365,14 +5389,14 @@
    "visto": "2026-12-23"
   },
   "chaves-na-mao:45250058": {
-   "aluguel": 1949.0,
+   "aluguel": 1900.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
    "visto": "2026-12-23"
   },
   "chaves-na-mao:45250059": {
-   "aluguel": 1949.0,
+   "aluguel": 1900.0,
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
@@ -7691,6 +7715,32 @@
    "ok": true,
    "visto": "2026-12-23"
   },
+  "chaves-na-mao:50110043": {
+   "aluguel": 1800.0,
+   "dados": {
+    "aluguel": 1800.0,
+    "anunciante": "IMOBILIÁRIA SANTAMÉRICA LTDA",
+    "area": 44,
+    "avisos": [
+     "localização aproximada, confira o endereço no anúncio",
+     "garagem não informada"
+    ],
+    "bairro": "Centro",
+    "condominio": 400.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 168,
+    "minutos": 2.2,
+    "quartos": 2,
+    "rua": "Rua Manaus",
+    "titulo": "Apartamento para locação no Edifício Antuérpia com 2 quartos, na Região Central de Londrina",
+    "total": 2200.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-pr-londrina-centro-44m2-RS1800/id-50110043/"
+   },
+   "desde": "2026-12-23",
+   "ok": true,
+   "visto": "2026-12-23"
+  },
   "cmsouza:AP0031": {
    "aluguel": 3650.0,
    "desde": "2026-11-26",
@@ -8060,7 +8110,7 @@
    "desde": "2026-12-05",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-23"
   },
   "cmsouza:AP5396": {
    "aluguel": 2300.0,
@@ -8179,7 +8229,7 @@
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-23"
   },
   "cmsouza:AP5957": {
    "aluguel": 4990.0,
@@ -8340,7 +8390,7 @@
    "desde": "2026-11-15",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-23"
   },
   "cmsouza:AP6500": {
    "aluguel": 3500.0,
@@ -8571,7 +8621,7 @@
    "desde": "2026-11-15",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-23"
   },
   "cmsouza:AP6855": {
    "aluguel": 2900.0,
@@ -9019,7 +9069,7 @@
    "desde": "2026-12-15",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-19"
+   "visto": "2026-12-23"
   },
   "cmsouza:AP7072": {
    "aluguel": 3500.0,
@@ -13045,6 +13095,13 @@
    "ok": false,
    "visto": "2026-12-23"
   },
+  "imobiliaria-natal:AP0560_NATA": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
   "imobiliaria-perez:10269": {
    "aluguel": 2000.0,
    "desde": "2026-11-25",
@@ -16269,6 +16326,30 @@
    "ok": true,
    "visto": "2026-11-24"
   },
+  "imobiliaria-veneza:06324.001": {
+   "aluguel": 2200.0,
+   "dados": {
+    "aluguel": 2200.0,
+    "anunciante": "Imobiliária Veneza",
+    "area": 109,
+    "avisos": [
+     "condomínio não informado, o total pode passar do limite"
+    ],
+    "bairro": "Centro",
+    "fonte": "Imobiliária Veneza",
+    "metros": 666,
+    "minutos": 8.9,
+    "numero": "130",
+    "quartos": 3,
+    "rua": "R. Mossoro",
+    "total": 2200.0,
+    "url": "https://www.veneza.com.br/imovel/apartamento-3-quartos-centro-londrina-2-vagas-109m2-locacao-rs-2200/5770/06324.001",
+    "vagas": 2
+   },
+   "desde": "2026-12-23",
+   "ok": true,
+   "visto": "2026-12-23"
+  },
   "imobiliaria-veneza:06783.001": {
    "aluguel": 1650.0,
    "desde": "2026-11-11",
@@ -16831,6 +16912,13 @@
   "jr3-negocios-imobiliarios:191100": {
    "aluguel": 6200.0,
    "desde": "2026-11-14",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "jr3-negocios-imobiliarios:191101": {
+   "aluguel": 4100.0,
+   "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-23"
@@ -17756,6 +17844,20 @@
   "jr3-negocios-imobiliarios:191539": {
    "aluguel": 4600.0,
    "desde": "2026-12-22",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "jr3-negocios-imobiliarios:191542": {
+   "aluguel": 9000.0,
+   "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-23"
+  },
+  "jr3-negocios-imobiliarios:191543": {
+   "aluguel": 8100.0,
+   "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-23"
@@ -19978,6 +20080,11 @@
    "chave": "imobiliaria-veneza:07509.002",
    "data": "11/11"
   },
+  "r mossoro|130|3|2200": {
+   "anunciante": "Imobiliária Veneza",
+   "chave": "imobiliaria-veneza:06324.001",
+   "data": "23/12"
+  },
   "r mossoro|500|2|2650": {
    "anunciante": "Imobiliária Veneza",
    "chave": "imobiliaria-veneza:07849.001",
@@ -20335,7 +20442,7 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 5
+  "Catuaí Imóveis": 6
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -20765,6 +20872,10 @@
    20.2,
    1504
   ],
+  "-23.30393,-51.16636": [
+   2.2,
+   168
+  ],
   "-23.30405,-51.17711": [
    18.2,
    1356
@@ -21107,7 +21218,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798027336
+  "Catuaí Imóveis": 1798045181
  },
  "ultimo_resumo_disponiveis": "2026-12-23",
  "ultimo_status": "2026-12-23"
