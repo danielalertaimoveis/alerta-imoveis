@@ -20530,8 +20530,9 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 11,
-  "Imobiliária Atual": 2
+  "Catuaí Imóveis": 12,
+  "Imobiliária Atual": 3,
+  "JR3 Negócios Imobiliários": 1
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21307,7 +21308,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798131606
+  "Catuaí Imóveis": 1798149210
  },
  "ultimo_resumo_disponiveis": "2026-12-23",
  "ultimo_status": "2026-12-24"
