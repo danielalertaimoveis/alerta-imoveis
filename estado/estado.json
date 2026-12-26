@@ -2516,11 +2516,11 @@
    "visto": "2026-12-04"
   },
   "century-21-class:AP11724": {
-   "aluguel": 2400.0,
+   "aluguel": 2399.99,
    "desde": "2026-11-11",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-16"
+   "visto": "2026-12-25"
   },
   "century-21-class:AP11749": {
    "aluguel": 2100.0,
@@ -2840,11 +2840,11 @@
    "visto": "2026-12-02"
   },
   "century-21-class:AP12226": {
-   "aluguel": 6400.0,
+   "aluguel": 6399.99,
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-27"
+   "visto": "2026-12-25"
   },
   "century-21-class:AP12228": {
    "aluguel": 2300.0,
@@ -3836,7 +3836,7 @@
    "desde": "2026-11-25",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-25"
   },
   "century-21-class:AP8024": {
    "aluguel": 3400.0,
@@ -20536,8 +20536,10 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 17,
-  "Imobiliária Atual": 8
+  "Catuaí Imóveis": 18,
+  "Cube Imóveis": 1,
+  "Imobiliária Atual": 9,
+  "JR3 Negócios Imobiliários": 1
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21313,7 +21315,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798235598
+  "Catuaí Imóveis": 1798250396
  },
  "ultimo_resumo_disponiveis": "2026-12-25",
  "ultimo_status": "2026-12-25"
