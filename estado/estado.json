@@ -1,7 +1,5 @@
 {
- "alertas_por_dia": {
-  "2026-12-24": 1
- },
+ "alertas_por_dia": {},
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
    "aluguel": 2800.0,
@@ -2343,7 +2341,7 @@
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-26"
   },
   "century-21-class:AP11054": {
    "aluguel": 2800.0,
@@ -3874,11 +3872,11 @@
    "visto": "2026-12-16"
   },
   "century-21-class:AP8460": {
-   "aluguel": 2400.0,
+   "aluguel": 2401.0,
    "desde": "2026-11-26",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-26"
   },
   "century-21-class:AP8468": {
    "aluguel": 6000.0,
@@ -9345,7 +9343,7 @@
    "desde": "2026-11-14",
    "motivo": "mais de 15 min a pé",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI294": {
    "aluguel": 2600.0,
@@ -9359,63 +9357,63 @@
    "desde": "2026-11-14",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI352": {
    "aluguel": 10900.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI355": {
    "aluguel": 8000.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI357": {
    "aluguel": 3500.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI366": {
    "aluguel": 2700.0,
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI385": {
    "aluguel": 3500.0,
    "desde": "2026-12-03",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI386": {
    "aluguel": 3800.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI399": {
    "aluguel": 1800.0,
    "desde": "2026-11-14",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI448": {
    "aluguel": 3700.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "cube-imoveis:CI485": {
    "aluguel": 2200.0,
@@ -9447,7 +9445,7 @@
    "desde": "2026-12-02",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "human-imoveis:AP1028_HMN": {
    "aluguel": 2900.0,
@@ -16896,14 +16894,14 @@
    "desde": "2026-12-18",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:190650": {
    "aluguel": 4480.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:190670": {
    "aluguel": 25000.0,
@@ -17001,7 +16999,7 @@
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191104": {
    "aluguel": 3350.0,
@@ -17359,21 +17357,21 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191344": {
    "aluguel": 4400.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191345": {
    "aluguel": 11000.0,
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191351": {
    "aluguel": 1300.0,
@@ -17415,7 +17413,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191365": {
    "aluguel": 4200.0,
@@ -17464,7 +17462,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191389": {
    "aluguel": 15000.0,
@@ -17513,7 +17511,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191406": {
    "aluguel": 1980.0,
@@ -17555,7 +17553,7 @@
    "desde": "2026-11-15",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191416": {
    "aluguel": 5450.0,
@@ -17597,7 +17595,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191438": {
    "aluguel": 2700.0,
@@ -17632,21 +17630,21 @@
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191458": {
    "aluguel": 8500.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191459": {
    "aluguel": 3650.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191468": {
    "aluguel": 2700.0,
@@ -17660,7 +17658,7 @@
    "desde": "2026-11-19",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191470": {
    "aluguel": 6700.0,
@@ -17688,7 +17686,7 @@
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191480": {
    "aluguel": 4400.0,
@@ -17835,7 +17833,7 @@
    "desde": "2026-12-18",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191516": {
    "aluguel": 2500.0,
@@ -17891,63 +17889,63 @@
    "desde": "2026-12-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191532": {
    "aluguel": 7900.0,
    "desde": "2026-12-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191535": {
    "aluguel": 7500.0,
    "desde": "2026-12-18",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191536": {
    "aluguel": 10000.0,
    "desde": "2026-12-18",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191538": {
    "aluguel": 2800.0,
    "desde": "2026-12-22",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191539": {
    "aluguel": 4600.0,
    "desde": "2026-12-22",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191542": {
    "aluguel": 9000.0,
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191543": {
    "aluguel": 8100.0,
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "jr3-negocios-imobiliarios:191544": {
    "aluguel": 8200.0,
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-25"
+   "visto": "2026-12-26"
   },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
@@ -20536,10 +20534,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 19,
-  "Cube Imóveis": 2,
-  "Imobiliária Atual": 10,
-  "JR3 Negócios Imobiliários": 2
+  "Catuaí Imóveis": 20,
+  "Imobiliária Atual": 11
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21315,8 +21311,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798260778
+  "Catuaí Imóveis": 1798284624
  },
  "ultimo_resumo_disponiveis": "2026-12-25",
- "ultimo_status": "2026-12-25"
+ "ultimo_status": "2026-12-26"
 }
