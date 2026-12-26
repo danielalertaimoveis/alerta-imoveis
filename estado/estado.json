@@ -3169,11 +3169,11 @@
    "visto": "2026-11-30"
   },
   "century-21-class:AP12351": {
-   "aluguel": 4500.0,
+   "aluguel": 4499.99,
    "desde": "2026-11-26",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-26"
   },
   "century-21-class:AP12353": {
    "aluguel": 3100.0,
@@ -3851,11 +3851,11 @@
    "visto": "2026-12-11"
   },
   "century-21-class:AP8390": {
-   "aluguel": 2800.0,
+   "aluguel": 2799.99,
    "desde": "2026-11-26",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-01"
+   "visto": "2026-12-26"
   },
   "century-21-class:AP8416": {
    "aluguel": 4500.0,
@@ -20534,8 +20534,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 20,
-  "Imobiliária Atual": 11
+  "Catuaí Imóveis": 21,
+  "Imobiliária Atual": 12
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21311,7 +21311,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798284624
+  "Catuaí Imóveis": 1798300854
  },
  "ultimo_resumo_disponiveis": "2026-12-25",
  "ultimo_status": "2026-12-26"
