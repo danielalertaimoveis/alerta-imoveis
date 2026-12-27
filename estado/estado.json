@@ -2661,11 +2661,11 @@
    "visto": "2026-12-26"
   },
   "century-21-class:AP12120": {
-   "aluguel": 3000.0,
+   "aluguel": 2950.0,
    "desde": "2026-11-17",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-26"
   },
   "century-21-class:AP12129": {
    "aluguel": 2600.0,
@@ -20534,8 +20534,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 23,
-  "Imobiliária Atual": 14
+  "Catuaí Imóveis": 24,
+  "Imobiliária Atual": 15
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21311,7 +21311,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798327682
+  "Catuaí Imóveis": 1798339412
  },
  "ultimo_resumo_disponiveis": "2026-12-25",
  "ultimo_status": "2026-12-26"
