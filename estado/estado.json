@@ -1,5 +1,7 @@
 {
- "alertas_por_dia": {},
+ "alertas_por_dia": {
+  "2026-12-27": 1
+ },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
    "aluguel": 2800.0,
@@ -2281,11 +2283,11 @@
    "visto": "2026-12-11"
   },
   "century-21-class:AP10403": {
-   "aluguel": 3401.01,
+   "aluguel": 3400.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-27"
   },
   "century-21-class:AP10409": {
    "aluguel": 8700.0,
@@ -2880,9 +2882,9 @@
    "visto": "2026-12-04"
   },
   "century-21-class:AP12236": {
-   "aluguel": 2299.99,
+   "aluguel": 2300.0,
    "dados": {
-    "aluguel": 2299.99,
+    "aluguel": 2300.0,
     "anunciante": "Century 21 Class",
     "area": 57,
     "bairro": "Centro",
@@ -2894,13 +2896,13 @@
     "quartos": 3,
     "rua": "Rua Mossoró",
     "titulo": "Apartamento para alugar em Londrina, Centro, com 3 quartos, com 57 m², Spot Centro Residence",
-    "total": 2789.99,
+    "total": 2790.0,
     "url": "https://www.c21class.com.br/imoveis/apartamento-locacao-3-dormitorios-1-vaga-57m2-londrina-centro-AP12236",
     "vagas": 1
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-21"
+   "visto": "2026-12-27"
   },
   "century-21-class:AP12242": {
    "aluguel": 3500.0,
@@ -2945,11 +2947,11 @@
    "visto": "2026-12-10"
   },
   "century-21-class:AP12268": {
-   "aluguel": 5401.01,
+   "aluguel": 5400.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-27"
   },
   "century-21-class:AP12270": {
    "aluguel": 3300.0,
@@ -3795,11 +3797,11 @@
    "visto": "2026-12-27"
   },
   "century-21-class:AP7621": {
-   "aluguel": 3400.0,
+   "aluguel": 3350.0,
    "desde": "2026-11-24",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-11-28"
+   "visto": "2026-12-27"
   },
   "century-21-class:AP7736": {
    "aluguel": 3900.0,
@@ -20534,8 +20536,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 26,
-  "Imobiliária Atual": 17
+  "Catuaí Imóveis": 27,
+  "Imobiliária Atual": 18
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21311,7 +21313,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798371608
+  "Catuaí Imóveis": 1798389993
  },
  "ultimo_resumo_disponiveis": "2026-12-27",
  "ultimo_status": "2026-12-27"
