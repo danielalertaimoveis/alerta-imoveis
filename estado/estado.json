@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-27": 1
+  "2026-12-27": 1,
+  "2026-12-28": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -464,7 +465,7 @@
    "desde": "2026-11-12",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-28"
   },
   "barreto-imoveis:AP3122-BAUV": {
    "aluguel": 4000.0,
@@ -1973,6 +1974,13 @@
    "ok": false,
    "visto": "2026-12-28"
   },
+  "camponesa-imoveis:AP1790-CAPC": {
+   "aluguel": 1950.0,
+   "desde": "2026-12-28",
+   "motivo": "bairro fora da região",
+   "ok": false,
+   "visto": "2026-12-28"
+  },
   "catuai-imoveis:apartamento-a-venda-e-locacao-inedito-clube-residencial-londrina": {
    "aluguel": 1980.0,
    "dados": {
@@ -2684,9 +2692,9 @@
    "visto": "2026-11-28"
   },
   "century-21-class:AP12147": {
-   "aluguel": 2100.0,
+   "aluguel": 2150.0,
    "dados": {
-    "aluguel": 2100.0,
+    "aluguel": 2150.0,
     "anunciante": "Century 21 Class",
     "area": 78,
     "bairro": "Vila Ipiranga",
@@ -2698,13 +2706,13 @@
     "quartos": 3,
     "rua": "Avenida Juscelino Kubitschek",
     "titulo": "Apartamento para alugar em Londrina, Vila Ipiranga, com 3 quartos, com 78 m², Vila Sardenha",
-    "total": 2631.0,
+    "total": 2681.0,
     "url": "https://www.c21class.com.br/imoveis/apartamento-locacao-3-dormitorios-1-vaga-78m2-londrina-vila-ipiranga-AP12147",
     "vagas": 1
    },
    "desde": "2026-11-27",
    "ok": true,
-   "visto": "2026-12-02"
+   "visto": "2026-12-28"
   },
   "century-21-class:AP12159": {
    "aluguel": 2499.99,
@@ -3070,7 +3078,7 @@
    "desde": "2026-11-11",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "century-21-class:AP12325": {
    "aluguel": 3299.99,
@@ -3393,11 +3401,11 @@
    "visto": "2026-12-28"
   },
   "century-21-class:AP2901": {
-   "aluguel": 10000.0,
+   "aluguel": 10500.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-28"
   },
   "century-21-class:AP2961": {
    "aluguel": 3500.0,
@@ -3571,7 +3579,7 @@
    "visto": "2026-12-11"
   },
   "century-21-class:AP5429": {
-   "aluguel": 3500.0,
+   "aluguel": 3300.0,
    "desde": "2026-11-16",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -3995,11 +4003,11 @@
    "visto": "2026-12-22"
   },
   "century-21-class:AP9929": {
-   "aluguel": 4500.0,
+   "aluguel": 5000.0,
    "desde": "2026-11-27",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-28"
   },
   "century-21-class:AP9986": {
    "aluguel": 2450.0,
@@ -4757,7 +4765,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:40228520": {
    "aluguel": 2500.0,
@@ -4830,7 +4838,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:41527990": {
    "aluguel": 2950.0,
@@ -5066,7 +5074,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:43287874": {
    "aluguel": 2800.0,
@@ -5094,7 +5102,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:43622063": {
    "aluguel": 1650.0,
@@ -5737,7 +5745,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:46206232": {
    "aluguel": 2100.0,
@@ -5761,9 +5769,9 @@
    "visto": "2026-12-01"
   },
   "chaves-na-mao:46356190": {
-   "aluguel": 2100.0,
+   "aluguel": 2150.0,
    "dados": {
-    "aluguel": 2100.0,
+    "aluguel": 2150.0,
     "anunciante": "CENTURY 21 CLASS IMÓVEIS",
     "area": 78,
     "bairro": "Vila Ipiranga",
@@ -5776,8 +5784,8 @@
     "quartos": 3,
     "rua": "Avenida Juscelino Kubitschek",
     "titulo": "Apartamento para alugar em Londrina, Vila Ipiranga, com 3 quartos, com 78 m², Vila Sardenha",
-    "total": 2631.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-vila-ipiranga-90m2-RS2100/id-46356190/",
+    "total": 2681.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-vila-ipiranga-90m2-RS2150/id-46356190/",
     "vagas": 1
    },
    "desde": "2026-11-11",
@@ -6519,7 +6527,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:48378908": {
    "aluguel": 2200.0,
@@ -6789,7 +6797,7 @@
    "desde": "2026-11-11",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:48620112": {
    "aluguel": 2200.0,
@@ -7111,7 +7119,7 @@
    "desde": "2026-11-26",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:48959124": {
    "aluguel": 2199.0,
@@ -7142,7 +7150,7 @@
    "desde": "2026-12-01",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49026651": {
    "aluguel": 2950.0,
@@ -7177,14 +7185,14 @@
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49065137": {
    "aluguel": 1950.0,
    "desde": "2026-11-19",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49088143": {
    "aluguel": 1400.0,
@@ -7243,7 +7251,7 @@
    "desde": "2026-12-18",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49235194": {
    "aluguel": 2000.0,
@@ -7332,7 +7340,7 @@
    "desde": "2026-11-28",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49321919": {
    "aluguel": 1500.0,
@@ -7425,14 +7433,14 @@
    "desde": "2026-12-03",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49502640": {
    "aluguel": 2800.0,
    "desde": "2026-12-03",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49562199": {
    "aluguel": 1690.0,
@@ -7491,7 +7499,7 @@
    "desde": "2026-12-08",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49642446": {
    "aluguel": 2100.0,
@@ -7595,7 +7603,7 @@
    "desde": "2026-12-12",
    "motivo": "longe",
    "ok": false,
-   "visto": "2026-12-27"
+   "visto": "2026-12-28"
   },
   "chaves-na-mao:49846743": {
    "aluguel": 1100.0,
@@ -7854,7 +7862,7 @@
    "desde": "2026-11-28",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-28"
   },
   "cmsouza:AP2937": {
    "aluguel": 8000.0,
@@ -8113,7 +8121,7 @@
    "desde": "2026-12-04",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-28"
   },
   "cmsouza:AP5152": {
    "aluguel": 6200.0,
@@ -8578,11 +8586,11 @@
    "visto": "2026-12-21"
   },
   "cmsouza:AP6783": {
-   "aluguel": 11900.0,
+   "aluguel": 10900.0,
    "desde": "2026-11-12",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-28"
   },
   "cmsouza:AP6789": {
    "aluguel": 3500.0,
@@ -16219,7 +16227,7 @@
    },
    "desde": "2026-12-18",
    "ok": true,
-   "visto": "2026-12-22"
+   "visto": "2026-12-28"
   },
   "imobiliaria-veneza:00781.003": {
    "aluguel": 1100.0,
@@ -20125,7 +20133,7 @@
  },
  "cnm_grupos": {
   "19/187624/297063": 10,
-  "approx:19/187611/297065": 44,
+  "approx:19/187611/297065": 38,
   "street:19/187611/297065": 9
  },
  "enderecos": {
@@ -20133,6 +20141,11 @@
    "anunciante": "Century 21 Class",
    "chave": "century-21-class:AP12147",
    "data": "27/11"
+  },
+  "avenida juscelino kubitschek|635|3|2150": {
+   "anunciante": "CENTURY 21 CLASS IMÓVEIS",
+   "chave": "chaves-na-mao:46356190",
+   "data": "28/12"
   },
   "avenida juscelino kubitschek|635|3|2200": {
    "anunciante": "Chaves na Mão",
@@ -20536,8 +20549,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 31,
-  "Imobiliária Atual": 22
+  "Catuaí Imóveis": 32,
+  "Imobiliária Atual": 23
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21313,7 +21326,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798466455
+  "Catuaí Imóveis": 1798490009
  },
  "ultimo_resumo_disponiveis": "2026-12-27",
  "ultimo_status": "2026-12-28"
