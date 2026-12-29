@@ -3659,7 +3659,7 @@
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-21"
+   "visto": "2026-12-29"
   },
   "century-21-class:AP6059": {
    "aluguel": 2399.99,
@@ -20569,8 +20569,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 35,
-  "Imobiliária Atual": 26
+  "Catuaí Imóveis": 36,
+  "Imobiliária Atual": 27
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21346,7 +21346,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798558918
+  "Catuaí Imóveis": 1798566048
  },
  "ultimo_resumo_disponiveis": "2026-12-29",
  "ultimo_status": "2026-12-29"
