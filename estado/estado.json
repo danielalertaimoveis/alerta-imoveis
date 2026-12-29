@@ -1,6 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-28": 2
+  "2026-12-28": 2,
+  "2026-12-29": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -2309,6 +2310,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-19"
+  },
+  "century-21-class:AP1044": {
+   "aluguel": 1000.0,
+   "desde": "2026-12-29",
+   "motivo": "longe",
+   "ok": false,
+   "visto": "2026-12-29"
   },
   "century-21-class:AP10622": {
    "aluguel": 3499.99,
@@ -5805,6 +5813,30 @@
    "ok": false,
    "visto": "2026-12-29"
   },
+  "chaves-na-mao:46404880": {
+   "aluguel": 2000.0,
+   "dados": {
+    "aluguel": 2000.0,
+    "anunciante": "IMOBILIÁRIA INGLATERRA",
+    "area": 75,
+    "bairro": "Centro",
+    "condominio": 800.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 745,
+    "minutos": 10.0,
+    "numero": "635",
+    "quartos": 3,
+    "rua": "Avenida Juscelino Kubitscheck",
+    "titulo": "Apartamento no Edif. Villa Sardegna com 3 Quartos para alugar, 75 m² por R$ 2.000/mês - Centro - Lon",
+    "total": 2800.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-75m2-RS2000/id-46404880/",
+    "vagas": 1
+   },
+   "desde": "2026-12-29",
+   "ok": true,
+   "visto": "2026-12-29"
+  },
   "chaves-na-mao:46404915": {
    "aluguel": 2900.0,
    "dados": {
@@ -6232,10 +6264,27 @@
    "visto": "2026-12-07"
   },
   "chaves-na-mao:47775392": {
-   "aluguel": 2600.0,
+   "aluguel": 2350.0,
+   "dados": {
+    "aluguel": 2350.0,
+    "anunciante": "CATUAÍ IMÓVEIS",
+    "area": 57,
+    "bairro": "Centro",
+    "condominio": 500.0,
+    "elevador": true,
+    "fonte": "Chaves na Mão",
+    "metros": 963,
+    "minutos": 12.9,
+    "numero": "238",
+    "quartos": 2,
+    "rua": "Rua Prefeito Hugo Cabral",
+    "titulo": "Apartamento Para Alugar Aqua Jardim Londrina",
+    "total": 2850.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-londrina-centro-1m2-RS2350/id-47775392/",
+    "vagas": 1
+   },
    "desde": "2026-11-11",
-   "motivo": "total acima do limite",
-   "ok": false,
+   "ok": true,
    "visto": "2026-12-29"
   },
   "chaves-na-mao:47790435": {
@@ -9196,6 +9245,13 @@
   "cmsouza:AP7087": {
    "aluguel": 8200.0,
    "desde": "2026-12-23",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-29"
+  },
+  "cmsouza:AP7089": {
+   "aluguel": 4500.0,
+   "desde": "2026-12-29",
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-12-29"
@@ -20157,6 +20213,11 @@
   "street:19/187611/297065": 9
  },
  "enderecos": {
+  "avenida juscelino kubitscheck|635|3|2000": {
+   "anunciante": "IMOBILIÁRIA INGLATERRA",
+   "chave": "chaves-na-mao:46404880",
+   "data": "29/12"
+  },
   "avenida juscelino kubitschek|635|3|2100": {
    "anunciante": "Century 21 Class",
    "chave": "century-21-class:AP12147",
@@ -20452,6 +20513,11 @@
    "chave": "imobiliaria-natal:AP0204_NATA",
    "data": "19/11"
   },
+  "rua prefeito hugo cabral|238|2|2350": {
+   "anunciante": "CATUAÍ IMÓVEIS",
+   "chave": "chaves-na-mao:47775392",
+   "data": "29/12"
+  },
   "rua prefeito hugo cabral|238|2|2600": {
    "anunciante": "Chaves na Mão",
    "chave": "chaves-na-mao:47775392",
@@ -20569,8 +20635,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 36,
-  "Imobiliária Atual": 27
+  "Catuaí Imóveis": 37,
+  "Imobiliária Atual": 28
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -20608,6 +20674,10 @@
   "amapa londrina": [
    -23.3033192,
    -51.1545492
+  ],
+  "avenida juscelino kubitscheck londrina": [
+   -23.3197554,
+   -51.1490266
   ],
   "avenida juscelino kubitschek londrina": [
    -23.3199182,
@@ -21346,7 +21416,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798566048
+  "Catuaí Imóveis": 1798584737
  },
  "ultimo_resumo_disponiveis": "2026-12-29",
  "ultimo_status": "2026-12-29"
