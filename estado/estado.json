@@ -1637,7 +1637,7 @@
    },
    "desde": "2026-11-12",
    "ok": true,
-   "visto": "2026-12-29"
+   "visto": "2026-12-30"
   },
   "camponesa-imoveis:AP1716-CAPC": {
    "aluguel": 1900.0,
@@ -3765,6 +3765,13 @@
    "motivo": "aluguel acima do limite",
    "ok": false,
    "visto": "2026-11-17"
+  },
+  "century-21-class:AP7207": {
+   "aluguel": 3700.0,
+   "desde": "2026-12-30",
+   "motivo": "aluguel acima do limite",
+   "ok": false,
+   "visto": "2026-12-30"
   },
   "century-21-class:AP7243": {
    "aluguel": 12000.0,
@@ -8927,7 +8934,7 @@
    "visto": "2026-12-04"
   },
   "cmsouza:AP6951": {
-   "aluguel": 5000.0,
+   "aluguel": 4900.0,
    "desde": "2026-11-15",
    "motivo": "aluguel acima do limite",
    "ok": false,
@@ -20648,9 +20655,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 40,
-  "Imobiliária Atual": 31,
-  "Imobiliária Monaco": 1
+  "Catuaí Imóveis": 41,
+  "Imobiliária Atual": 32
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21430,7 +21436,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798638451
+  "Catuaí Imóveis": 1798651570
  },
  "ultimo_resumo_disponiveis": "2026-12-29",
  "ultimo_status": "2026-12-30"
