@@ -4614,7 +4614,7 @@
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-24"
+   "visto": "2026-12-31"
   },
   "chaves-na-mao:30628085": {
    "aluguel": 2400.0,
@@ -20740,8 +20740,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 46,
-  "Imobiliária Atual": 37
+  "Catuaí Imóveis": 47,
+  "Imobiliária Atual": 38
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21529,7 +21529,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798738914
+  "Catuaí Imóveis": 1798757585
  },
  "ultimo_resumo_disponiveis": "2026-12-31",
  "ultimo_status": "2026-12-31"
