@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
   "2026-12-31": 1,
-  "2027-01-01": 1
+  "2027-01-01": 2
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -3234,7 +3234,7 @@
    "desde": "2026-12-01",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2027-01-01"
   },
   "century-21-class:AP12354": {
    "aluguel": 8500.0,
@@ -3958,7 +3958,7 @@
    "desde": "2026-12-02",
    "motivo": "bairro distante (a coordenada do anúncio está errada)",
    "ok": false,
-   "visto": "2026-12-07"
+   "visto": "2027-01-01"
   },
   "century-21-class:AP8574": {
    "aluguel": 2200.0,
@@ -5548,9 +5548,9 @@
    "visto": "2027-01-01"
   },
   "chaves-na-mao:45591322": {
-   "aluguel": 2150.0,
+   "aluguel": 2100.0,
    "dados": {
-    "aluguel": 2150.0,
+    "aluguel": 2100.0,
     "anunciante": "CENTURY 21 CLASS IMÓVEIS",
     "area": 73,
     "bairro": "Centro",
@@ -5563,8 +5563,8 @@
     "quartos": 3,
     "rua": "Rua Belo Horizonte",
     "titulo": "Apartamento para alugar em Londrina, Centro, com 3 quartos, com 73.6 m², Edifício Maria Del Carmem",
-    "total": 2720.0,
-    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-112m2-RS2150/id-45591322/",
+    "total": 2670.0,
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-londrina-centro-112m2-RS2100/id-45591322/",
     "vagas": 1
    },
    "desde": "2026-11-11",
@@ -20439,9 +20439,9 @@
    "data": "14/12"
   },
   "rua belo horizonte|99|3|2100": {
-   "anunciante": "Chaves na Mão",
+   "anunciante": "CENTURY 21 CLASS IMÓVEIS",
    "chave": "chaves-na-mao:45591322",
-   "data": "11/11"
+   "data": "01/01"
   },
   "rua belo horizonte|99|3|2150": {
    "anunciante": "Century 21 Class",
@@ -20740,8 +20740,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 51,
-  "Imobiliária Atual": 42
+  "Catuaí Imóveis": 52,
+  "Imobiliária Atual": 43
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21529,7 +21529,7 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798826035
+  "Catuaí Imóveis": 1798844964
  },
  "ultimo_resumo_disponiveis": "2026-12-31",
  "ultimo_status": "2027-01-01"
