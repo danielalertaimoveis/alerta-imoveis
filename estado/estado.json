@@ -1,7 +1,7 @@
 {
  "alertas_por_dia": {
-  "2026-12-30": 1,
-  "2026-12-31": 1
+  "2026-12-31": 1,
+  "2027-01-01": 1
  },
  "anuncios": {
   "88-imoveis:AP0329_OOIMOB": {
@@ -3508,9 +3508,9 @@
    "visto": "2026-11-26"
   },
   "century-21-class:AP4044": {
-   "aluguel": 2150.0,
+   "aluguel": 2100.0,
    "dados": {
-    "aluguel": 2150.0,
+    "aluguel": 2100.0,
     "anunciante": "Century 21 Class",
     "area": 73,
     "bairro": "Centro",
@@ -3523,13 +3523,13 @@
     "quartos": 3,
     "rua": "Rua Belo Horizonte",
     "titulo": "Apartamento para alugar em Londrina, Centro, com 3 quartos, com 73.6 m², Edifício Maria Del Carmem",
-    "total": 2720.0,
+    "total": 2670.0,
     "url": "https://www.c21class.com.br/imoveis/apartamento-locacao-3-dormitorios-1-vaga-73m2-londrina-centro-AP4044",
     "vagas": 1
    },
    "desde": "2026-11-11",
    "ok": true,
-   "visto": "2026-12-23"
+   "visto": "2027-01-01"
   },
   "century-21-class:AP4066": {
    "aluguel": 3300.0,
@@ -3707,11 +3707,11 @@
    "visto": "2027-01-01"
   },
   "century-21-class:AP6216": {
-   "aluguel": 5500.0,
+   "aluguel": 5550.0,
    "desde": "2026-12-04",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-10"
+   "visto": "2027-01-01"
   },
   "century-21-class:AP6371": {
    "aluguel": 2200.0,
@@ -4220,7 +4220,7 @@
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "chaves-na-mao:17008657": {
    "aluguel": 2400.0,
@@ -5945,7 +5945,7 @@
    "desde": "2026-11-11",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "chaves-na-mao:46751142": {
    "aluguel": 1850.0,
@@ -7778,7 +7778,7 @@
    "desde": "2026-12-19",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "chaves-na-mao:50020153": {
    "aluguel": 2500.0,
@@ -7806,7 +7806,7 @@
    "desde": "2026-12-22",
    "motivo": "total acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "chaves-na-mao:50094714": {
    "aluguel": 2200.0,
@@ -17092,7 +17092,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:190704": {
    "aluguel": 3250.0,
@@ -17113,7 +17113,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:190952": {
    "aluguel": 5500.0,
@@ -17183,7 +17183,7 @@
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191104": {
    "aluguel": 3350.0,
@@ -17253,7 +17253,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191159": {
    "aluguel": 1500.0,
@@ -17779,7 +17779,7 @@
    "desde": "2026-11-14",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191438": {
    "aluguel": 2700.0,
@@ -17814,21 +17814,21 @@
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191458": {
    "aluguel": 8500.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191459": {
    "aluguel": 3650.0,
    "desde": "2026-11-17",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191468": {
    "aluguel": 2700.0,
@@ -18101,35 +18101,35 @@
    "desde": "2026-12-22",
    "motivo": "quartos a menos",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191539": {
    "aluguel": 4600.0,
    "desde": "2026-12-22",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191542": {
    "aluguel": 9000.0,
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191543": {
    "aluguel": 8100.0,
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "jr3-negocios-imobiliarios:191544": {
    "aluguel": 8200.0,
    "desde": "2026-12-23",
    "motivo": "aluguel acima do limite",
    "ok": false,
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "patrimonio-imoveis:1035": {
    "aluguel": 4800.0,
@@ -20313,7 +20313,7 @@
   }
  },
  "cnm_grupos": {
-  "19/187624/297063": 10,
+  "19/187624/297063": 9,
   "approx:19/187611/297065": 37,
   "street:19/187611/297065": 9
  },
@@ -20740,8 +20740,8 @@
   }
  },
  "falhas": {
-  "Catuaí Imóveis": 49,
-  "Imobiliária Atual": 40
+  "Catuaí Imóveis": 50,
+  "Imobiliária Atual": 41
  },
  "fontes_iniciadas": [
   "Chaves na Mão",
@@ -21529,8 +21529,8 @@
   ]
  },
  "ultima_leitura": {
-  "Catuaí Imóveis": 1798782135
+  "Catuaí Imóveis": 1798814350
  },
  "ultimo_resumo_disponiveis": "2026-12-31",
- "ultimo_status": "2026-12-31"
+ "ultimo_status": "2027-01-01"
 }
